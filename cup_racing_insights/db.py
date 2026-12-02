@@ -73,7 +73,9 @@ CREATE TABLE race_results (
     is_pole          BOOLEAN NOT NULL,
     is_fastest_lap   BOOLEAN NOT NULL,
     penalty          INTEGER NOT NULL,
-    dns              BOOLEAN NOT NULL
+    dns              BOOLEAN NOT NULL,
+    -- Sheet recorded a 99 (DNF); `position` holds last place in that race.
+    dnf              BOOLEAN NOT NULL
 );
 
 CREATE INDEX idx_results_driver ON race_results(driver);
@@ -198,13 +200,13 @@ def _bulk_insert(con: duckdb.DuckDBPyConnection, ds: ParsedDataset) -> None:
         con.executemany(
             """
             INSERT INTO race_results VALUES
-            (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
             """,
             [
                 (
                     r.season_id, r.venue, r.venue_order, r.race_num, r.driver,
                     r.car, r.position, r.points, r.is_pole, r.is_fastest_lap,
-                    r.penalty, r.dns,
+                    r.penalty, r.dns, r.dnf,
                 )
                 for r in ds.race_results
             ],

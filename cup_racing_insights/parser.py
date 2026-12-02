@@ -11,6 +11,15 @@ The race-results parser is the heavy lift. Tables have varying shapes:
   - Some venues include a "Car" column (multi-class seasons)
   - Position cells encode flags: "8 (P,FL,-3pen)" → pos=8, pole, FL, -3pt penalty
   - "DNS" means did-not-start (no position, no points)
+  - "DNF"/"DSQ"/"NC"/"Ret" mean the driver started but was not classified
+
+`dns` is decided by the position cell alone, never by points scored. The scale is
+20 deep (P1=30 ... P20=1), so in a field bigger than 20 a driver can be classified
+and score 0 -- that is a start, not an absence.
+
+A DNF is written in the sheet as a Pos of 99 (e.g. S21 v3 R4, James). On the way
+in it is flagged `dnf` and its position is rewritten to last place in that race,
+so finishing averages see a realistic result instead of a literal 99th.
 """
 
 from __future__ import annotations
@@ -105,6 +114,7 @@ class RaceResultRow:
     is_fastest_lap: bool = False
     penalty: int = 0          # positive number of penalty points deducted
     dns: bool = False
+    dnf: bool = False         # sheet recorded a 99; position holds last place
 
 
 # ---------------------------------------------------------------------------
@@ -113,7 +123,15 @@ class RaceResultRow:
 
 _POS_RE = re.compile(r"^\s*(\d+)\s*(?:\((.*?)\))?\s*$")
 _DNS_RE = re.compile(r"^\s*DNS\s*(?:\((.*?)\))?\s*$", re.IGNORECASE)
+# Started but took no classified finish. These are NOT absences.
+_NOCLASS_RE = re.compile(
+    r"^\s*(DNF|DSQ|DQ|RET|RETIRED|NC|NCL)\s*(?:\((.*?)\))?\s*$", re.IGNORECASE
+)
 _PEN_RE = re.compile(r"-\s*(\d+)\s*pen", re.IGNORECASE)
+
+# The sheet writes a DNF as this position. Kept as a sentinel rather than a
+# finishing place: _resolve_dnf_positions() rewrites it to last place on the day.
+DNF_POS = 99
 
 
 def _parse_position_flags(flags: str) -> tuple[bool, bool, int]:
@@ -128,22 +146,34 @@ def _parse_position_flags(flags: str) -> tuple[bool, bool, int]:
 def parse_position_cell(cell: str) -> dict:
     """Parse a position cell like '8 (P,FL,-3pen)' or 'DNS' or '5 (-2pen)'.
 
-    Returns a dict with keys: position, is_pole, is_fastest_lap, penalty, dns.
-    Unparseable cells return position=None, dns=False (we treat them as
-    "no data" rather than DNS so the markdown stays the source of truth).
+    Returns a dict with keys: position, is_pole, is_fastest_lap, penalty, dns,
+    blank. `blank` is True only for a genuinely empty cell -- that is the one
+    thing callers may read as "did not take part". Unparseable but non-empty
+    cells return position=None, dns=False, blank=False (we treat them as
+    "ran, no classified finish" rather than DNS so the markdown stays the
+    source of truth).
     """
     s = (cell or "").strip()
     if not s:
-        return {"position": None, "is_pole": False, "is_fastest_lap": False, "penalty": 0, "dns": False}
+        return {"position": None, "is_pole": False, "is_fastest_lap": False,
+                "penalty": 0, "dns": False, "blank": True}
 
     dns_match = _DNS_RE.match(s)
     if dns_match:
         is_pole, is_fl, penalty = _parse_position_flags(dns_match.group(1) or "")
-        return {"position": None, "is_pole": is_pole, "is_fastest_lap": is_fl, "penalty": penalty, "dns": True}
+        return {"position": None, "is_pole": is_pole, "is_fastest_lap": is_fl,
+                "penalty": penalty, "dns": True, "blank": False}
+
+    noclass = _NOCLASS_RE.match(s)
+    if noclass:
+        is_pole, is_fl, penalty = _parse_position_flags(noclass.group(2) or "")
+        return {"position": None, "is_pole": is_pole, "is_fastest_lap": is_fl,
+                "penalty": penalty, "dns": False, "blank": False}
 
     m = _POS_RE.match(s)
     if not m:
-        return {"position": None, "is_pole": False, "is_fastest_lap": False, "penalty": 0, "dns": False}
+        return {"position": None, "is_pole": False, "is_fastest_lap": False,
+                "penalty": 0, "dns": False, "blank": False}
 
     pos = int(m.group(1))
     is_pole, is_fl, penalty = _parse_position_flags(m.group(2) or "")
@@ -153,6 +183,7 @@ def parse_position_cell(cell: str) -> dict:
         "is_fastest_lap": is_fl,
         "penalty": penalty,
         "dns": False,
+        "blank": False,
     }
 
 
@@ -218,8 +249,29 @@ def parse_markdown(path: Path) -> ParsedDataset:
     _parse_season_registry(lines, ds)
     _parse_career_stats(lines, ds)
     _parse_all_season_results(lines, ds)
+    _resolve_dnf_positions(ds)
     _parse_weighted_scores(lines, ds)
     return ds
+
+
+def _resolve_dnf_positions(ds: ParsedDataset) -> None:
+    """Turn the sheet's DNF sentinel (Pos 99) into last place in that race.
+
+    Left as 99 it wrecks every finishing average -- S21 James reads an average
+    finish of 7.88 and a stdev of 23.55 off a single DNF, against 1.80 and 1.11
+    for the fifteen races he actually finished. Last place is the honest cost of
+    a retirement, so each 99 becomes the number of starters in its race (several
+    retirements in one race therefore tie at the back; the sheet does not order
+    them). `dnf` keeps the distinction from a genuine last-place finish."""
+    starters: dict[tuple[str, int, int], int] = {}
+    for r in ds.race_results:
+        if not r.dns:
+            key = (r.season_id, r.venue_order, r.race_num)
+            starters[key] = starters.get(key, 0) + 1
+    for r in ds.race_results:
+        if r.position is not None and r.position >= DNF_POS:
+            r.dnf = True
+            r.position = starters.get((r.season_id, r.venue_order, r.race_num))
 
 
 # ---- Season registry ------------------------------------------------------
@@ -498,10 +550,14 @@ def _parse_one_season_block(block: list[str], sid: str, ds: ParsedDataset) -> No
                 pts_cell = cells[col_idx + 1] if col_idx + 1 < len(cells) else ""
                 parsed = parse_position_cell(pos_cell)
                 pts = _parse_int(pts_cell, 0)
-                # skip totally empty cells where driver wasn't listed
-                if parsed["position"] is None and not parsed["dns"] and pts == 0:
-                    # Could be a true empty cell — still record as DNS so we
-                    # know they were on the entry list. Easier downstream.
+                # An empty Pos cell means the driver was on the entry list but
+                # did not take part, so record it as DNS (easier downstream than
+                # a missing row). The cell decides this on its own -- points are
+                # NOT part of the test. The scale is 20 deep, so a classified
+                # finish in a field bigger than 20 can score 0 and must still
+                # count as a start, and 99 (the sheet's DNF marker) is a start
+                # too.
+                if parsed["blank"]:
                     parsed["dns"] = True
                 ds.race_results.append(
                     RaceResultRow(
@@ -587,6 +643,7 @@ def _read_table_rows(lines: list[str], start: int) -> list[list[str]]:
 __all__ = [
     "parse_markdown",
     "parse_position_cell",
+    "DNF_POS",
     "parse_team_roster",
     "ParsedDataset",
     "SeasonRow",
