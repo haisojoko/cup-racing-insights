@@ -69,43 +69,43 @@ Cumulative career statistics for all drivers across all completed seasons.
 
 | Driver | WDC | WCC | Wins | Podiums | Poles | FLs | Points | Races | Win% | Pod% | Pts/Race | FL% | Top5 | Top5% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Josie | 19 | 14 | 193 | 324 | 277 | 247 | 10648 | 396 | 48.7% | 81.8% | 26.9 | 62.4% | 367 | 92.7% |
-| James | 5 | 6 | 94 | 270 | 97 | 118 | 8916 | 380 | 24.7% | 71.1% | 23.5 | 31.1% | 334 | 87.9% |
-| Lee | 1 | 6 | 43 | 166 | 25 | 25 | 6876 | 338 | 12.7% | 49.1% | 20.3 | 7.4% | 247 | 73.1% |
-| Toby | 2 | 10 | 31 | 102 | 22 | 24 | 4521 | 221 | 14.0% | 46.2% | 20.5 | 10.9% | 167 | 75.6% |
+| Josie | 19 | 14 | 195 | 326 | 277 | 249 | 10750 | 400 | 48.8% | 81.5% | 26.9 | 62.3% | 371 | 92.8% |
+| James | 5 | 6 | 95 | 272 | 97 | 118 | 8984 | 384 | 24.7% | 70.8% | 23.4 | 30.7% | 336 | 87.5% |
+| Lee | 1 | 6 | 43 | 167 | 27 | 26 | 6922 | 342 | 12.6% | 48.8% | 20.2 | 7.6% | 248 | 72.5% |
+| Toby | 2 | 10 | 31 | 102 | 22 | 24 | 4576 | 225 | 13.8% | 45.3% | 20.3 | 10.7% | 168 | 74.7% |
 | Brie | 0 | 1 | 11 | 77 | 0 | 6 | 4495 | 241 | 4.6% | 32.0% | 18.7 | 2.5% | 163 | 67.6% |
-| Colin | 0 | 5 | 3 | 19 | 0 | 0 | 4370 | 305 | 1.0% | 6.2% | 14.3 | 0% | 73 | 23.9% |
-| Walnut | 1 | 2 | 14 | 62 | 4 | 6 | 3602 | 194 | 7.2% | 32.0% | 18.6 | 3.1% | 128 | 66.0% |
+| Colin | 0 | 5 | 3 | 19 | 0 | 0 | 4403 | 309 | 1.0% | 6.1% | 14.2 | 0% | 73 | 23.6% |
+| Walnut | 1 | 2 | 14 | 63 | 4 | 6 | 3664 | 198 | 7.1% | 31.8% | 18.5 | 3.0% | 130 | 65.7% |
 | Mike | 0 | 1 | 0 | 5 | 0 | 0 | 2986 | 226 | 0% | 2.2% | 13.2 | 0% | 30 | 13.3% |
 | Isaac | 0 | 2 | 2 | 34 | 0 | 1 | 2919 | 184 | 1.1% | 18.5% | 15.9 | 0.5% | 70 | 38.0% |
-| Green Kyle | 1 | 3 | 10 | 36 | 8 | 7 | 2897 | 184 | 5.4% | 19.6% | 15.7 | 3.8% | 77 | 41.8% |
+| Green Kyle | 1 | 3 | 10 | 36 | 8 | 7 | 2904 | 188 | 5.3% | 19.1% | 15.4 | 3.7% | 77 | 41.0% |
 | Tawm | 0 | 1 | 5 | 34 | 0 | 2 | 2287 | 129 | 3.9% | 26.4% | 17.7 | 1.6% | 71 | 55.0% |
-| Allan | 0 | 3 | 1 | 23 | 8 | 0 | 2057 | 127 | 0.8% | 18.1% | 16.2 | 0% | 61 | 48.0% |
+| Allan | 0 | 3 | 1 | 23 | 8 | 0 | 2095 | 131 | 0.8% | 17.6% | 16.0 | 0% | 61 | 46.6% |
 | Joyce | 0 | 2 | 0 | 11 | 0 | 1 | 1409 | 101 | 0% | 10.9% | 14.0 | 1.0% | 22 | 21.8% |
-| Alfred | 0 | 4 | 0 | 5 | 0 | 0 | 1377 | 108 | 0% | 4.6% | 12.8 | 0% | 17 | 15.7% |
+| Alfred | 0 | 4 | 0 | 5 | 0 | 0 | 1397 | 112 | 0% | 4.5% | 12.5 | 0% | 17 | 15.2% |
 | Dom | 0 | 1 | 12 | 28 | 7 | 7 | 1261 | 60 | 20.0% | 46.7% | 21.0 | 11.7% | 44 | 73.3% |
-| Arren | 0 | 0 | 0 | 8 | 0 | 3 | 1112 | 80 | 0% | 10.0% | 13.9 | 3.8% | 31 | 38.8% |
-| Chris | 0 | 1 | 7 | 23 | 0 | 2 | 1099 | 56 | 12.5% | 41.1% | 19.6 | 3.6% | 39 | 69.6% |
-| Timmy | 0 | 1 | 0 | 1 | 0 | 0 | 910 | 80 | 0% | 1.3% | 11.4 | 0% | 8 | 10.0% |
-| DK | 0 | 1 | 0 | 18 | 4 | 1 | 898 | 51 | 0% | 35.3% | 17.6 | 2.0% | 29 | 56.9% |
+| Chris | 0 | 1 | 7 | 26 | 0 | 3 | 1195 | 60 | 11.7% | 43.3% | 19.9 | 5.0% | 43 | 71.7% |
+| Arren | 0 | 0 | 0 | 8 | 0 | 3 | 1152 | 84 | 0% | 9.5% | 13.7 | 3.6% | 31 | 36.9% |
+| DK | 0 | 1 | 1 | 21 | 6 | 1 | 986 | 55 | 1.8% | 38.2% | 17.9 | 1.8% | 32 | 58.2% |
+| Timmy | 0 | 1 | 0 | 1 | 0 | 0 | 935 | 84 | 0% | 1.2% | 11.1 | 0% | 8 | 9.5% |
 | Jerry | 0 | 0 | 2 | 10 | 6 | 7 | 815 | 54 | 3.7% | 18.5% | 15.1 | 13.0% | 21 | 38.9% |
 | Ghin | 0 | 1 | 0 | 0 | 0 | 0 | 688 | 63 | 0% | 0% | 10.9 | 0% | 1 | 1.6% |
-| Donald | 0 | 0 | 2 | 7 | 0 | 0 | 545 | 35 | 5.7% | 20.0% | 15.6 | 0% | 16 | 45.7% |
+| Donald | 0 | 0 | 2 | 7 | 0 | 0 | 615 | 39 | 5.1% | 17.9% | 15.8 | 0% | 19 | 48.7% |
+| Ben | 0 | 1 | 0 | 0 | 0 | 0 | 549 | 44 | 0% | 0% | 12.5 | 0% | 5 | 11.4% |
 | Caleb | 0 | 1 | 0 | 4 | 0 | 0 | 512 | 36 | 0% | 11.1% | 14.2 | 0% | 13 | 36.1% |
 | Kevin | 0 | 1 | 0 | 1 | 0 | 0 | 502 | 38 | 0% | 2.6% | 13.2 | 0% | 9 | 23.7% |
-| Ben | 0 | 1 | 0 | 0 | 0 | 0 | 501 | 40 | 0% | 0% | 12.5 | 0% | 5 | 12.5% |
 | Michael G | 0 | 0 | 0 | 0 | 0 | 0 | 451 | 43 | 0% | 0% | 10.5 | 0% | 1 | 2.3% |
 | Samson | 0 | 0 | 0 | 2 | 0 | 0 | 439 | 33 | 0% | 6.1% | 13.3 | 0% | 9 | 27.3% |
-| Austin | 0 | 0 | 0 | 0 | 0 | 0 | 369 | 28 | 0% | 0% | 13.2 | 0% | 6 | 21.4% |
+| Austin | 0 | 0 | 0 | 0 | 0 | 0 | 369 | 30 | 0% | 0% | 12.3 | 0% | 6 | 20.0% |
 | Nick | 0 | 0 | 0 | 7 | 1 | 1 | 346 | 20 | 0% | 35.0% | 17.3 | 5.0% | 13 | 65.0% |
-| JingTang | 0 | 0 | 0 | 3 | 0 | 0 | 329 | 30 | 0% | 10.0% | 11.0 | 0% | 5 | 16.7% |
+| JingTang | 0 | 0 | 0 | 3 | 0 | 0 | 329 | 32 | 0% | 9.4% | 10.3 | 0% | 5 | 15.6% |
 | Calvin | 0 | 0 | 0 | 0 | 0 | 0 | 315 | 21 | 0% | 0% | 15.0 | 0% | 6 | 28.6% |
-| Kevin H | 0 | 1 | 0 | 0 | 0 | 0 | 232 | 20 | 0% | 0% | 11.6 | 0% | 3 | 15.0% |
-| Heyzeus | 0 | 1 | 0 | 1 | 0 | 0 | 229 | 20 | 0% | 5.0% | 11.4 | 0% | 2 | 10.0% |
+| Heyzeus | 0 | 1 | 0 | 1 | 0 | 0 | 268 | 24 | 0% | 4.2% | 11.2 | 0% | 2 | 8.3% |
+| Kevin H | 0 | 1 | 0 | 0 | 0 | 0 | 249 | 24 | 0% | 0% | 10.4 | 0% | 3 | 12.5% |
+| Allen Q | 0 | 0 | 0 | 0 | 0 | 0 | 234 | 21 | 0% | 0% | 11.1 | 0% | 0 | 0% |
 | Abu | 0 | 0 | 0 | 0 | 0 | 0 | 201 | 13 | 0% | 0% | 15.5 | 0% | 3 | 23.1% |
 | Edwin | 0 | 0 | 0 | 0 | 0 | 0 | 193 | 17 | 0% | 0% | 11.4 | 0% | 0 | 0% |
 | Martin | 0 | 1 | 0 | 0 | 0 | 0 | 187 | 15 | 0% | 0% | 12.5 | 0% | 0 | 0% |
-| Allen Q | 0 | 0 | 0 | 0 | 0 | 0 | 186 | 17 | 0% | 0% | 10.9 | 0% | 0 | 0% |
 | Vincent | 0 | 0 | 0 | 0 | 0 | 0 | 179 | 14 | 0% | 0% | 12.8 | 0% | 5 | 35.7% |
 | Viphu | 0 | 0 | 0 | 0 | 0 | 0 | 175 | 18 | 0% | 0% | 9.7 | 0% | 0 | 0% |
 | Luke | 0 | 0 | 0 | 0 | 0 | 0 | 170 | 15 | 0% | 0% | 11.3 | 0% | 0 | 0% |
@@ -124,37 +124,37 @@ Cumulative career statistics for all drivers across all completed seasons.
 | Wild Card | 0 | 0 | 0 | 0 | 0 | 0 | 44 | 4 | 0% | 0% | 11.0 | 0% | 0 | 0% |
 | Lea | 0 | 0 | 0 | 0 | 0 | 0 | 42 | 4 | 0% | 0% | 10.5 | 0% | 0 | 0% |
 | Alan | 0 | 0 | 0 | 0 | 0 | 0 | 38 | 3 | 0% | 0% | 12.7 | 0% | 0 | 0% |
+| Gunz71 | 0 | 0 | 0 | 0 | 0 | 0 | 35 | 8 | 0% | 0% | 4.4 | 0% | 0 | 0% |
 | Anlac | 0 | 0 | 0 | 0 | 0 | 0 | 32 | 3 | 0% | 0% | 10.7 | 0% | 0 | 0% |
+| Aditya | 0 | 0 | 0 | 0 | 0 | 0 | 26 | 5 | 0% | 0% | 5.2 | 0% | 0 | 0% |
 | Francis | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 2 | 0% | 0% | 9.5 | 0% | 0 | 0% |
 | Henly | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 2 | 0% | 0% | 9.5 | 0% | 0 | 0% |
 | Winston | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 4 | 0% | 0% | 4.8 | 0% | 0 | 0% |
-| Aditya | 0 | 0 | 0 | 0 | 0 | 0 | 11 | 2 | 0% | 0% | 5.5 | 0% | 0 | 0% |
-| Gunz71 | 0 | 0 | 0 | 0 | 0 | 0 | 11 | 4 | 0% | 0% | 2.8 | 0% | 0 | 0% |
-| Bill | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 4 | 0% | 0% | 2.0 | 0% | 0 | 0% |
-| Jacob | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 4 | 0% | 0% | 1.8 | 0% | 0 | 0% |
+| Bill | 0 | 0 | 0 | 0 | 0 | 0 | 13 | 8 | 0% | 0% | 1.6 | 0% | 0 | 0% |
+| Jacob | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 8 | 0% | 0% | 1.0 | 0% | 0 | 0% |
 
 ## Driver Career Summaries
 
 ### Josie — Career Summary
-Josie has competed in 396 races across Cup Racing history. 19x World Drivers' Champion. 14x World Constructors' Champion. 193 wins (48.7% win rate). 324 podiums (81.8% podium rate). 277 pole positions. 247 fastest laps (62.4% FL rate). 10648 career points (26.9 pts/race). 367 top-5 finishes (92.7% top-5 rate).
+Josie has competed in 400 races across Cup Racing history. 19x World Drivers' Champion. 14x World Constructors' Champion. 195 wins (48.8% win rate). 326 podiums (81.5% podium rate). 277 pole positions. 249 fastest laps (62.3% FL rate). 10750 career points (26.9 pts/race). 371 top-5 finishes (92.8% top-5 rate).
 
 ### James — Career Summary
-James has competed in 380 races across Cup Racing history. 5x World Drivers' Champion. 6x World Constructors' Champion. 94 wins (24.7% win rate). 270 podiums (71.1% podium rate). 97 pole positions. 118 fastest laps (31.1% FL rate). 8916 career points (23.5 pts/race). 334 top-5 finishes (87.9% top-5 rate).
+James has competed in 384 races across Cup Racing history. 5x World Drivers' Champion. 6x World Constructors' Champion. 95 wins (24.7% win rate). 272 podiums (70.8% podium rate). 97 pole positions. 118 fastest laps (30.7% FL rate). 8984 career points (23.4 pts/race). 336 top-5 finishes (87.5% top-5 rate).
 
 ### Lee — Career Summary
-Lee has competed in 338 races across Cup Racing history. 1x World Drivers' Champion. 6x World Constructors' Champion. 43 wins (12.7% win rate). 166 podiums (49.1% podium rate). 25 pole positions. 25 fastest laps (7.4% FL rate). 6876 career points (20.3 pts/race). 247 top-5 finishes (73.1% top-5 rate).
+Lee has competed in 342 races across Cup Racing history. 1x World Drivers' Champion. 6x World Constructors' Champion. 43 wins (12.6% win rate). 167 podiums (48.8% podium rate). 27 pole positions. 26 fastest laps (7.6% FL rate). 6922 career points (20.2 pts/race). 248 top-5 finishes (72.5% top-5 rate).
 
 ### Toby — Career Summary
-Toby has competed in 221 races across Cup Racing history. 2x World Drivers' Champion. 10x World Constructors' Champion. 31 wins (14.0% win rate). 102 podiums (46.2% podium rate). 22 pole positions. 24 fastest laps (10.9% FL rate). 4521 career points (20.5 pts/race). 167 top-5 finishes (75.6% top-5 rate).
+Toby has competed in 225 races across Cup Racing history. 2x World Drivers' Champion. 10x World Constructors' Champion. 31 wins (13.8% win rate). 102 podiums (45.3% podium rate). 22 pole positions. 24 fastest laps (10.7% FL rate). 4576 career points (20.3 pts/race). 168 top-5 finishes (74.7% top-5 rate).
 
 ### Brie — Career Summary
 Brie has competed in 241 races across Cup Racing history. 1x World Constructors' Champion. 11 wins (4.6% win rate). 77 podiums (32.0% podium rate). 6 fastest laps (2.5% FL rate). 4495 career points (18.7 pts/race). 163 top-5 finishes (67.6% top-5 rate).
 
 ### Colin — Career Summary
-Colin has competed in 305 races across Cup Racing history. 5x World Constructors' Champion. 3 wins (1.0% win rate). 19 podiums (6.2% podium rate). 4370 career points (14.3 pts/race). 73 top-5 finishes (23.9% top-5 rate).
+Colin has competed in 309 races across Cup Racing history. 5x World Constructors' Champion. 3 wins (1.0% win rate). 19 podiums (6.1% podium rate). 4403 career points (14.2 pts/race). 73 top-5 finishes (23.6% top-5 rate).
 
 ### Walnut — Career Summary
-Walnut has competed in 194 races across Cup Racing history. 1x World Drivers' Champion. 2x World Constructors' Champion. 14 wins (7.2% win rate). 62 podiums (32.0% podium rate). 4 pole positions. 6 fastest laps (3.1% FL rate). 3602 career points (18.6 pts/race). 128 top-5 finishes (66.0% top-5 rate).
+Walnut has competed in 198 races across Cup Racing history. 1x World Drivers' Champion. 2x World Constructors' Champion. 14 wins (7.1% win rate). 63 podiums (31.8% podium rate). 4 pole positions. 6 fastest laps (3.0% FL rate). 3664 career points (18.5 pts/race). 130 top-5 finishes (65.7% top-5 rate).
 
 ### Mike — Career Summary
 Mike has competed in 226 races across Cup Racing history. 1x World Constructors' Champion. 5 podiums (2.2% podium rate). 2986 career points (13.2 pts/race). 30 top-5 finishes (13.3% top-5 rate).
@@ -163,34 +163,34 @@ Mike has competed in 226 races across Cup Racing history. 1x World Constructors'
 Isaac has competed in 184 races across Cup Racing history. 2x World Constructors' Champion. 2 wins (1.1% win rate). 34 podiums (18.5% podium rate). 1 fastest laps (0.5% FL rate). 2919 career points (15.9 pts/race). 70 top-5 finishes (38.0% top-5 rate).
 
 ### Green Kyle — Career Summary
-Green Kyle has competed in 184 races across Cup Racing history. 1x World Drivers' Champion. 3x World Constructors' Champion. 10 wins (5.4% win rate). 36 podiums (19.6% podium rate). 8 pole positions. 7 fastest laps (3.8% FL rate). 2897 career points (15.7 pts/race). 77 top-5 finishes (41.8% top-5 rate).
+Green Kyle has competed in 188 races across Cup Racing history. 1x World Drivers' Champion. 3x World Constructors' Champion. 10 wins (5.3% win rate). 36 podiums (19.1% podium rate). 8 pole positions. 7 fastest laps (3.7% FL rate). 2904 career points (15.4 pts/race). 77 top-5 finishes (41.0% top-5 rate).
 
 ### Tawm — Career Summary
 Tawm has competed in 129 races across Cup Racing history. 1x World Constructors' Champion. 5 wins (3.9% win rate). 34 podiums (26.4% podium rate). 2 fastest laps (1.6% FL rate). 2287 career points (17.7 pts/race). 71 top-5 finishes (55.0% top-5 rate).
 
 ### Allan — Career Summary
-Allan has competed in 127 races across Cup Racing history. 3x World Constructors' Champion. 1 wins (0.8% win rate). 23 podiums (18.1% podium rate). 8 pole positions. 2057 career points (16.2 pts/race). 61 top-5 finishes (48.0% top-5 rate).
+Allan has competed in 131 races across Cup Racing history. 3x World Constructors' Champion. 1 wins (0.8% win rate). 23 podiums (17.6% podium rate). 8 pole positions. 2095 career points (16.0 pts/race). 61 top-5 finishes (46.6% top-5 rate).
 
 ### Joyce — Career Summary
 Joyce has competed in 101 races across Cup Racing history. 2x World Constructors' Champion. 11 podiums (10.9% podium rate). 1 fastest laps (1.0% FL rate). 1409 career points (14.0 pts/race). 22 top-5 finishes (21.8% top-5 rate).
 
 ### Alfred — Career Summary
-Alfred has competed in 108 races across Cup Racing history. 4x World Constructors' Champion. 5 podiums (4.6% podium rate). 1377 career points (12.8 pts/race). 17 top-5 finishes (15.7% top-5 rate).
+Alfred has competed in 112 races across Cup Racing history. 4x World Constructors' Champion. 5 podiums (4.5% podium rate). 1397 career points (12.5 pts/race). 17 top-5 finishes (15.2% top-5 rate).
 
 ### Dom — Career Summary
 Dom has competed in 60 races across Cup Racing history. 1x World Constructors' Champion. 12 wins (20.0% win rate). 28 podiums (46.7% podium rate). 7 pole positions. 7 fastest laps (11.7% FL rate). 1261 career points (21.0 pts/race). 44 top-5 finishes (73.3% top-5 rate).
 
-### Arren — Career Summary
-Arren has competed in 80 races across Cup Racing history. 8 podiums (10.0% podium rate). 3 fastest laps (3.8% FL rate). 1112 career points (13.9 pts/race). 31 top-5 finishes (38.8% top-5 rate).
-
 ### Chris — Career Summary
-Chris has competed in 56 races across Cup Racing history. 1x World Constructors' Champion. 7 wins (12.5% win rate). 23 podiums (41.1% podium rate). 2 fastest laps (3.6% FL rate). 1099 career points (19.6 pts/race). 39 top-5 finishes (69.6% top-5 rate).
+Chris has competed in 60 races across Cup Racing history. 1x World Constructors' Champion. 7 wins (11.7% win rate). 26 podiums (43.3% podium rate). 3 fastest laps (5.0% FL rate). 1195 career points (19.9 pts/race). 43 top-5 finishes (71.7% top-5 rate).
 
-### Timmy — Career Summary
-Timmy has competed in 80 races across Cup Racing history. 1x World Constructors' Champion. 1 podiums (1.3% podium rate). 910 career points (11.4 pts/race). 8 top-5 finishes (10.0% top-5 rate).
+### Arren — Career Summary
+Arren has competed in 84 races across Cup Racing history. 8 podiums (9.5% podium rate). 3 fastest laps (3.6% FL rate). 1152 career points (13.7 pts/race). 31 top-5 finishes (36.9% top-5 rate).
 
 ### DK — Career Summary
-DK has competed in 51 races across Cup Racing history. 1x World Constructors' Champion. 18 podiums (35.3% podium rate). 4 pole positions. 1 fastest laps (2.0% FL rate). 898 career points (17.6 pts/race). 29 top-5 finishes (56.9% top-5 rate).
+DK has competed in 55 races across Cup Racing history. 1x World Constructors' Champion. 1 wins (1.8% win rate). 21 podiums (38.2% podium rate). 6 pole positions. 1 fastest laps (1.8% FL rate). 986 career points (17.9 pts/race). 32 top-5 finishes (58.2% top-5 rate).
+
+### Timmy — Career Summary
+Timmy has competed in 84 races across Cup Racing history. 1x World Constructors' Champion. 1 podiums (1.2% podium rate). 935 career points (11.1 pts/race). 8 top-5 finishes (9.5% top-5 rate).
 
 ### Jerry — Career Summary
 Jerry has competed in 54 races across Cup Racing history. 2 wins (3.7% win rate). 10 podiums (18.5% podium rate). 6 pole positions. 7 fastest laps (13.0% FL rate). 815 career points (15.1 pts/race). 21 top-5 finishes (38.9% top-5 rate).
@@ -199,16 +199,16 @@ Jerry has competed in 54 races across Cup Racing history. 2 wins (3.7% win rate)
 Ghin has competed in 63 races across Cup Racing history. 1x World Constructors' Champion. 688 career points (10.9 pts/race). 1 top-5 finishes (1.6% top-5 rate).
 
 ### Donald — Career Summary
-Donald has competed in 35 races across Cup Racing history. 2 wins (5.7% win rate). 7 podiums (20.0% podium rate). 545 career points (15.6 pts/race). 16 top-5 finishes (45.7% top-5 rate).
+Donald has competed in 39 races across Cup Racing history. 2 wins (5.1% win rate). 7 podiums (17.9% podium rate). 615 career points (15.8 pts/race). 19 top-5 finishes (48.7% top-5 rate).
+
+### Ben — Career Summary
+Ben has competed in 44 races across Cup Racing history. 1x World Constructors' Champion. 549 career points (12.5 pts/race). 5 top-5 finishes (11.4% top-5 rate).
 
 ### Caleb — Career Summary
 Caleb has competed in 36 races across Cup Racing history. 1x World Constructors' Champion. 4 podiums (11.1% podium rate). 512 career points (14.2 pts/race). 13 top-5 finishes (36.1% top-5 rate).
 
 ### Kevin — Career Summary
 Kevin has competed in 38 races across Cup Racing history. 1x World Constructors' Champion. 1 podiums (2.6% podium rate). 502 career points (13.2 pts/race). 9 top-5 finishes (23.7% top-5 rate).
-
-### Ben — Career Summary
-Ben has competed in 40 races across Cup Racing history. 1x World Constructors' Champion. 501 career points (12.5 pts/race). 5 top-5 finishes (12.5% top-5 rate).
 
 ### Michael G — Career Summary
 Michael G has competed in 43 races across Cup Racing history. 451 career points (10.5 pts/race). 1 top-5 finishes (2.3% top-5 rate).
@@ -217,22 +217,25 @@ Michael G has competed in 43 races across Cup Racing history. 451 career points 
 Samson has competed in 33 races across Cup Racing history. 2 podiums (6.1% podium rate). 439 career points (13.3 pts/race). 9 top-5 finishes (27.3% top-5 rate).
 
 ### Austin — Career Summary
-Austin has competed in 28 races across Cup Racing history. 369 career points (13.2 pts/race). 6 top-5 finishes (21.4% top-5 rate).
+Austin has competed in 30 races across Cup Racing history. 369 career points (12.3 pts/race). 6 top-5 finishes (20.0% top-5 rate).
 
 ### Nick — Career Summary
 Nick has competed in 20 races across Cup Racing history. 7 podiums (35.0% podium rate). 1 pole positions. 1 fastest laps (5.0% FL rate). 346 career points (17.3 pts/race). 13 top-5 finishes (65.0% top-5 rate).
 
 ### JingTang — Career Summary
-JingTang has competed in 30 races across Cup Racing history. 3 podiums (10.0% podium rate). 329 career points (11.0 pts/race). 5 top-5 finishes (16.7% top-5 rate).
+JingTang has competed in 32 races across Cup Racing history. 3 podiums (9.4% podium rate). 329 career points (10.3 pts/race). 5 top-5 finishes (15.6% top-5 rate).
 
 ### Calvin — Career Summary
 Calvin has competed in 21 races across Cup Racing history. 315 career points (15.0 pts/race). 6 top-5 finishes (28.6% top-5 rate).
 
-### Kevin H — Career Summary
-Kevin H has competed in 20 races across Cup Racing history. 1x World Constructors' Champion. 232 career points (11.6 pts/race). 3 top-5 finishes (15.0% top-5 rate).
-
 ### Heyzeus — Career Summary
-Heyzeus has competed in 20 races across Cup Racing history. 1x World Constructors' Champion. 1 podiums (5.0% podium rate). 229 career points (11.4 pts/race). 2 top-5 finishes (10.0% top-5 rate).
+Heyzeus has competed in 24 races across Cup Racing history. 1x World Constructors' Champion. 1 podiums (4.2% podium rate). 268 career points (11.2 pts/race). 2 top-5 finishes (8.3% top-5 rate).
+
+### Kevin H — Career Summary
+Kevin H has competed in 24 races across Cup Racing history. 1x World Constructors' Champion. 249 career points (10.4 pts/race). 3 top-5 finishes (12.5% top-5 rate).
+
+### Allen Q — Career Summary
+Allen Q has competed in 21 races across Cup Racing history. 234 career points (11.1 pts/race). 0 top-5 finishes (0% top-5 rate).
 
 ### Abu — Career Summary
 Abu has competed in 13 races across Cup Racing history. 201 career points (15.5 pts/race). 3 top-5 finishes (23.1% top-5 rate).
@@ -242,9 +245,6 @@ Edwin has competed in 17 races across Cup Racing history. 193 career points (11.
 
 ### Martin — Career Summary
 Martin has competed in 15 races across Cup Racing history. 1x World Constructors' Champion. 187 career points (12.5 pts/race). 0 top-5 finishes (0% top-5 rate).
-
-### Allen Q — Career Summary
-Allen Q has competed in 17 races across Cup Racing history. 186 career points (10.9 pts/race). 0 top-5 finishes (0% top-5 rate).
 
 ### Vincent — Career Summary
 Vincent has competed in 14 races across Cup Racing history. 179 career points (12.8 pts/race). 5 top-5 finishes (35.7% top-5 rate).
@@ -300,8 +300,14 @@ Lea has competed in 4 races across Cup Racing history. 42 career points (10.5 pt
 ### Alan — Career Summary
 Alan has competed in 3 races across Cup Racing history. 38 career points (12.7 pts/race). 0 top-5 finishes (0% top-5 rate).
 
+### Gunz71 — Career Summary
+Gunz71 has competed in 8 races across Cup Racing history. 35 career points (4.4 pts/race). 0 top-5 finishes (0% top-5 rate).
+
 ### Anlac — Career Summary
 Anlac has competed in 3 races across Cup Racing history. 32 career points (10.7 pts/race). 0 top-5 finishes (0% top-5 rate).
+
+### Aditya — Career Summary
+Aditya has competed in 5 races across Cup Racing history. 26 career points (5.2 pts/race). 0 top-5 finishes (0% top-5 rate).
 
 ### Francis — Career Summary
 Francis has competed in 2 races across Cup Racing history. 19 career points (9.5 pts/race). 0 top-5 finishes (0% top-5 rate).
@@ -312,17 +318,11 @@ Henly has competed in 2 races across Cup Racing history. 19 career points (9.5 p
 ### Winston — Career Summary
 Winston has competed in 4 races across Cup Racing history. 19 career points (4.8 pts/race). 0 top-5 finishes (0% top-5 rate).
 
-### Aditya — Career Summary
-Aditya has competed in 2 races across Cup Racing history. 11 career points (5.5 pts/race). 0 top-5 finishes (0% top-5 rate).
-
-### Gunz71 — Career Summary
-Gunz71 has competed in 4 races across Cup Racing history. 11 career points (2.8 pts/race). 0 top-5 finishes (0% top-5 rate).
-
 ### Bill — Career Summary
-Bill has competed in 4 races across Cup Racing history. 8 career points (2.0 pts/race). 0 top-5 finishes (0% top-5 rate).
+Bill has competed in 8 races across Cup Racing history. 13 career points (1.6 pts/race). 0 top-5 finishes (0% top-5 rate).
 
 ### Jacob — Career Summary
-Jacob has competed in 4 races across Cup Racing history. 7 career points (1.8 pts/race). 0 top-5 finishes (0% top-5 rate).
+Jacob has competed in 8 races across Cup Racing history. 8 career points (1.0 pts/race). 0 top-5 finishes (0% top-5 rate).
 
 
 # Cup Racing Career Performance Index (CPI)
@@ -334,164 +334,165 @@ average weighted score, peak weighted score, average points rate, average top-5 
 
 | Rank | Driver | CPI | Avg WS | Peak WS | Avg Pts Rate | Avg Top5 Rate | WDCs | WCCs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Josie | 2.750 | 0.764 | 0.972 | 81.3% | 89.8% | 19 | 14 |
-| 2 | James | 1.243 | 0.583 | 0.895 | 67.7% | 81.3% | 5 | 6 |
-| 3 | Toby | 1.120 | 0.417 | 1.034 | 53.5% | 62.9% | 2 | 10 |
-| 4 | Lee | 0.837 | 0.451 | 0.652 | 57.3% | 65.2% | 1 | 6 |
-| 5 | Walnut | 0.574 | 0.359 | 0.791 | 47.0% | 53.3% | 1 | 2 |
-| 6 | Green Kyle | 0.516 | 0.242 | 0.829 | 33.5% | 29.2% | 1 | 3 |
-| 7 | Colin | 0.483 | 0.190 | 0.453 | 37.6% | 21.2% | 0 | 5 |
-| 8 | Allan | 0.452 | 0.254 | 0.573 | 40.2% | 38.1% | 0 | 3 |
-| 9 | Brie | 0.434 | 0.346 | 0.603 | 47.7% | 55.6% | 0 | 1 |
-| 10 | Chris | 0.431 | 0.400 | 0.521 | 42.9% | 48.8% | 0 | 1 |
-| 11 | Dom | 0.427 | 0.398 | 0.608 | 39.5% | 44.3% | 0 | 1 |
-| 12 | Isaac | 0.350 | 0.215 | 0.489 | 33.9% | 28.3% | 0 | 2 |
-| 13 | Alfred | 0.342 | 0.119 | 0.361 | 20.7% | 8.2% | 0 | 4 |
-| 14 | DK | 0.325 | 0.299 | 0.425 | 29.2% | 30.2% | 0 | 1 |
-| 15 | Tawm | 0.322 | 0.258 | 0.515 | 31.3% | 32.4% | 0 | 1 |
-| 16 | Joyce | 0.286 | 0.144 | 0.509 | 26.8% | 12.8% | 0 | 2 |
-| 17 | Nick | 0.271 | 0.290 | 0.427 | 27.3% | 33.3% | 0 | 0 |
-| 18 | Mike | 0.225 | 0.144 | 0.310 | 32.9% | 10.4% | 0 | 1 |
-| 19 | Jerry | 0.222 | 0.209 | 0.345 | 30.4% | 25.0% | 0 | 0 |
-| 20 | Arren | 0.214 | 0.192 | 0.419 | 27.1% | 24.2% | 0 | 0 |
-| 21 | Donald | 0.194 | 0.197 | 0.364 | 21.3% | 20.0% | 0 | 0 |
-| 22 | Kevin | 0.187 | 0.135 | 0.197 | 20.0% | 12.5% | 0 | 1 |
-| 23 | Caleb | 0.185 | 0.130 | 0.313 | 14.8% | 12.0% | 0 | 1 |
-| 24 | Ben | 0.180 | 0.119 | 0.176 | 24.5% | 7.8% | 0 | 1 |
-| 25 | Kevin H | 0.175 | 0.115 | 0.159 | 22.7% | 9.4% | 0 | 1 |
-| 26 | Timmy | 0.172 | 0.113 | 0.185 | 22.2% | 6.3% | 0 | 1 |
-| 27 | Heyzeus | 0.171 | 0.119 | 0.151 | 22.4% | 6.3% | 0 | 1 |
+| 1 | Josie | 2.752 | 0.763 | 0.969 | 82.0% | 90.7% | 19 | 14 |
+| 2 | James | 1.244 | 0.582 | 0.893 | 68.2% | 81.7% | 5 | 6 |
+| 3 | Toby | 1.122 | 0.418 | 1.031 | 54.1% | 63.2% | 2 | 10 |
+| 4 | Lee | 0.837 | 0.447 | 0.650 | 57.6% | 65.4% | 1 | 6 |
+| 5 | Walnut | 0.579 | 0.364 | 0.789 | 47.8% | 54.2% | 1 | 2 |
+| 6 | Green Kyle | 0.516 | 0.240 | 0.827 | 33.6% | 29.2% | 1 | 3 |
+| 7 | Colin | 0.484 | 0.190 | 0.452 | 37.9% | 21.2% | 0 | 5 |
+| 8 | Chris | 0.463 | 0.439 | 0.520 | 46.7% | 53.8% | 0 | 1 |
+| 9 | Allan | 0.453 | 0.254 | 0.572 | 41.0% | 38.1% | 0 | 3 |
+| 10 | Brie | 0.433 | 0.345 | 0.602 | 47.7% | 55.6% | 0 | 1 |
+| 11 | Dom | 0.426 | 0.397 | 0.606 | 39.5% | 44.3% | 0 | 1 |
+| 12 | DK | 0.350 | 0.334 | 0.424 | 32.1% | 33.3% | 0 | 1 |
+| 13 | Isaac | 0.350 | 0.214 | 0.488 | 33.9% | 28.3% | 0 | 2 |
+| 14 | Alfred | 0.342 | 0.119 | 0.360 | 21.0% | 8.2% | 0 | 4 |
+| 15 | Tawm | 0.322 | 0.258 | 0.514 | 31.3% | 32.4% | 0 | 1 |
+| 16 | Joyce | 0.286 | 0.144 | 0.508 | 26.8% | 12.8% | 0 | 2 |
+| 17 | Nick | 0.270 | 0.289 | 0.426 | 27.3% | 33.3% | 0 | 0 |
+| 18 | Mike | 0.225 | 0.144 | 0.309 | 32.9% | 10.4% | 0 | 1 |
+| 19 | Jerry | 0.222 | 0.209 | 0.344 | 30.4% | 25.0% | 0 | 0 |
+| 20 | Arren | 0.216 | 0.191 | 0.418 | 28.1% | 24.2% | 0 | 0 |
+| 21 | Donald | 0.191 | 0.197 | 0.363 | 20.0% | 19.8% | 0 | 0 |
+| 22 | Ben | 0.187 | 0.123 | 0.176 | 26.8% | 7.8% | 0 | 1 |
+| 23 | Kevin | 0.186 | 0.135 | 0.196 | 20.0% | 12.5% | 0 | 1 |
+| 24 | Caleb | 0.184 | 0.129 | 0.312 | 14.8% | 12.0% | 0 | 1 |
+| 25 | Heyzeus | 0.181 | 0.124 | 0.150 | 26.2% | 6.3% | 0 | 1 |
+| 26 | Kevin H | 0.176 | 0.110 | 0.159 | 24.3% | 9.4% | 0 | 1 |
+| 27 | Timmy | 0.173 | 0.113 | 0.185 | 22.9% | 6.3% | 0 | 1 |
 | 28 | Martin | 0.156 | 0.100 | 0.121 | 24.3% | 0% | 0 | 1 |
-| 29 | Samson | 0.140 | 0.144 | 0.259 | 17.2% | 11.3% | 0 | 0 |
+| 29 | Samson | 0.139 | 0.143 | 0.258 | 17.2% | 11.3% | 0 | 0 |
 | 30 | Lucian | 0.137 | 0.114 | 0.114 | 12.0% | 0% | 0 | 1 |
-| 31 | JingTang | 0.136 | 0.126 | 0.292 | 18.4% | 9.9% | 0 | 0 |
+| 31 | JingTang | 0.134 | 0.123 | 0.291 | 18.4% | 9.9% | 0 | 0 |
 | 32 | Vincent | 0.134 | 0.130 | 0.201 | 17.5% | 15.6% | 0 | 0 |
 | 33 | Ghin | 0.132 | 0.088 | 0.130 | 14.2% | 1.0% | 0 | 1 |
-| 34 | Sunny | 0.126 | 0.151 | 0.151 | 13.3% | 12.5% | 0 | 0 |
-| 35 | Calvin | 0.123 | 0.124 | 0.188 | 16.9% | 11.7% | 0 | 0 |
+| 34 | Sunny | 0.125 | 0.150 | 0.150 | 13.3% | 12.5% | 0 | 0 |
+| 35 | Calvin | 0.123 | 0.123 | 0.187 | 16.9% | 11.7% | 0 | 0 |
 | 36 | Ryan | 0.117 | 0.109 | 0.109 | 28.3% | 0% | 0 | 0 |
-| 37 | Abu | 0.109 | 0.119 | 0.164 | 14.4% | 7.6% | 0 | 0 |
-| 38 | Cheese | 0.098 | 0.117 | 0.152 | 13.3% | 3.1% | 0 | 0 |
+| 37 | Abu | 0.108 | 0.119 | 0.164 | 14.4% | 7.6% | 0 | 0 |
+| 38 | Cheese | 0.098 | 0.116 | 0.151 | 13.3% | 3.1% | 0 | 0 |
 | 39 | Luke | 0.096 | 0.091 | 0.105 | 22.1% | 0% | 0 | 0 |
-| 40 | Austin | 0.093 | 0.101 | 0.185 | 11.3% | 5.4% | 0 | 0 |
-| 41 | Michael G | 0.088 | 0.092 | 0.099 | 17.7% | 1.3% | 0 | 0 |
-| 42 | Tim H | 0.087 | 0.096 | 0.096 | 17.0% | 0% | 0 | 0 |
-| 43 | Ivan | 0.076 | 0.089 | 0.098 | 12.8% | 0% | 0 | 0 |
-| 44 | Allen Q | 0.071 | 0.083 | 0.098 | 12.1% | 0% | 0 | 0 |
+| 40 | Michael G | 0.088 | 0.091 | 0.099 | 17.7% | 1.3% | 0 | 0 |
+| 41 | Tim H | 0.087 | 0.096 | 0.096 | 17.0% | 0% | 0 | 0 |
+| 42 | Austin | 0.084 | 0.088 | 0.184 | 9.9% | 4.7% | 0 | 0 |
+| 43 | Ivan | 0.075 | 0.089 | 0.098 | 12.8% | 0% | 0 | 0 |
+| 44 | Allen Q | 0.073 | 0.088 | 0.104 | 11.4% | 0% | 0 | 0 |
 | 45 | Viphu | 0.070 | 0.073 | 0.098 | 13.9% | 0% | 0 | 0 |
-| 46 | Techno | 0.068 | 0.092 | 0.092 | 9.0% | 0% | 0 | 0 |
+| 46 | Techno | 0.068 | 0.091 | 0.091 | 9.0% | 0% | 0 | 0 |
 | 47 | Hana | 0.067 | 0.083 | 0.094 | 10.1% | 0% | 0 | 0 |
-| 48 | James H | 0.067 | 0.088 | 0.088 | 9.0% | 0% | 0 | 0 |
+| 48 | James H | 0.066 | 0.088 | 0.088 | 9.0% | 0% | 0 | 0 |
 | 49 | Alan | 0.066 | 0.092 | 0.092 | 7.5% | 0% | 0 | 0 |
 | 50 | Wild Card | 0.062 | 0.081 | 0.081 | 8.6% | 0% | 0 | 0 |
-| 51 | Edwin | 0.062 | 0.080 | 0.095 | 8.1% | 0% | 0 | 0 |
-| 52 | Lea | 0.059 | 0.078 | 0.078 | 8.2% | 0% | 0 | 0 |
+| 51 | Edwin | 0.062 | 0.080 | 0.094 | 8.1% | 0% | 0 | 0 |
+| 52 | Lea | 0.059 | 0.077 | 0.077 | 8.2% | 0% | 0 | 0 |
 | 53 | Anlac | 0.058 | 0.075 | 0.075 | 8.3% | 0% | 0 | 0 |
 | 54 | Big Mike | 0.055 | 0.079 | 0.081 | 5.7% | 0% | 0 | 0 |
 | 55 | Steven | 0.052 | 0.070 | 0.083 | 6.2% | 0% | 0 | 0 |
 | 56 | Clive | 0.052 | 0.059 | 0.085 | 8.2% | 0% | 0 | 0 |
 | 57 | Francis | 0.044 | 0.066 | 0.066 | 3.7% | 0% | 0 | 0 |
 | 58 | Henly | 0.040 | 0.064 | 0.064 | 2.4% | 0% | 0 | 0 |
-| 59 | Winston | 0.030 | 0.041 | 0.041 | 3.7% | 0% | 0 | 0 |
-| 60 | Aditya | 0.029 | 0.045 | 0.045 | 2.1% | 0% | 0 | 0 |
-| 61 | Gunz71 | 0.016 | 0.021 | 0.021 | 2.1% | 0% | 0 | 0 |
-| 62 | Bill | 0.012 | 0.016 | 0.016 | 1.6% | 0% | 0 | 0 |
-| 63 | Jacob | 0.011 | 0.014 | 0.014 | 1.4% | 0% | 0 | 0 |
+| 59 | Gunz71 | 0.036 | 0.040 | 0.040 | 6.8% | 0% | 0 | 0 |
+| 60 | Winston | 0.030 | 0.041 | 0.041 | 3.7% | 0% | 0 | 0 |
+| 61 | Aditya | 0.029 | 0.043 | 0.045 | 2.5% | 0% | 0 | 0 |
+| 62 | Bill | 0.014 | 0.016 | 0.016 | 2.5% | 0% | 0 | 0 |
+| 63 | Jacob | 0.008 | 0.010 | 0.010 | 1.6% | 0% | 0 | 0 |
+| 64 | Chris Jin | 0.008 | 0.011 | 0.011 | 1.0% | 0% | 0 | 0 |
 
 ## CPI Driver Summaries
 
-### Josie — CPI: 2.750
-Josie holds a CPI of 2.750, with an average weighted score of 0.764 and a career peak of 0.972. Average points rate: 81.3%, average top-5 rate: 89.8%. Championships: 19 WDC, 14 WCC.
+### Josie — CPI: 2.752
+Josie holds a CPI of 2.752, with an average weighted score of 0.763 and a career peak of 0.969. Average points rate: 82.0%, average top-5 rate: 90.7%. Championships: 19 WDC, 14 WCC.
 
-### James — CPI: 1.243
-James holds a CPI of 1.243, with an average weighted score of 0.583 and a career peak of 0.895. Average points rate: 67.7%, average top-5 rate: 81.3%. Championships: 5 WDC, 6 WCC.
+### James — CPI: 1.244
+James holds a CPI of 1.244, with an average weighted score of 0.582 and a career peak of 0.893. Average points rate: 68.2%, average top-5 rate: 81.7%. Championships: 5 WDC, 6 WCC.
 
-### Toby — CPI: 1.120
-Toby holds a CPI of 1.120, with an average weighted score of 0.417 and a career peak of 1.034. Average points rate: 53.5%, average top-5 rate: 62.9%. Championships: 2 WDC, 10 WCC.
+### Toby — CPI: 1.122
+Toby holds a CPI of 1.122, with an average weighted score of 0.418 and a career peak of 1.031. Average points rate: 54.1%, average top-5 rate: 63.2%. Championships: 2 WDC, 10 WCC.
 
 ### Lee — CPI: 0.837
-Lee holds a CPI of 0.837, with an average weighted score of 0.451 and a career peak of 0.652. Average points rate: 57.3%, average top-5 rate: 65.2%. Championships: 1 WDC, 6 WCC.
+Lee holds a CPI of 0.837, with an average weighted score of 0.447 and a career peak of 0.650. Average points rate: 57.6%, average top-5 rate: 65.4%. Championships: 1 WDC, 6 WCC.
 
-### Walnut — CPI: 0.574
-Walnut holds a CPI of 0.574, with an average weighted score of 0.359 and a career peak of 0.791. Average points rate: 47.0%, average top-5 rate: 53.3%. Championships: 1 WDC, 2 WCC.
+### Walnut — CPI: 0.579
+Walnut holds a CPI of 0.579, with an average weighted score of 0.364 and a career peak of 0.789. Average points rate: 47.8%, average top-5 rate: 54.2%. Championships: 1 WDC, 2 WCC.
 
 ### Green Kyle — CPI: 0.516
-Green Kyle holds a CPI of 0.516, with an average weighted score of 0.242 and a career peak of 0.829. Average points rate: 33.5%, average top-5 rate: 29.2%. Championships: 1 WDC, 3 WCC.
+Green Kyle holds a CPI of 0.516, with an average weighted score of 0.240 and a career peak of 0.827. Average points rate: 33.6%, average top-5 rate: 29.2%. Championships: 1 WDC, 3 WCC.
 
-### Colin — CPI: 0.483
-Colin holds a CPI of 0.483, with an average weighted score of 0.190 and a career peak of 0.453. Average points rate: 37.6%, average top-5 rate: 21.2%. Championships: 0 WDC, 5 WCC.
+### Colin — CPI: 0.484
+Colin holds a CPI of 0.484, with an average weighted score of 0.190 and a career peak of 0.452. Average points rate: 37.9%, average top-5 rate: 21.2%. Championships: 0 WDC, 5 WCC.
 
-### Allan — CPI: 0.452
-Allan holds a CPI of 0.452, with an average weighted score of 0.254 and a career peak of 0.573. Average points rate: 40.2%, average top-5 rate: 38.1%. Championships: 0 WDC, 3 WCC.
+### Chris — CPI: 0.463
+Chris holds a CPI of 0.463, with an average weighted score of 0.439 and a career peak of 0.520. Average points rate: 46.7%, average top-5 rate: 53.8%. Championships: 0 WDC, 1 WCC.
 
-### Brie — CPI: 0.434
-Brie holds a CPI of 0.434, with an average weighted score of 0.346 and a career peak of 0.603. Average points rate: 47.7%, average top-5 rate: 55.6%. Championships: 0 WDC, 1 WCC.
+### Allan — CPI: 0.453
+Allan holds a CPI of 0.453, with an average weighted score of 0.254 and a career peak of 0.572. Average points rate: 41.0%, average top-5 rate: 38.1%. Championships: 0 WDC, 3 WCC.
 
-### Chris — CPI: 0.431
-Chris holds a CPI of 0.431, with an average weighted score of 0.400 and a career peak of 0.521. Average points rate: 42.9%, average top-5 rate: 48.8%. Championships: 0 WDC, 1 WCC.
+### Brie — CPI: 0.433
+Brie holds a CPI of 0.433, with an average weighted score of 0.345 and a career peak of 0.602. Average points rate: 47.7%, average top-5 rate: 55.6%. Championships: 0 WDC, 1 WCC.
 
-### Dom — CPI: 0.427
-Dom holds a CPI of 0.427, with an average weighted score of 0.398 and a career peak of 0.608. Average points rate: 39.5%, average top-5 rate: 44.3%. Championships: 0 WDC, 1 WCC.
+### Dom — CPI: 0.426
+Dom holds a CPI of 0.426, with an average weighted score of 0.397 and a career peak of 0.606. Average points rate: 39.5%, average top-5 rate: 44.3%. Championships: 0 WDC, 1 WCC.
+
+### DK — CPI: 0.350
+DK holds a CPI of 0.350, with an average weighted score of 0.334 and a career peak of 0.424. Average points rate: 32.1%, average top-5 rate: 33.3%. Championships: 0 WDC, 1 WCC.
 
 ### Isaac — CPI: 0.350
-Isaac holds a CPI of 0.350, with an average weighted score of 0.215 and a career peak of 0.489. Average points rate: 33.9%, average top-5 rate: 28.3%. Championships: 0 WDC, 2 WCC.
+Isaac holds a CPI of 0.350, with an average weighted score of 0.214 and a career peak of 0.488. Average points rate: 33.9%, average top-5 rate: 28.3%. Championships: 0 WDC, 2 WCC.
 
 ### Alfred — CPI: 0.342
-Alfred holds a CPI of 0.342, with an average weighted score of 0.119 and a career peak of 0.361. Average points rate: 20.7%, average top-5 rate: 8.2%. Championships: 0 WDC, 4 WCC.
-
-### DK — CPI: 0.325
-DK holds a CPI of 0.325, with an average weighted score of 0.299 and a career peak of 0.425. Average points rate: 29.2%, average top-5 rate: 30.2%. Championships: 0 WDC, 1 WCC.
+Alfred holds a CPI of 0.342, with an average weighted score of 0.119 and a career peak of 0.360. Average points rate: 21.0%, average top-5 rate: 8.2%. Championships: 0 WDC, 4 WCC.
 
 ### Tawm — CPI: 0.322
-Tawm holds a CPI of 0.322, with an average weighted score of 0.258 and a career peak of 0.515. Average points rate: 31.3%, average top-5 rate: 32.4%. Championships: 0 WDC, 1 WCC.
+Tawm holds a CPI of 0.322, with an average weighted score of 0.258 and a career peak of 0.514. Average points rate: 31.3%, average top-5 rate: 32.4%. Championships: 0 WDC, 1 WCC.
 
 ### Joyce — CPI: 0.286
-Joyce holds a CPI of 0.286, with an average weighted score of 0.144 and a career peak of 0.509. Average points rate: 26.8%, average top-5 rate: 12.8%. Championships: 0 WDC, 2 WCC.
+Joyce holds a CPI of 0.286, with an average weighted score of 0.144 and a career peak of 0.508. Average points rate: 26.8%, average top-5 rate: 12.8%. Championships: 0 WDC, 2 WCC.
 
-### Nick — CPI: 0.271
-Nick holds a CPI of 0.271, with an average weighted score of 0.290 and a career peak of 0.427. Average points rate: 27.3%, average top-5 rate: 33.3%. Championships: 0 WDC, 0 WCC.
+### Nick — CPI: 0.270
+Nick holds a CPI of 0.270, with an average weighted score of 0.289 and a career peak of 0.426. Average points rate: 27.3%, average top-5 rate: 33.3%. Championships: 0 WDC, 0 WCC.
 
 ### Mike — CPI: 0.225
-Mike holds a CPI of 0.225, with an average weighted score of 0.144 and a career peak of 0.310. Average points rate: 32.9%, average top-5 rate: 10.4%. Championships: 0 WDC, 1 WCC.
+Mike holds a CPI of 0.225, with an average weighted score of 0.144 and a career peak of 0.309. Average points rate: 32.9%, average top-5 rate: 10.4%. Championships: 0 WDC, 1 WCC.
 
 ### Jerry — CPI: 0.222
-Jerry holds a CPI of 0.222, with an average weighted score of 0.209 and a career peak of 0.345. Average points rate: 30.4%, average top-5 rate: 25.0%. Championships: 0 WDC, 0 WCC.
+Jerry holds a CPI of 0.222, with an average weighted score of 0.209 and a career peak of 0.344. Average points rate: 30.4%, average top-5 rate: 25.0%. Championships: 0 WDC, 0 WCC.
 
-### Arren — CPI: 0.214
-Arren holds a CPI of 0.214, with an average weighted score of 0.192 and a career peak of 0.419. Average points rate: 27.1%, average top-5 rate: 24.2%. Championships: 0 WDC, 0 WCC.
+### Arren — CPI: 0.216
+Arren holds a CPI of 0.216, with an average weighted score of 0.191 and a career peak of 0.418. Average points rate: 28.1%, average top-5 rate: 24.2%. Championships: 0 WDC, 0 WCC.
 
-### Donald — CPI: 0.194
-Donald holds a CPI of 0.194, with an average weighted score of 0.197 and a career peak of 0.364. Average points rate: 21.3%, average top-5 rate: 20.0%. Championships: 0 WDC, 0 WCC.
+### Donald — CPI: 0.191
+Donald holds a CPI of 0.191, with an average weighted score of 0.197 and a career peak of 0.363. Average points rate: 20.0%, average top-5 rate: 19.8%. Championships: 0 WDC, 0 WCC.
 
-### Kevin — CPI: 0.187
-Kevin holds a CPI of 0.187, with an average weighted score of 0.135 and a career peak of 0.197. Average points rate: 20.0%, average top-5 rate: 12.5%. Championships: 0 WDC, 1 WCC.
+### Ben — CPI: 0.187
+Ben holds a CPI of 0.187, with an average weighted score of 0.123 and a career peak of 0.176. Average points rate: 26.8%, average top-5 rate: 7.8%. Championships: 0 WDC, 1 WCC.
 
-### Caleb — CPI: 0.185
-Caleb holds a CPI of 0.185, with an average weighted score of 0.130 and a career peak of 0.313. Average points rate: 14.8%, average top-5 rate: 12.0%. Championships: 0 WDC, 1 WCC.
+### Kevin — CPI: 0.186
+Kevin holds a CPI of 0.186, with an average weighted score of 0.135 and a career peak of 0.196. Average points rate: 20.0%, average top-5 rate: 12.5%. Championships: 0 WDC, 1 WCC.
 
-### Ben — CPI: 0.180
-Ben holds a CPI of 0.180, with an average weighted score of 0.119 and a career peak of 0.176. Average points rate: 24.5%, average top-5 rate: 7.8%. Championships: 0 WDC, 1 WCC.
+### Caleb — CPI: 0.184
+Caleb holds a CPI of 0.184, with an average weighted score of 0.129 and a career peak of 0.312. Average points rate: 14.8%, average top-5 rate: 12.0%. Championships: 0 WDC, 1 WCC.
 
-### Kevin H — CPI: 0.175
-Kevin H holds a CPI of 0.175, with an average weighted score of 0.115 and a career peak of 0.159. Average points rate: 22.7%, average top-5 rate: 9.4%. Championships: 0 WDC, 1 WCC.
+### Heyzeus — CPI: 0.181
+Heyzeus holds a CPI of 0.181, with an average weighted score of 0.124 and a career peak of 0.150. Average points rate: 26.2%, average top-5 rate: 6.3%. Championships: 0 WDC, 1 WCC.
 
-### Timmy — CPI: 0.172
-Timmy holds a CPI of 0.172, with an average weighted score of 0.113 and a career peak of 0.185. Average points rate: 22.2%, average top-5 rate: 6.3%. Championships: 0 WDC, 1 WCC.
+### Kevin H — CPI: 0.176
+Kevin H holds a CPI of 0.176, with an average weighted score of 0.110 and a career peak of 0.159. Average points rate: 24.3%, average top-5 rate: 9.4%. Championships: 0 WDC, 1 WCC.
 
-### Heyzeus — CPI: 0.171
-Heyzeus holds a CPI of 0.171, with an average weighted score of 0.119 and a career peak of 0.151. Average points rate: 22.4%, average top-5 rate: 6.3%. Championships: 0 WDC, 1 WCC.
+### Timmy — CPI: 0.173
+Timmy holds a CPI of 0.173, with an average weighted score of 0.113 and a career peak of 0.185. Average points rate: 22.9%, average top-5 rate: 6.3%. Championships: 0 WDC, 1 WCC.
 
 ### Martin — CPI: 0.156
 Martin holds a CPI of 0.156, with an average weighted score of 0.100 and a career peak of 0.121. Average points rate: 24.3%, average top-5 rate: 0%. Championships: 0 WDC, 1 WCC.
 
-### Samson — CPI: 0.140
-Samson holds a CPI of 0.140, with an average weighted score of 0.144 and a career peak of 0.259. Average points rate: 17.2%, average top-5 rate: 11.3%. Championships: 0 WDC, 0 WCC.
+### Samson — CPI: 0.139
+Samson holds a CPI of 0.139, with an average weighted score of 0.143 and a career peak of 0.258. Average points rate: 17.2%, average top-5 rate: 11.3%. Championships: 0 WDC, 0 WCC.
 
 ### Lucian — CPI: 0.137
 Lucian holds a CPI of 0.137, with an average weighted score of 0.114 and a career peak of 0.114. Average points rate: 12.0%, average top-5 rate: 0%. Championships: 0 WDC, 1 WCC.
 
-### JingTang — CPI: 0.136
-JingTang holds a CPI of 0.136, with an average weighted score of 0.126 and a career peak of 0.292. Average points rate: 18.4%, average top-5 rate: 9.9%. Championships: 0 WDC, 0 WCC.
+### JingTang — CPI: 0.134
+JingTang holds a CPI of 0.134, with an average weighted score of 0.123 and a career peak of 0.291. Average points rate: 18.4%, average top-5 rate: 9.9%. Championships: 0 WDC, 0 WCC.
 
 ### Vincent — CPI: 0.134
 Vincent holds a CPI of 0.134, with an average weighted score of 0.130 and a career peak of 0.201. Average points rate: 17.5%, average top-5 rate: 15.6%. Championships: 0 WDC, 0 WCC.
@@ -499,50 +500,50 @@ Vincent holds a CPI of 0.134, with an average weighted score of 0.130 and a care
 ### Ghin — CPI: 0.132
 Ghin holds a CPI of 0.132, with an average weighted score of 0.088 and a career peak of 0.130. Average points rate: 14.2%, average top-5 rate: 1.0%. Championships: 0 WDC, 1 WCC.
 
-### Sunny — CPI: 0.126
-Sunny holds a CPI of 0.126, with an average weighted score of 0.151 and a career peak of 0.151. Average points rate: 13.3%, average top-5 rate: 12.5%. Championships: 0 WDC, 0 WCC.
+### Sunny — CPI: 0.125
+Sunny holds a CPI of 0.125, with an average weighted score of 0.150 and a career peak of 0.150. Average points rate: 13.3%, average top-5 rate: 12.5%. Championships: 0 WDC, 0 WCC.
 
 ### Calvin — CPI: 0.123
-Calvin holds a CPI of 0.123, with an average weighted score of 0.124 and a career peak of 0.188. Average points rate: 16.9%, average top-5 rate: 11.7%. Championships: 0 WDC, 0 WCC.
+Calvin holds a CPI of 0.123, with an average weighted score of 0.123 and a career peak of 0.187. Average points rate: 16.9%, average top-5 rate: 11.7%. Championships: 0 WDC, 0 WCC.
 
 ### Ryan — CPI: 0.117
 Ryan holds a CPI of 0.117, with an average weighted score of 0.109 and a career peak of 0.109. Average points rate: 28.3%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
 
-### Abu — CPI: 0.109
-Abu holds a CPI of 0.109, with an average weighted score of 0.119 and a career peak of 0.164. Average points rate: 14.4%, average top-5 rate: 7.6%. Championships: 0 WDC, 0 WCC.
+### Abu — CPI: 0.108
+Abu holds a CPI of 0.108, with an average weighted score of 0.119 and a career peak of 0.164. Average points rate: 14.4%, average top-5 rate: 7.6%. Championships: 0 WDC, 0 WCC.
 
 ### Cheese — CPI: 0.098
-Cheese holds a CPI of 0.098, with an average weighted score of 0.117 and a career peak of 0.152. Average points rate: 13.3%, average top-5 rate: 3.1%. Championships: 0 WDC, 0 WCC.
+Cheese holds a CPI of 0.098, with an average weighted score of 0.116 and a career peak of 0.151. Average points rate: 13.3%, average top-5 rate: 3.1%. Championships: 0 WDC, 0 WCC.
 
 ### Luke — CPI: 0.096
 Luke holds a CPI of 0.096, with an average weighted score of 0.091 and a career peak of 0.105. Average points rate: 22.1%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
 
-### Austin — CPI: 0.093
-Austin holds a CPI of 0.093, with an average weighted score of 0.101 and a career peak of 0.185. Average points rate: 11.3%, average top-5 rate: 5.4%. Championships: 0 WDC, 0 WCC.
-
 ### Michael G — CPI: 0.088
-Michael G holds a CPI of 0.088, with an average weighted score of 0.092 and a career peak of 0.099. Average points rate: 17.7%, average top-5 rate: 1.3%. Championships: 0 WDC, 0 WCC.
+Michael G holds a CPI of 0.088, with an average weighted score of 0.091 and a career peak of 0.099. Average points rate: 17.7%, average top-5 rate: 1.3%. Championships: 0 WDC, 0 WCC.
 
 ### Tim H — CPI: 0.087
 Tim H holds a CPI of 0.087, with an average weighted score of 0.096 and a career peak of 0.096. Average points rate: 17.0%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
 
-### Ivan — CPI: 0.076
-Ivan holds a CPI of 0.076, with an average weighted score of 0.089 and a career peak of 0.098. Average points rate: 12.8%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
+### Austin — CPI: 0.084
+Austin holds a CPI of 0.084, with an average weighted score of 0.088 and a career peak of 0.184. Average points rate: 9.9%, average top-5 rate: 4.7%. Championships: 0 WDC, 0 WCC.
 
-### Allen Q — CPI: 0.071
-Allen Q holds a CPI of 0.071, with an average weighted score of 0.083 and a career peak of 0.098. Average points rate: 12.1%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
+### Ivan — CPI: 0.075
+Ivan holds a CPI of 0.075, with an average weighted score of 0.089 and a career peak of 0.098. Average points rate: 12.8%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
+
+### Allen Q — CPI: 0.073
+Allen Q holds a CPI of 0.073, with an average weighted score of 0.088 and a career peak of 0.104. Average points rate: 11.4%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
 
 ### Viphu — CPI: 0.070
 Viphu holds a CPI of 0.070, with an average weighted score of 0.073 and a career peak of 0.098. Average points rate: 13.9%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
 
 ### Techno — CPI: 0.068
-Techno holds a CPI of 0.068, with an average weighted score of 0.092 and a career peak of 0.092. Average points rate: 9.0%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
+Techno holds a CPI of 0.068, with an average weighted score of 0.091 and a career peak of 0.091. Average points rate: 9.0%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
 
 ### Hana — CPI: 0.067
 Hana holds a CPI of 0.067, with an average weighted score of 0.083 and a career peak of 0.094. Average points rate: 10.1%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
 
-### James H — CPI: 0.067
-James H holds a CPI of 0.067, with an average weighted score of 0.088 and a career peak of 0.088. Average points rate: 9.0%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
+### James H — CPI: 0.066
+James H holds a CPI of 0.066, with an average weighted score of 0.088 and a career peak of 0.088. Average points rate: 9.0%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
 
 ### Alan — CPI: 0.066
 Alan holds a CPI of 0.066, with an average weighted score of 0.092 and a career peak of 0.092. Average points rate: 7.5%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
@@ -551,10 +552,10 @@ Alan holds a CPI of 0.066, with an average weighted score of 0.092 and a career 
 Wild Card holds a CPI of 0.062, with an average weighted score of 0.081 and a career peak of 0.081. Average points rate: 8.6%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
 
 ### Edwin — CPI: 0.062
-Edwin holds a CPI of 0.062, with an average weighted score of 0.080 and a career peak of 0.095. Average points rate: 8.1%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
+Edwin holds a CPI of 0.062, with an average weighted score of 0.080 and a career peak of 0.094. Average points rate: 8.1%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
 
 ### Lea — CPI: 0.059
-Lea holds a CPI of 0.059, with an average weighted score of 0.078 and a career peak of 0.078. Average points rate: 8.2%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
+Lea holds a CPI of 0.059, with an average weighted score of 0.077 and a career peak of 0.077. Average points rate: 8.2%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
 
 ### Anlac — CPI: 0.058
 Anlac holds a CPI of 0.058, with an average weighted score of 0.075 and a career peak of 0.075. Average points rate: 8.3%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
@@ -574,20 +575,23 @@ Francis holds a CPI of 0.044, with an average weighted score of 0.066 and a care
 ### Henly — CPI: 0.040
 Henly holds a CPI of 0.040, with an average weighted score of 0.064 and a career peak of 0.064. Average points rate: 2.4%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
 
+### Gunz71 — CPI: 0.036
+Gunz71 holds a CPI of 0.036, with an average weighted score of 0.040 and a career peak of 0.040. Average points rate: 6.8%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
+
 ### Winston — CPI: 0.030
 Winston holds a CPI of 0.030, with an average weighted score of 0.041 and a career peak of 0.041. Average points rate: 3.7%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
 
 ### Aditya — CPI: 0.029
-Aditya holds a CPI of 0.029, with an average weighted score of 0.045 and a career peak of 0.045. Average points rate: 2.1%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
+Aditya holds a CPI of 0.029, with an average weighted score of 0.043 and a career peak of 0.045. Average points rate: 2.5%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
 
-### Gunz71 — CPI: 0.016
-Gunz71 holds a CPI of 0.016, with an average weighted score of 0.021 and a career peak of 0.021. Average points rate: 2.1%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
+### Bill — CPI: 0.014
+Bill holds a CPI of 0.014, with an average weighted score of 0.016 and a career peak of 0.016. Average points rate: 2.5%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
 
-### Bill — CPI: 0.012
-Bill holds a CPI of 0.012, with an average weighted score of 0.016 and a career peak of 0.016. Average points rate: 1.6%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
+### Jacob — CPI: 0.008
+Jacob holds a CPI of 0.008, with an average weighted score of 0.010 and a career peak of 0.010. Average points rate: 1.6%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
 
-### Jacob — CPI: 0.011
-Jacob holds a CPI of 0.011, with an average weighted score of 0.014 and a career peak of 0.014. Average points rate: 1.4%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
+### Chris Jin — CPI: 0.008
+Chris Jin holds a CPI of 0.008, with an average weighted score of 0.011 and a career peak of 0.011. Average points rate: 1.0%, average top-5 rate: 0%. Championships: 0 WDC, 0 WCC.
 
 
 # Cup Racing Weighted Score Rankings (WSR)
@@ -605,503 +609,509 @@ The raw score is then adjusted by three multipliers:
 
 | Rank | Driver | Season | W.Score | Win% | Pod% | Top5% | Pts/Race | FL% | Pole% | PtsRate | Field | Pen. | Part. | WDC | WCC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Toby | S14 | 1.0339 | 93.8% | 100.0% | 100.0% | 31.7 | 100.0% | 100.0% | 99.0% | 18 | 0 | 100.0% | Yes | Yes |
-| 2 | Josie | S15 | 0.9718 | 81.3% | 93.8% | 100.0% | 30.8 | 100.0% | 100.0% | 96.1% | 17 | 0 | 100.0% | Yes | Yes |
-| 3 | Josie | S14 | 0.9618 | 81.3% | 100.0% | 100.0% | 30.4 | 75.0% | 62.5% | 95.1% | 18 | 0 | 100.0% | Yes | Yes |
-| 4 | Josie | S23 | 0.9363 | 68.8% | 93.8% | 100.0% | 29.7 | 68.8% | 100.0% | 92.8% | 14 | 0 | 100.0% | Yes | Yes |
-| 5 | Josie | S6 | 0.9310 | 83.3% | 91.7% | 100.0% | 30.3 | 91.7% | 83.3% | 94.8% | 15 | 0 | 100.0% | Yes |  |
-| 6 | James | S4 | 0.8949 | 75.0% | 91.7% | 100.0% | 28.9 | 75.0% | 66.7% | 90.4% | 16 | 0 | 100.0% | Yes | Yes |
-| 7 | Josie | S22 | 0.8903 | 50.0% | 75.0% | 87.5% | 26.1 | 62.5% | 62.5% | 81.4% | 27 | 1 | 100.0% | Yes | Yes |
-| 8 | James | S24a | 0.8753 | 50.0% | 100.0% | 100.0% | 28.7 | 75.0% | 62.5% | 89.6% | 17 | 3 | 100.0% | Yes | Yes |
-| 9 | Josie | S13 | 0.8470 | 50.0% | 87.5% | 93.8% | 28.0 | 87.5% | 100.0% | 87.5% | 15 | 2 | 100.0% | Yes | Yes |
-| 10 | Green Kyle | S8 | 0.8290 | 77.8% | 77.8% | 66.7% | 27.7 | 66.7% | 88.9% | 64.8% | 21 | 0 | 75.0% | Yes |  |
-| 11 | Josie | S10 | 0.8274 | 37.5% | 81.3% | 100.0% | 26.8 | 68.8% | 87.5% | 83.8% | 16 | 0 | 100.0% | Yes | Yes |
-| 12 | Josie | S3 | 0.8160 | 66.7% | 75.0% | 100.0% | 28.2 | 83.3% | 83.3% | 88.0% | 13 | 0 | 100.0% | Yes | Yes |
-| 13 | Josie | S11 | 0.8031 | 43.8% | 87.5% | 100.0% | 27.6 | 68.8% | 87.5% | 86.3% | 14 | 3 | 100.0% | Yes |  |
-| 14 | Josie | S24a | 0.8020 | 50.0% | 100.0% | 100.0% | 27.8 | 25.0% | 37.5% | 86.9% | 17 | 5 | 100.0% |  |  |
-| 15 | Josie | S9 | 0.7932 | 66.7% | 83.3% | 100.0% | 28.4 | 66.7% | 83.3% | 88.8% | 10 | 0 | 100.0% | Yes | Yes |
-| 16 | James | S24b | 0.7928 | 50.0% | 87.5% | 93.8% | 26.0 | 62.5% | 75.0% | 81.3% | 20 | 21 | 100.0% | Yes | Yes |
-| 17 | Walnut | S24a | 0.7914 | 43.8% | 81.3% | 100.0% | 26.1 | 31.3% | 25.0% | 81.6% | 17 | 0 | 100.0% | Yes |  |
-| 18 | Josie | S12 | 0.7800 | 56.3% | 100.0% | 100.0% | 28.8 | 62.5% | 62.5% | 90.6% | 10 | 5 | 100.0% | Yes | Yes |
-| 19 | Josie | S25 | 0.7779 | 43.8% | 93.8% | 100.0% | 27.4 | 43.8% | 62.5% | 85.5% | 13 | 3 | 100.0% | Yes | Yes |
-| 20 | Josie | S24b | 0.7688 | 25.0% | 87.5% | 100.0% | 25.5 | 25.0% | 25.0% | 79.7% | 20 | 1 | 100.0% |  |  |
-| 21 | Josie | S26a | 0.7500 | 75.0% | 75.0% | 25.0% | 28.8 | 75.0% | 100.0% | 22.5% | 22 | 0 | 25.0% |  |  |
-| 22 | Josie | S2 | 0.7380 | 66.7% | 66.7% | 83.3% | 27.5 | 50.0% | 58.3% | 80.9% | 14 | 0 | 100.0% | Yes |  |
-| 23 | Josie | S1 | 0.7367 | 44.4% | 88.9% | 88.9% | 29.1 | 88.9% | 100.0% | 85.6% | 8 | 0 | 100.0% | Yes | Yes |
-| 24 | James | S21 | 0.7265 | 56.3% | 81.3% | 93.8% | 26.6 | 93.8% | 100.0% | 83.2% | 10 | 9 | 100.0% | Yes |  |
-| 25 | Josie | S19 | 0.7261 | 56.3% | 75.0% | 81.3% | 25.7 | 43.8% | 37.5% | 80.3% | 18 | 5 | 100.0% | Yes | Yes |
-| 26 | Josie | S7 | 0.7209 | 41.7% | 75.0% | 91.7% | 26.9 | 83.3% | 91.7% | 84.1% | 11 | 0 | 100.0% | Yes | Yes |
-| 27 | James | S25 | 0.7173 | 37.5% | 100.0% | 100.0% | 26.3 | 56.3% | 37.5% | 82.2% | 13 | 21 | 100.0% |  |  |
-| 28 | Josie | S17 | 0.7130 | 50.0% | 75.0% | 87.5% | 26.8 | 62.5% | 87.5% | 84.4% | 14 | 7 | 100.0% | Yes |  |
-| 29 | Josie | S20 | 0.7012 | 37.5% | 75.0% | 100.0% | 24.7 | 62.5% | 50.0% | 77.1% | 17 | 8 | 100.0% | Yes | Yes |
-| 30 | James | S13 | 0.6934 | 37.5% | 75.0% | 93.8% | 24.7 | 12.5% | 0% | 77.1% | 15 | 0 | 100.0% |  |  |
-| 31 | Josie | S5 | 0.6904 | 33.3% | 75.0% | 83.3% | 25.5 | 75.0% | 91.7% | 79.7% | 13 | 0 | 100.0% | Yes |  |
-| 32 | Josie | S21 | 0.6814 | 37.5% | 93.8% | 100.0% | 25.6 | 6.3% | 0% | 79.9% | 10 | 2 | 100.0% |  |  |
-| 33 | James | S12 | 0.6782 | 31.3% | 87.5% | 93.8% | 25.6 | 37.5% | 37.5% | 80.5% | 10 | 2 | 100.0% |  |  |
-| 34 | Josie | S16 | 0.6770 | 53.3% | 66.7% | 68.8% | 25.4 | 66.7% | 80.0% | 75.0% | 15 | 5 | 93.8% |  |  |
-| 35 | Toby | S16 | 0.6683 | 25.0% | 87.5% | 100.0% | 24.3 | 18.8% | 12.5% | 76.4% | 15 | 4 | 100.0% | Yes | Yes |
-| 36 | James | S10 | 0.6676 | 33.3% | 91.7% | 68.8% | 24.9 | 33.3% | 0% | 58.4% | 16 | 0 | 75.0% |  |  |
-| 37 | James | S18a | 0.6654 | 25.0% | 81.3% | 87.5% | 24.4 | 62.5% | 62.5% | 76.8% | 18 | 4 | 100.0% | Yes | Yes |
-| 38 | Lee | S18a | 0.6520 | 12.5% | 75.0% | 100.0% | 24.1 | 25.0% | 25.0% | 76.0% | 18 | 0 | 100.0% |  | Yes |
-| 39 | Lee | S18b | 0.6497 | 18.8% | 75.0% | 93.8% | 24.8 | 31.3% | 50.0% | 78.0% | 15 | 0 | 100.0% | Yes |  |
-| 40 | Lee | S24a | 0.6465 | 41.7% | 75.0% | 68.8% | 25.9 | 58.3% | 66.7% | 60.7% | 17 | 7 | 75.0% |  |  |
-| 41 | James | S23 | 0.6393 | 25.0% | 87.5% | 93.8% | 24.6 | 31.3% | 0% | 76.8% | 14 | 5 | 100.0% |  |  |
-| 42 | James | S2 | 0.6392 | 25.0% | 66.7% | 91.7% | 25.3 | 50.0% | 41.7% | 74.5% | 14 | 0 | 100.0% |  | Yes |
-| 43 | Josie | S18a | 0.6328 | 31.3% | 68.8% | 75.0% | 24.1 | 93.8% | 100.0% | 76.0% | 18 | 15 | 100.0% |  |  |
-| 44 | Lee | S11 | 0.6179 | 43.8% | 75.0% | 81.3% | 23.9 | 18.8% | 0% | 74.8% | 14 | 5 | 100.0% |  | Yes |
-| 45 | Josie | S18b | 0.6167 | 37.5% | 56.3% | 81.3% | 24.6 | 100.0% | 100.0% | 77.6% | 15 | 7 | 100.0% |  |  |
-| 46 | Lee | S7 | 0.6127 | 41.7% | 75.0% | 83.3% | 24.9 | 8.3% | 8.3% | 77.9% | 11 | 0 | 100.0% |  | Yes |
-| 47 | Josie | S4 | 0.6099 | 8.3% | 83.3% | 83.3% | 23.8 | 25.0% | 33.3% | 74.2% | 16 | 0 | 100.0% |  |  |
-| 48 | Dom | S5 | 0.6076 | 45.5% | 63.6% | 83.3% | 24.2 | 18.2% | 9.1% | 69.3% | 13 | 0 | 91.7% |  | Yes |
-| 49 | Brie | S1 | 0.6027 | 44.4% | 77.8% | 88.9% | 25.1 | 11.1% | 0% | 73.9% | 8 | 0 | 100.0% |  |  |
-| 50 | James | S6 | 0.5948 | 8.3% | 75.0% | 100.0% | 23.4 | 0% | 16.7% | 73.2% | 15 | 0 | 100.0% |  |  |
-| 51 | James | S17 | 0.5829 | 18.8% | 62.5% | 93.8% | 23.0 | 37.5% | 12.5% | 72.4% | 14 | 4 | 100.0% |  | Yes |
-| 52 | James | S19 | 0.5812 | 31.3% | 56.3% | 81.3% | 22.2 | 37.5% | 37.5% | 69.3% | 18 | 10 | 100.0% |  |  |
-| 53 | James | S16 | 0.5797 | 6.3% | 87.5% | 93.8% | 23.4 | 12.5% | 12.5% | 73.8% | 15 | 8 | 100.0% |  |  |
-| 54 | Allan | S24a | 0.5732 | 6.3% | 68.8% | 93.8% | 22.2 | 0% | 12.5% | 69.3% | 17 | 3 | 100.0% |  | Yes |
-| 55 | Toby | S17 | 0.5715 | 6.3% | 81.3% | 100.0% | 22.9 | 0% | 0% | 72.2% | 14 | 5 | 100.0% |  |  |
-| 56 | Walnut | S21 | 0.5599 | 6.3% | 68.8% | 100.0% | 22.9 | 0% | 0% | 71.7% | 10 | 0 | 100.0% |  | Yes |
-| 57 | James | S9 | 0.5567 | 8.3% | 83.3% | 83.3% | 23.5 | 33.3% | 16.7% | 73.4% | 10 | 0 | 100.0% |  |  |
-| 58 | James | S22 | 0.5553 | 16.7% | 66.7% | 62.5% | 22.3 | 25.0% | 0% | 52.3% | 27 | 6 | 75.0% |  |  |
-| 59 | Toby | S18b | 0.5464 | 12.5% | 50.0% | 93.8% | 22.1 | 25.0% | 25.0% | 69.7% | 15 | 0 | 100.0% |  | Yes |
-| 60 | Walnut | S14 | 0.5437 | 12.5% | 100.0% | 50.0% | 25.3 | 0% | 0% | 39.5% | 18 | 0 | 50.0% |  |  |
-| 61 | Lee | S10 | 0.5435 | 18.8% | 62.5% | 68.8% | 21.1 | 0% | 12.5% | 66.0% | 16 | 0 | 100.0% |  |  |
-| 62 | Lee | S25 | 0.5316 | 18.8% | 68.8% | 87.5% | 21.9 | 0% | 0% | 68.4% | 13 | 5 | 100.0% |  |  |
-| 63 | Toby | S11 | 0.5311 | 0% | 75.0% | 93.8% | 21.7 | 0% | 0% | 67.8% | 14 | 4 | 100.0% |  |  |
-| 64 | Chris | S24b | 0.5212 | 18.8% | 43.8% | 75.0% | 20.9 | 6.3% | 0% | 65.2% | 20 | 2 | 100.0% |  | Yes |
-| 65 | Tawm | S3 | 0.5152 | 11.1% | 77.8% | 75.0% | 23.3 | 0% | 0% | 54.7% | 13 | 0 | 75.0% |  |  |
-| 66 | Toby | S20 | 0.5128 | 25.0% | 50.0% | 75.0% | 20.4 | 0% | 0% | 63.7% | 17 | 3 | 100.0% |  | Yes |
-| 67 | James | S20 | 0.5107 | 12.5% | 56.3% | 75.0% | 20.2 | 12.5% | 0% | 63.1% | 17 | 2 | 100.0% |  |  |
-| 68 | Joyce | S14 | 0.5089 | 0% | 62.5% | 81.3% | 21.6 | 0% | 0% | 67.6% | 18 | 0 | 100.0% |  |  |
-| 69 | Brie | S7 | 0.5077 | 0% | 75.0% | 91.7% | 21.7 | 0% | 0% | 67.7% | 11 | 0 | 100.0% |  |  |
-| 70 | Lee | S12 | 0.5055 | 6.3% | 62.5% | 93.8% | 21.4 | 0% | 0% | 67.3% | 10 | 2 | 100.0% |  |  |
-| 71 | Josie | S8 | 0.5010 | 0% | 50.0% | 83.3% | 19.8 | 0% | 25.0% | 62.0% | 21 | 0 | 100.0% |  |  |
-| 72 | Lee | S17 | 0.4962 | 12.5% | 56.3% | 75.0% | 21.3 | 0% | 0% | 67.1% | 14 | 2 | 100.0% |  | Yes |
-| 73 | James | S1 | 0.4891 | 11.1% | 66.7% | 88.9% | 22.2 | 0% | 0% | 65.4% | 8 | 0 | 100.0% |  |  |
-| 74 | Isaac | S2 | 0.4890 | 0% | 75.0% | 75.0% | 21.3 | 0% | 0% | 62.7% | 14 | 0 | 100.0% |  | Yes |
-| 75 | Lee | S14 | 0.4848 | 6.3% | 62.5% | 81.3% | 21.4 | 6.3% | 0% | 67.0% | 18 | 5 | 100.0% |  |  |
-| 76 | Brie | S3 | 0.4841 | 0% | 66.7% | 83.3% | 21.1 | 0% | 0% | 65.9% | 13 | 0 | 100.0% |  |  |
-| 77 | James | S15 | 0.4771 | 6.3% | 68.8% | 81.3% | 21.8 | 0% | 0% | 68.0% | 17 | 9 | 100.0% |  |  |
-| 78 | Toby | S18a | 0.4727 | 18.8% | 43.8% | 81.3% | 21.2 | 6.3% | 0% | 66.7% | 18 | 5 | 100.0% |  |  |
-| 79 | Green Kyle | S6 | 0.4726 | 0% | 58.3% | 83.3% | 20.3 | 0% | 0% | 63.3% | 15 | 0 | 100.0% |  | Yes |
-| 80 | Chris | S22 | 0.4725 | 16.7% | 50.0% | 56.3% | 19.7 | 0% | 0% | 46.1% | 27 | 5 | 75.0% |  |  |
-| 81 | Lee | S26a | 0.4714 | 25.0% | 75.0% | 18.8% | 22.0 | 25.0% | 0% | 17.2% | 22 | 0 | 25.0% |  |  |
-| 82 | James | S14 | 0.4714 | 12.5% | 37.5% | 87.5% | 21.3 | 18.8% | 37.5% | 66.6% | 18 | 10 | 100.0% |  |  |
-| 83 | James | S7 | 0.4705 | 22.2% | 66.7% | 58.3% | 23.2 | 0% | 0% | 54.4% | 11 | 0 | 75.0% |  |  |
-| 84 | Toby | S10 | 0.4703 | 6.3% | 31.3% | 87.5% | 20.0 | 0% | 0% | 62.5% | 16 | 0 | 100.0% |  | Yes |
-| 85 | Dom | S4 | 0.4698 | 22.2% | 55.6% | 58.3% | 22.0 | 0% | 0% | 51.6% | 16 | 0 | 75.0% |  |  |
-| 86 | Walnut | S22 | 0.4683 | 6.3% | 43.8% | 56.3% | 18.9 | 6.3% | 0% | 59.2% | 27 | 2 | 100.0% |  |  |
-| 87 | Brie | S14 | 0.4626 | 0% | 43.8% | 93.8% | 20.4 | 0% | 0% | 63.9% | 18 | 3 | 100.0% |  |  |
-| 88 | Lee | S16 | 0.4617 | 16.7% | 33.3% | 75.0% | 21.3 | 0% | 0% | 50.4% | 15 | 0 | 75.0% |  | Yes |
-| 89 | Tawm | S2 | 0.4613 | 11.1% | 55.6% | 75.0% | 21.7 | 0% | 0% | 47.8% | 14 | 0 | 75.0% |  |  |
-| 90 | Dom | S19 | 0.4587 | 0% | 58.3% | 68.8% | 21.4 | 8.3% | 16.7% | 50.2% | 18 | 5 | 75.0% |  |  |
-| 91 | James | S5 | 0.4581 | 11.1% | 55.6% | 75.0% | 21.7 | 0% | 0% | 50.8% | 13 | 0 | 75.0% |  |  |
-| 92 | Dom | S20 | 0.4566 | 30.0% | 60.0% | 43.8% | 21.4 | 20.0% | 20.0% | 41.8% | 17 | 10 | 62.5% |  |  |
-| 93 | Brie | S12 | 0.4554 | 0% | 43.8% | 93.8% | 20.4 | 0% | 0% | 64.4% | 10 | 1 | 100.0% |  |  |
-| 94 | Colin | S14 | 0.4533 | 0% | 66.7% | 62.5% | 20.8 | 0% | 0% | 48.6% | 18 | 0 | 75.0% |  |  |
-| 95 | Brie | S8 | 0.4522 | 16.7% | 41.7% | 50.0% | 20.1 | 25.0% | 0% | 62.8% | 21 | 0 | 100.0% |  | Yes |
-| 96 | Isaac | S3 | 0.4498 | 8.3% | 58.3% | 66.7% | 20.8 | 0% | 0% | 64.8% | 13 | 0 | 100.0% |  |  |
-| 97 | Lee | S6 | 0.4495 | 0% | 66.7% | 66.7% | 21.3 | 0% | 0% | 50.0% | 15 | 0 | 75.0% |  |  |
-| 98 | James | S18b | 0.4483 | 18.8% | 62.5% | 75.0% | 19.6 | 0% | 0% | 61.6% | 15 | 37 | 100.0% |  |  |
-| 99 | Allan | S21 | 0.4460 | 0% | 31.3% | 100.0% | 20.1 | 0% | 0% | 62.7% | 10 | 0 | 100.0% |  | Yes |
-| 100 | James | S11 | 0.4404 | 12.5% | 31.3% | 87.5% | 20.4 | 12.5% | 12.5% | 63.9% | 14 | 7 | 100.0% |  |  |
-| 101 | James | S26a | 0.4282 | 0% | 100.0% | 25.0% | 23.0 | 0% | 0% | 18.0% | 22 | 8 | 25.0% |  |  |
-| 102 | Nick | S8 | 0.4268 | 0% | 33.3% | 75.0% | 18.3 | 8.3% | 8.3% | 57.0% | 21 | 0 | 100.0% |  |  |
-| 103 | DK | S22 | 0.4255 | 0% | 50.0% | 43.8% | 18.8 | 8.3% | 33.3% | 43.9% | 27 | 4 | 75.0% |  |  |
-| 104 | James | S3 | 0.4193 | 11.1% | 44.4% | 58.3% | 20.9 | 22.2% | 22.2% | 49.0% | 13 | 0 | 75.0% |  |  |
-| 105 | Arren | S24a | 0.4190 | 0% | 41.7% | 68.8% | 19.8 | 25.0% | 0% | 46.5% | 17 | 3 | 75.0% |  |  |
-| 106 | Brie | S16 | 0.4168 | 12.5% | 50.0% | 43.8% | 22.1 | 12.5% | 0% | 34.8% | 15 | 0 | 50.0% |  |  |
-| 107 | Isaac | S1 | 0.4163 | 0% | 33.3% | 100.0% | 20.9 | 0% | 0% | 61.4% | 8 | 0 | 100.0% |  |  |
-| 108 | Toby | S19 | 0.4140 | 0% | 43.8% | 62.5% | 18.7 | 0% | 0% | 58.4% | 18 | 2 | 100.0% |  | Yes |
-| 109 | Toby | S9 | 0.4111 | 8.3% | 41.7% | 75.0% | 20.2 | 0% | 0% | 63.0% | 10 | 0 | 100.0% |  | Yes |
-| 110 | Lee | S23 | 0.4062 | 6.3% | 37.5% | 62.5% | 18.7 | 0% | 0% | 58.4% | 14 | 0 | 100.0% |  |  |
-| 111 | Green Kyle | S24a | 0.4024 | 0% | 60.0% | 62.5% | 20.3 | 0% | 0% | 39.6% | 17 | 9 | 62.5% |  |  |
-| 112 | Chris | S24a | 0.3989 | 25.0% | 37.5% | 37.5% | 20.9 | 12.5% | 0% | 32.6% | 17 | 1 | 50.0% |  |  |
-| 113 | Isaac | S4 | 0.3989 | 0% | 33.3% | 75.0% | 18.9 | 0% | 0% | 59.1% | 16 | 0 | 100.0% |  | Yes |
-| 114 | Brie | S5 | 0.3888 | 0% | 33.3% | 75.0% | 19.5 | 0% | 0% | 60.9% | 13 | 0 | 100.0% |  |  |
-| 115 | Green Kyle | S9 | 0.3824 | 8.3% | 33.3% | 75.0% | 18.7 | 0% | 0% | 58.3% | 10 | 0 | 100.0% |  |  |
-| 116 | Chris | S23 | 0.3799 | 0% | 37.5% | 56.3% | 18.8 | 0% | 0% | 58.6% | 14 | 0 | 100.0% |  |  |
-| 117 | Brie | S2 | 0.3725 | 0% | 33.3% | 66.7% | 21.0 | 0% | 0% | 46.3% | 14 | 0 | 75.0% |  |  |
-| 118 | Lee | S13 | 0.3720 | 7.1% | 42.9% | 56.3% | 18.5 | 0% | 0% | 50.6% | 15 | 5 | 87.5% |  |  |
-| 119 | Toby | S15 | 0.3699 | 0% | 33.3% | 62.5% | 19.7 | 0% | 0% | 46.1% | 17 | 0 | 75.0% |  | Yes |
-| 120 | Tawm | S1 | 0.3696 | 0% | 50.0% | 66.7% | 21.2 | 0% | 0% | 41.5% | 8 | 0 | 66.7% |  |  |
-| 121 | Isaac | S6 | 0.3659 | 11.1% | 22.2% | 58.3% | 20.4 | 11.1% | 0% | 47.9% | 15 | 0 | 75.0% |  |  |
-| 122 | DK | S24b | 0.3653 | 0% | 57.1% | 31.3% | 19.3 | 0% | 0% | 26.4% | 20 | 0 | 43.8% |  | Yes |
-| 123 | Nick | S14 | 0.3646 | 0% | 75.0% | 25.0% | 21.5 | 0% | 0% | 16.8% | 18 | 0 | 25.0% |  |  |
-| 124 | Donald | S24a | 0.3636 | 8.3% | 33.3% | 56.3% | 18.5 | 0% | 0% | 43.4% | 17 | 4 | 75.0% |  |  |
-| 125 | Toby | S13 | 0.3624 | 0% | 18.8% | 68.8% | 17.8 | 0% | 0% | 55.7% | 15 | 0 | 100.0% |  | Yes |
-| 126 | Tawm | S14 | 0.3616 | 0% | 50.0% | 56.3% | 19.1 | 0% | 0% | 44.7% | 18 | 5 | 75.0% |  |  |
-| 127 | Alfred | S24a | 0.3611 | 0% | 50.0% | 50.0% | 20.4 | 0% | 0% | 31.8% | 17 | 5 | 50.0% |  | Yes |
-| 128 | Lee | S15 | 0.3607 | 0% | 41.7% | 50.0% | 19.6 | 0% | 0% | 45.9% | 17 | 0 | 75.0% |  |  |
-| 129 | Lee | S20 | 0.3589 | 9.1% | 45.5% | 50.0% | 17.6 | 9.1% | 0% | 37.9% | 17 | 6 | 68.8% |  |  |
-| 130 | Brie | S13 | 0.3565 | 8.3% | 41.7% | 56.3% | 18.7 | 0% | 0% | 43.8% | 15 | 12 | 75.0% |  |  |
-| 131 | Lee | S21 | 0.3563 | 0% | 33.3% | 68.8% | 20.1 | 0% | 0% | 47.1% | 10 | 3 | 75.0% |  |  |
-| 132 | Lee | S22 | 0.3549 | 12.5% | 25.0% | 43.8% | 15.8 | 6.3% | 12.5% | 49.4% | 27 | 8 | 100.0% |  |  |
-| 133 | Brie | S10 | 0.3544 | 0% | 18.8% | 62.5% | 17.9 | 0% | 0% | 55.9% | 16 | 0 | 100.0% |  |  |
-| 134 | Colin | S9 | 0.3524 | 11.1% | 22.2% | 66.7% | 20.4 | 0% | 0% | 47.9% | 10 | 0 | 75.0% |  |  |
-| 135 | Lee | S8 | 0.3510 | 8.3% | 25.0% | 50.0% | 16.8 | 0% | 0% | 52.6% | 21 | 0 | 100.0% |  |  |
-| 136 | Jerry | S18b | 0.3450 | 8.3% | 33.3% | 43.8% | 18.3 | 41.7% | 33.3% | 43.3% | 15 | 4 | 75.0% |  |  |
-| 137 | Tawm | S8 | 0.3423 | 22.2% | 33.3% | 25.0% | 17.2 | 11.1% | 0% | 40.4% | 21 | 0 | 75.0% |  | Yes |
-| 138 | Brie | S17 | 0.3400 | 8.3% | 16.7% | 56.3% | 18.8 | 0% | 0% | 44.3% | 14 | 0 | 75.0% |  |  |
-| 139 | Lee | S24b | 0.3385 | 6.3% | 18.8% | 50.0% | 16.9 | 0% | 0% | 52.7% | 20 | 2 | 100.0% |  |  |
-| 140 | Walnut | S18b | 0.3380 | 6.3% | 18.8% | 62.5% | 17.8 | 0% | 0% | 56.1% | 15 | 1 | 100.0% |  | Yes |
-| 141 | Brie | S18a | 0.3325 | 6.3% | 12.5% | 62.5% | 17.9 | 6.3% | 0% | 56.5% | 18 | 3 | 100.0% |  |  |
-| 142 | Brie | S11 | 0.3315 | 0% | 12.5% | 68.8% | 18.1 | 0% | 0% | 56.4% | 14 | 3 | 100.0% |  |  |
-| 143 | Lee | S19 | 0.3290 | 0% | 25.0% | 62.5% | 16.8 | 0% | 0% | 52.3% | 18 | 8 | 100.0% |  |  |
-| 144 | Walnut | S24b | 0.3252 | 0% | 18.8% | 62.5% | 16.8 | 0% | 0% | 52.5% | 20 | 9 | 100.0% |  |  |
-| 145 | Isaac | S10 | 0.3249 | 0% | 28.6% | 43.8% | 17.6 | 0% | 0% | 48.0% | 16 | 0 | 87.5% |  |  |
-| 146 | Green Kyle | S5 | 0.3243 | 11.1% | 33.3% | 41.7% | 18.6 | 0% | 0% | 43.5% | 13 | 0 | 75.0% |  |  |
-| 147 | Walnut | S23 | 0.3188 | 0% | 31.3% | 50.0% | 17.3 | 0% | 0% | 53.9% | 14 | 4 | 100.0% |  |  |
-| 148 | Walnut | S17 | 0.3140 | 16.7% | 33.3% | 31.3% | 19.5 | 0% | 0% | 23.0% | 14 | 2 | 37.5% |  |  |
-| 149 | Caleb | S14 | 0.3131 | 0% | 37.5% | 37.5% | 19.4 | 0% | 0% | 30.3% | 18 | 0 | 50.0% |  | Yes |
-| 150 | Lee | S9 | 0.3127 | 0% | 25.0% | 58.3% | 17.9 | 0% | 0% | 56.0% | 10 | 0 | 100.0% |  |  |
-| 151 | Lee | S4 | 0.3126 | 0% | 25.0% | 50.0% | 16.9 | 0% | 0% | 52.9% | 16 | 0 | 100.0% |  |  |
-| 152 | Mike | S16 | 0.3095 | 0% | 6.3% | 56.3% | 17.8 | 0% | 0% | 55.9% | 15 | 0 | 100.0% |  |  |
-| 153 | Brie | S15 | 0.3090 | 0% | 36.4% | 56.3% | 17.8 | 0% | 0% | 38.3% | 17 | 8 | 68.8% |  |  |
-| 154 | Walnut | S25 | 0.3090 | 0% | 16.7% | 68.8% | 18.8 | 0% | 0% | 44.1% | 13 | 8 | 75.0% |  |  |
-| 155 | Allan | S20 | 0.3074 | 0% | 25.0% | 43.8% | 16.7 | 0% | 50.0% | 39.1% | 17 | 5 | 75.0% |  |  |
-| 156 | Dom | S18a | 0.3036 | 25.0% | 25.0% | 12.5% | 19.8 | 0% | 50.0% | 15.6% | 18 | 0 | 25.0% |  |  |
-| 157 | Arren | S25 | 0.3022 | 0% | 7.1% | 62.5% | 17.6 | 0% | 0% | 48.0% | 13 | 1 | 87.5% |  |  |
-| 158 | Colin | S3 | 0.3021 | 11.1% | 11.1% | 50.0% | 19.1 | 0% | 0% | 44.8% | 13 | 0 | 75.0% |  |  |
-| 159 | Walnut | S13 | 0.2998 | 0% | 18.8% | 50.0% | 16.4 | 0% | 0% | 51.4% | 15 | 2 | 100.0% |  |  |
-| 160 | Jerry | S5 | 0.2998 | 0% | 25.0% | 50.0% | 16.8 | 0% | 0% | 52.6% | 13 | 0 | 100.0% |  |  |
-| 161 | Lee | S5 | 0.2964 | 8.3% | 25.0% | 33.3% | 17.7 | 8.3% | 0% | 55.2% | 13 | 0 | 100.0% |  | Yes |
-| 162 | Walnut | S18a | 0.2930 | 0% | 12.5% | 62.5% | 17.4 | 0% | 0% | 54.7% | 18 | 7 | 100.0% |  |  |
-| 163 | DK | S24a | 0.2921 | 0% | 37.5% | 25.0% | 18.4 | 0% | 0% | 28.7% | 17 | 0 | 50.0% |  |  |
-| 164 | JingTang | S8 | 0.2920 | 0% | 33.3% | 33.3% | 16.0 | 0% | 0% | 37.5% | 21 | 0 | 75.0% |  |  |
-| 165 | Green Kyle | S13 | 0.2897 | 0% | 25.0% | 37.5% | 17.3 | 0% | 0% | 40.4% | 15 | 0 | 75.0% |  |  |
-| 166 | Donald | S22 | 0.2893 | 10.0% | 20.0% | 31.3% | 16.0 | 0% | 0% | 31.3% | 27 | 5 | 62.5% |  |  |
-| 167 | Tawm | S15 | 0.2880 | 0% | 37.5% | 31.3% | 18.9 | 0% | 0% | 29.5% | 17 | 1 | 50.0% |  |  |
-| 168 | DK | S23 | 0.2800 | 0% | 14.3% | 43.8% | 16.9 | 0% | 0% | 46.1% | 14 | 0 | 87.5% |  |  |
-| 169 | Allan | S19 | 0.2762 | 0% | 12.5% | 43.8% | 16.4 | 0% | 0% | 51.4% | 18 | 4 | 100.0% |  |  |
-| 170 | Arren | S22 | 0.2712 | 0% | 25.0% | 25.0% | 15.5 | 0% | 0% | 24.2% | 27 | 0 | 50.0% |  |  |
-| 171 | James | S8 | 0.2698 | 0% | 16.7% | 33.3% | 16.0 | 0% | 0% | 50.0% | 21 | 0 | 100.0% |  |  |
-| 172 | Colin | S8 | 0.2698 | 0% | 8.3% | 41.7% | 16.0 | 0% | 0% | 50.0% | 21 | 0 | 100.0% |  |  |
-| 173 | Tawm | S7 | 0.2696 | 0% | 11.1% | 50.0% | 18.2 | 11.1% | 0% | 42.7% | 11 | 0 | 75.0% |  |  |
-| 174 | Green Kyle | S10 | 0.2684 | 8.3% | 8.3% | 37.5% | 16.3 | 0% | 0% | 38.3% | 16 | 0 | 75.0% |  |  |
-| 175 | Tawm | S12 | 0.2670 | 8.3% | 8.3% | 43.8% | 18.1 | 0% | 0% | 42.7% | 10 | 2 | 75.0% |  |  |
-| 176 | Caleb | S2 | 0.2644 | 0% | 11.1% | 50.0% | 17.2 | 0% | 0% | 38.0% | 14 | 0 | 75.0% |  |  |
-| 177 | Green Kyle | S16 | 0.2617 | 0% | 12.5% | 37.5% | 18.8 | 0% | 0% | 29.5% | 15 | 0 | 50.0% |  |  |
-| 178 | Samson | S14 | 0.2588 | 0% | 33.3% | 25.0% | 17.8 | 0% | 0% | 20.9% | 18 | 0 | 37.5% |  |  |
-| 179 | Brie | S4 | 0.2561 | 0% | 11.1% | 41.7% | 17.1 | 0% | 0% | 40.1% | 16 | 0 | 75.0% |  |  |
-| 180 | Colin | S2 | 0.2544 | 0% | 22.2% | 33.3% | 17.3 | 0% | 0% | 38.2% | 14 | 0 | 75.0% |  |  |
-| 181 | Dom | S18b | 0.2512 | 12.5% | 25.0% | 12.5% | 17.5 | 25.0% | 0% | 27.6% | 15 | 0 | 50.0% |  |  |
-| 182 | Brie | S19 | 0.2478 | 6.3% | 18.8% | 31.3% | 14.6 | 0% | 0% | 45.5% | 18 | 17 | 100.0% |  |  |
-| 183 | Mike | S15 | 0.2423 | 0% | 6.3% | 43.8% | 15.7 | 0% | 0% | 49.0% | 17 | 3 | 100.0% |  |  |
-| 184 | Walnut | S15 | 0.2401 | 16.7% | 16.7% | 25.0% | 16.4 | 0% | 0% | 38.5% | 17 | 7 | 75.0% |  |  |
-| 185 | Colin | S10 | 0.2397 | 6.3% | 6.3% | 25.0% | 15.7 | 0% | 0% | 49.0% | 16 | 0 | 100.0% |  |  |
-| 186 | Dom | S22 | 0.2393 | 0% | 0% | 31.3% | 17.8 | 0% | 0% | 20.9% | 27 | 0 | 37.5% |  |  |
-| 187 | Colin | S15 | 0.2379 | 0% | 25.0% | 25.0% | 15.3 | 0% | 0% | 35.9% | 17 | 0 | 75.0% |  |  |
-| 188 | Colin | S7 | 0.2352 | 0% | 0% | 50.0% | 17.2 | 0% | 0% | 40.4% | 11 | 0 | 75.0% |  |  |
-| 189 | Jerry | S19 | 0.2310 | 8.3% | 16.7% | 25.0% | 13.4 | 16.7% | 16.7% | 31.4% | 18 | 11 | 75.0% |  |  |
-| 190 | Allan | S23 | 0.2300 | 0% | 0% | 43.8% | 16.6 | 0% | 0% | 38.9% | 14 | 3 | 75.0% |  |  |
-| 191 | Tawm | S6 | 0.2290 | 0% | 33.3% | 16.7% | 18.3 | 0% | 0% | 14.3% | 15 | 0 | 25.0% |  |  |
-| 192 | Chris | S26a | 0.2274 | 0% | 25.0% | 18.8% | 15.5 | 0% | 0% | 12.1% | 22 | 0 | 25.0% |  |  |
-| 193 | Green Kyle | S11 | 0.2267 | 0% | 12.5% | 37.5% | 15.0 | 0% | 0% | 46.9% | 14 | 10 | 100.0% |  | Yes |
-| 194 | Isaac | S5 | 0.2260 | 0% | 22.2% | 25.0% | 16.0 | 0% | 0% | 37.5% | 13 | 0 | 75.0% |  |  |
-| 195 | DK | S25 | 0.2224 | 0% | 33.3% | 25.0% | 15.7 | 0% | 0% | 18.4% | 13 | 5 | 37.5% |  |  |
-| 196 | Isaac | S12 | 0.2209 | 0% | 0% | 43.8% | 16.5 | 0% | 0% | 39.0% | 10 | 2 | 75.0% |  |  |
-| 197 | Jerry | S4 | 0.2157 | 0% | 11.1% | 25.0% | 16.3 | 0% | 0% | 38.3% | 16 | 0 | 75.0% |  |  |
-| 198 | Brie | S9 | 0.2140 | 0% | 33.3% | 16.7% | 18.3 | 0% | 0% | 14.3% | 10 | 0 | 25.0% |  |  |
-| 199 | Mike | S20 | 0.2124 | 0% | 14.3% | 25.0% | 13.6 | 0% | 0% | 37.3% | 17 | 2 | 87.5% |  |  |
-| 200 | Walnut | S20 | 0.2116 | 0% | 0% | 37.5% | 13.4 | 0% | 0% | 41.8% | 17 | 2 | 100.0% |  |  |
-| 201 | DK | S26a | 0.2110 | 0% | 25.0% | 12.5% | 15.3 | 0% | 0% | 11.9% | 22 | 0 | 25.0% |  |  |
-| 202 | Colin | S21 | 0.2103 | 0% | 0% | 37.5% | 15.3 | 0% | 0% | 47.9% | 10 | 2 | 100.0% |  |  |
-| 203 | Tawm | S9 | 0.2083 | 0% | 16.7% | 25.0% | 17.8 | 0% | 0% | 27.9% | 10 | 0 | 50.0% |  |  |
-| 204 | Isaac | S7 | 0.2075 | 0% | 16.7% | 25.0% | 17.3 | 0% | 0% | 27.1% | 11 | 0 | 50.0% |  |  |
-| 205 | Walnut | S19 | 0.2075 | 0% | 12.5% | 25.0% | 15.6 | 0% | 0% | 24.4% | 18 | 3 | 50.0% |  |  |
-| 206 | Vincent | S24b | 0.2013 | 0% | 0% | 31.3% | 15.1 | 0% | 0% | 29.5% | 20 | 3 | 62.5% |  |  |
-| 207 | Colin | S17 | 0.2002 | 0% | 0% | 25.0% | 15.0 | 0% | 0% | 47.2% | 14 | 0 | 100.0% |  | Yes |
-| 208 | Kevin | S3 | 0.1966 | 0% | 0% | 33.3% | 16.7 | 0% | 0% | 30.5% | 13 | 0 | 58.3% |  |  |
-| 209 | Colin | S6 | 0.1950 | 0% | 0% | 25.0% | 15.4 | 0% | 0% | 48.2% | 15 | 0 | 100.0% |  | Yes |
-| 210 | Toby | S25 | 0.1942 | 0% | 0% | 37.5% | 17.1 | 0% | 0% | 26.8% | 13 | 8 | 50.0% |  |  |
-| 211 | Allan | S18b | 0.1931 | 0% | 8.3% | 31.3% | 15.4 | 0% | 0% | 36.4% | 15 | 6 | 75.0% |  |  |
-| 212 | Kevin | S7 | 0.1928 | 0% | 0% | 33.3% | 16.4 | 0% | 0% | 34.1% | 11 | 0 | 66.7% |  |  |
-| 213 | Colin | S16 | 0.1902 | 0% | 0% | 25.0% | 16.5 | 0% | 0% | 26.0% | 15 | 0 | 50.0% |  |  |
-| 214 | Tawm | S4 | 0.1891 | 0% | 16.7% | 16.7% | 15.3 | 0% | 0% | 24.0% | 16 | 0 | 50.0% |  |  |
-| 215 | Calvin | S1 | 0.1877 | 0% | 0% | 33.3% | 17.0 | 0% | 0% | 33.3% | 8 | 0 | 66.7% |  |  |
-| 216 | Joyce | S4 | 0.1872 | 0% | 0% | 25.0% | 14.3 | 0% | 0% | 44.8% | 16 | 0 | 100.0% |  |  |
-| 217 | Timmy | S24a | 0.1853 | 0% | 0% | 25.0% | 14.6 | 0% | 0% | 34.2% | 17 | 2 | 75.0% |  |  |
-| 218 | Austin | S14 | 0.1847 | 0% | 0% | 25.0% | 17.2 | 0% | 0% | 20.1% | 18 | 0 | 37.5% |  |  |
-| 219 | Green Kyle | S7 | 0.1844 | 0% | 16.7% | 16.7% | 16.3 | 0% | 0% | 25.5% | 11 | 0 | 50.0% |  |  |
-| 220 | Mike | S14 | 0.1824 | 0% | 0% | 18.8% | 15.3 | 0% | 0% | 47.7% | 18 | 2 | 100.0% |  |  |
-| 221 | Arren | S23 | 0.1802 | 0% | 0% | 25.0% | 14.8 | 0% | 0% | 40.4% | 14 | 4 | 87.5% |  |  |
-| 222 | Tawm | S11 | 0.1793 | 0% | 12.5% | 12.5% | 15.5 | 0% | 0% | 24.2% | 14 | 0 | 50.0% |  |  |
-| 223 | Calvin | S2 | 0.1786 | 0% | 0% | 25.0% | 15.4 | 0% | 0% | 34.1% | 14 | 0 | 75.0% |  |  |
-| 224 | Isaac | S14 | 0.1768 | 0% | 8.3% | 18.8% | 15.4 | 0% | 0% | 36.1% | 18 | 6 | 75.0% |  |  |
-| 225 | Ben | S24a | 0.1760 | 0% | 0% | 25.0% | 14.5 | 0% | 0% | 34.0% | 17 | 5 | 75.0% |  |  |
-| 226 | Tawm | S17 | 0.1758 | 0% | 0% | 18.8% | 16.2 | 0% | 0% | 28.7% | 14 | 0 | 56.3% |  |  |
-| 227 | Isaac | S13 | 0.1736 | 0% | 8.3% | 18.8% | 14.8 | 0% | 0% | 34.8% | 15 | 9 | 75.0% |  |  |
-| 228 | Kevin | S8 | 0.1736 | 0% | 16.7% | 8.3% | 14.2 | 0% | 0% | 22.1% | 21 | 0 | 50.0% |  |  |
-| 229 | Colin | S4 | 0.1712 | 0% | 0% | 16.7% | 14.4 | 0% | 0% | 45.1% | 16 | 0 | 100.0% |  |  |
-| 230 | Colin | S20 | 0.1701 | 0% | 8.3% | 12.5% | 13.6 | 0% | 0% | 31.8% | 17 | 1 | 75.0% |  |  |
-| 231 | Walnut | S26a | 0.1698 | 0% | 0% | 18.8% | 15.5 | 0% | 0% | 12.1% | 22 | 0 | 25.0% |  |  |
-| 232 | Allan | S24b | 0.1690 | 0% | 6.3% | 12.5% | 12.9 | 0% | 0% | 40.4% | 20 | 4 | 100.0% |  | Yes |
-| 233 | Green Kyle | S12 | 0.1689 | 0% | 0% | 25.0% | 14.3 | 0% | 0% | 44.9% | 10 | 5 | 100.0% |  |  |
-| 234 | Tawm | S13 | 0.1683 | 0% | 25.0% | 6.3% | 15.5 | 0% | 0% | 12.1% | 15 | 5 | 25.0% |  |  |
-| 235 | Joyce | S3 | 0.1676 | 0% | 0% | 16.7% | 14.8 | 0% | 0% | 46.1% | 13 | 0 | 100.0% |  | Yes |
-| 236 | Isaac | S8 | 0.1662 | 0% | 0% | 16.7% | 13.6 | 0% | 0% | 35.4% | 21 | 0 | 83.3% |  |  |
-| 237 | Samson | S22 | 0.1657 | 0% | 0% | 18.8% | 14.8 | 0% | 0% | 11.5% | 27 | 3 | 25.0% |  |  |
-| 238 | Tawm | S5 | 0.1652 | 0% | 0% | 25.0% | 13.9 | 0% | 0% | 32.6% | 13 | 0 | 75.0% |  |  |
-| 239 | Abu | S1 | 0.1638 | 0% | 0% | 22.2% | 16.5 | 0% | 0% | 32.4% | 8 | 0 | 66.7% |  |  |
-| 240 | Allan | S22 | 0.1620 | 0% | 0% | 12.5% | 13.7 | 0% | 0% | 32.0% | 27 | 5 | 75.0% |  |  |
-| 241 | Toby | S6 | 0.1603 | 0% | 0% | 16.7% | 18.0 | 0% | 0% | 14.1% | 15 | 0 | 25.0% |  |  |
-| 242 | Joyce | S8 | 0.1599 | 0% | 16.7% | 8.3% | 11.5 | 16.7% | 0% | 18.0% | 21 | 0 | 50.0% |  |  |
-| 243 | Toby | S22 | 0.1596 | 0% | 0% | 6.3% | 12.5 | 0% | 0% | 39.1% | 27 | 0 | 100.0% |  | Yes |
-| 244 | Kevin H | S24b | 0.1595 | 0% | 0% | 18.8% | 12.3 | 0% | 0% | 38.3% | 20 | 5 | 100.0% |  | Yes |
-| 245 | Timmy | S20 | 0.1568 | 0% | 6.3% | 12.5% | 11.8 | 0% | 0% | 36.9% | 17 | 2 | 100.0% |  |  |
-| 246 | Donald | S24b | 0.1535 | 0% | 14.3% | 6.3% | 12.4 | 0% | 0% | 17.0% | 20 | 0 | 43.8% |  |  |
-| 247 | Joyce | S6 | 0.1535 | 0% | 0% | 16.7% | 15.3 | 0% | 0% | 24.0% | 15 | 0 | 50.0% |  |  |
-| 248 | Brie | S6 | 0.1522 | 0% | 0% | 16.7% | 15.2 | 0% | 0% | 23.7% | 15 | 0 | 50.0% |  |  |
-| 249 | Cheese | S22 | 0.1517 | 0% | 12.5% | 6.3% | 11.5 | 0% | 0% | 18.0% | 27 | 2 | 50.0% |  |  |
-| 250 | Heyzeus | S24b | 0.1509 | 0% | 6.3% | 12.5% | 11.6 | 0% | 0% | 36.3% | 20 | 6 | 100.0% |  | Yes |
-| 251 | Sunny | S14 | 0.1506 | 0% | 0% | 12.5% | 17.0 | 0% | 0% | 13.3% | 18 | 0 | 25.0% |  |  |
-| 252 | Mike | S19 | 0.1502 | 0% | 6.3% | 12.5% | 12.1 | 0% | 0% | 37.9% | 18 | 7 | 100.0% |  |  |
-| 253 | Mike | S17 | 0.1484 | 0% | 0% | 12.5% | 14.9 | 0% | 0% | 23.4% | 14 | 0 | 50.0% |  |  |
-| 254 | Alfred | S25 | 0.1478 | 0% | 6.3% | 6.3% | 14.3 | 0% | 0% | 44.5% | 13 | 8 | 100.0% |  | Yes |
-| 255 | Colin | S11 | 0.1477 | 0% | 0% | 12.5% | 13.6 | 0% | 0% | 42.4% | 14 | 5 | 100.0% |  | Yes |
-| 256 | Mike | S13 | 0.1468 | 0% | 0% | 12.5% | 13.0 | 0% | 0% | 40.6% | 15 | 4 | 100.0% |  |  |
-| 257 | Arren | S26a | 0.1452 | 0% | 0% | 6.3% | 16.0 | 0% | 0% | 12.5% | 22 | 0 | 25.0% |  |  |
-| 258 | Colin | S23 | 0.1411 | 0% | 0% | 6.3% | 13.0 | 0% | 0% | 40.6% | 14 | 0 | 100.0% |  | Yes |
-| 259 | Alfred | S23 | 0.1395 | 0% | 0% | 18.8% | 12.8 | 0% | 0% | 30.1% | 14 | 16 | 75.0% |  | Yes |
-| 260 | Colin | S5 | 0.1385 | 0% | 0% | 8.3% | 14.6 | 0% | 0% | 34.1% | 13 | 0 | 75.0% |  |  |
-| 261 | Colin | S13 | 0.1373 | 0% | 0% | 0% | 13.8 | 0% | 0% | 43.0% | 15 | 0 | 100.0% |  |  |
-| 262 | Mike | S11 | 0.1362 | 0% | 0% | 6.3% | 12.5 | 0% | 0% | 39.1% | 14 | 0 | 100.0% |  |  |
-| 263 | Green Kyle | S4 | 0.1347 | 0% | 0% | 8.3% | 14.8 | 0% | 0% | 23.2% | 16 | 0 | 50.0% |  |  |
-| 264 | Samson | S15 | 0.1328 | 0% | 0% | 12.5% | 14.4 | 0% | 0% | 22.5% | 17 | 4 | 50.0% |  |  |
-| 265 | Green Kyle | S18a | 0.1311 | 0% | 0% | 12.5% | 11.9 | 6.3% | 0% | 37.4% | 18 | 20 | 100.0% |  |  |
-| 266 | Alfred | S14 | 0.1309 | 0% | 0% | 12.5% | 13.3 | 0% | 0% | 31.3% | 18 | 12 | 75.0% |  |  |
-| 267 | Ghin | S1 | 0.1300 | 0% | 0% | 11.1% | 14.7 | 0% | 0% | 28.8% | 8 | 0 | 66.7% |  | Yes |
-| 268 | Joyce | S12 | 0.1271 | 0% | 0% | 6.3% | 12.7 | 0% | 0% | 40.0% | 10 | 2 | 100.0% |  | Yes |
-| 269 | Austin | S10 | 0.1268 | 0% | 0% | 6.3% | 14.2 | 0% | 0% | 16.6% | 16 | 0 | 37.5% |  |  |
-| 270 | Abu | S3 | 0.1262 | 0% | 0% | 8.3% | 16.0 | 0% | 0% | 12.5% | 13 | 0 | 25.0% |  |  |
-| 271 | Mike | S12 | 0.1262 | 0% | 0% | 0% | 14.1 | 0% | 0% | 44.5% | 10 | 3 | 100.0% |  |  |
-| 272 | Green Kyle | S14 | 0.1260 | 0% | 0% | 6.3% | 13.5 | 0% | 0% | 31.6% | 18 | 4 | 75.0% |  |  |
-| 273 | Mike | S24a | 0.1255 | 0% | 0% | 0% | 14.0 | 0% | 0% | 27.3% | 17 | 0 | 62.5% |  |  |
-| 274 | Caleb | S3 | 0.1244 | 0% | 0% | 8.3% | 14.2 | 0% | 0% | 22.1% | 13 | 0 | 50.0% |  |  |
-| 275 | Alfred | S15 | 0.1244 | 0% | 0% | 12.5% | 13.0 | 0% | 0% | 20.3% | 17 | 3 | 50.0% |  |  |
-| 276 | Timmy | S18b | 0.1230 | 0% | 0% | 6.3% | 13.0 | 0% | 0% | 30.7% | 15 | 1 | 75.0% |  |  |
-| 277 | Brie | S22 | 0.1215 | 0% | 0% | 12.5% | 10.2 | 0% | 0% | 19.9% | 27 | 6 | 62.5% |  |  |
-| 278 | Martin | S6 | 0.1209 | 0% | 0% | 0% | 12.8 | 0% | 0% | 40.1% | 15 | 0 | 100.0% |  | Yes |
-| 279 | Mike | S10 | 0.1198 | 0% | 0% | 0% | 12.9 | 0% | 0% | 30.3% | 16 | 0 | 75.0% |  |  |
-| 280 | Colin | S22 | 0.1185 | 0% | 0% | 6.3% | 9.8 | 0% | 0% | 22.9% | 27 | 0 | 75.0% |  |  |
-| 281 | Green Kyle | S20 | 0.1184 | 0% | 12.5% | 6.3% | 10.0 | 0% | 0% | 15.6% | 17 | 4 | 50.0% |  |  |
-| 282 | Mike | S18a | 0.1184 | 0% | 0% | 0% | 13.2 | 0% | 0% | 31.1% | 18 | 0 | 75.0% |  |  |
-| 283 | Toby | S8 | 0.1180 | 0% | 0% | 8.3% | 11.8 | 0% | 0% | 18.5% | 21 | 0 | 50.0% |  |  |
-| 284 | Joyce | S2 | 0.1177 | 0% | 0% | 0% | 12.9 | 0% | 0% | 38.0% | 14 | 0 | 100.0% |  |  |
-| 285 | Arren | S19 | 0.1163 | 0% | 0% | 6.3% | 12.5 | 0% | 0% | 19.5% | 18 | 3 | 50.0% |  |  |
-| 286 | Ben | S25 | 0.1158 | 0% | 0% | 6.3% | 13.0 | 0% | 0% | 30.5% | 13 | 7 | 75.0% |  |  |
-| 287 | Mike | S22 | 0.1155 | 0% | 0% | 0% | 11.3 | 0% | 0% | 30.9% | 27 | 5 | 87.5% |  |  |
-| 288 | Isaac | S11 | 0.1150 | 0% | 0% | 0% | 13.3 | 0% | 0% | 31.3% | 14 | 3 | 75.0% |  |  |
-| 289 | Lucian | S16 | 0.1143 | 0% | 0% | 0% | 15.3 | 0% | 0% | 12.0% | 15 | 0 | 25.0% |  | Yes |
-| 290 | Colin | S12 | 0.1129 | 0% | 0% | 0% | 13.2 | 0% | 0% | 31.1% | 10 | 0 | 75.0% |  |  |
-| 291 | Alfred | S16 | 0.1125 | 0% | 0% | 0% | 13.5 | 0% | 0% | 21.3% | 15 | 0 | 50.0% |  |  |
-| 292 | Colin | S25 | 0.1121 | 0% | 0% | 0% | 13.2 | 0% | 0% | 30.9% | 13 | 3 | 75.0% |  |  |
-| 293 | Alfred | S13 | 0.1120 | 0% | 0% | 6.3% | 11.6 | 0% | 0% | 27.1% | 15 | 4 | 75.0% |  |  |
-| 294 | Brie | S21 | 0.1105 | 0% | 0% | 0% | 14.9 | 0% | 0% | 23.2% | 10 | 3 | 50.0% |  |  |
-| 295 | Ryan | S11 | 0.1091 | 0% | 0% | 0% | 12.1 | 0% | 0% | 28.3% | 14 | 0 | 75.0% |  |  |
-| 296 | Mike | S8 | 0.1067 | 0% | 0% | 0% | 10.5 | 0% | 0% | 32.8% | 21 | 0 | 100.0% |  | Yes |
-| 297 | Ghin | S16 | 0.1063 | 0% | 0% | 0% | 12.8 | 0% | 0% | 20.1% | 15 | 0 | 50.0% |  |  |
-| 298 | Luke | S5 | 0.1055 | 0% | 0% | 0% | 11.5 | 0% | 0% | 35.9% | 13 | 0 | 100.0% |  |  |
-| 299 | Arren | S24b | 0.1048 | 0% | 0% | 0% | 11.1 | 0% | 0% | 26.0% | 20 | 2 | 75.0% |  |  |
-| 300 | Austin | S18a | 0.1048 | 0% | 0% | 6.3% | 12.5 | 0% | 0% | 9.8% | 18 | 0 | 25.0% |  |  |
-| 301 | Colin | S18b | 0.1040 | 0% | 0% | 0% | 12.6 | 0% | 0% | 29.7% | 15 | 3 | 75.0% |  |  |
-| 302 | Donald | S25 | 0.1029 | 0% | 0% | 6.3% | 13.5 | 0% | 0% | 10.5% | 13 | 5 | 25.0% |  |  |
-| 303 | Timmy | S24b | 0.1016 | 0% | 0% | 6.3% | 9.9 | 0% | 0% | 15.4% | 20 | 0 | 50.0% |  | Yes |
-| 304 | Isaac | S19 | 0.1012 | 0% | 0% | 0% | 13.0 | 0% | 0% | 10.2% | 18 | 0 | 25.0% |  |  |
-| 305 | Mike | S18b | 0.0993 | 0% | 0% | 0% | 12.6 | 0% | 0% | 19.9% | 15 | 0 | 50.0% |  |  |
-| 306 | Tawm | S21 | 0.0992 | 0% | 0% | 0% | 15.0 | 0% | 0% | 5.9% | 10 | 0 | 12.5% |  |  |
-| 307 | Michael G | S20 | 0.0990 | 0% | 0% | 6.3% | 10.2 | 0% | 0% | 21.9% | 17 | 5 | 68.8% |  |  |
-| 308 | Kevin | S10 | 0.0988 | 0% | 0% | 0% | 12.3 | 0% | 0% | 14.5% | 16 | 0 | 37.5% |  |  |
-| 309 | JingTang | S20 | 0.0981 | 0% | 0% | 6.3% | 10.2 | 0% | 0% | 23.8% | 17 | 9 | 75.0% |  |  |
-| 310 | Allen Q | S24a | 0.0981 | 0% | 0% | 0% | 13.8 | 0% | 0% | 13.5% | 17 | 7 | 31.3% |  |  |
-| 311 | Alfred | S17 | 0.0981 | 0% | 0% | 0% | 13.3 | 0% | 0% | 20.9% | 14 | 7 | 50.0% |  |  |
-| 312 | Ivan | S18a | 0.0980 | 0% | 0% | 0% | 12.0 | 0% | 0% | 18.9% | 18 | 0 | 50.0% |  |  |
-| 313 | Colin | S19 | 0.0980 | 0% | 0% | 0% | 10.4 | 0% | 0% | 32.4% | 18 | 6 | 100.0% |  |  |
-| 314 | Tawm | S18b | 0.0979 | 0% | 0% | 6.3% | 12.3 | 0% | 0% | 19.3% | 15 | 8 | 50.0% |  |  |
-| 315 | Viphu | S2 | 0.0978 | 0% | 0% | 0% | 11.7 | 0% | 0% | 25.7% | 14 | 0 | 75.0% |  |  |
-| 316 | Tim H | S24b | 0.0964 | 0% | 0% | 0% | 10.9 | 0% | 0% | 17.0% | 20 | 0 | 50.0% |  |  |
-| 317 | Timmy | S23 | 0.0961 | 0% | 0% | 0% | 13.0 | 0% | 0% | 10.2% | 14 | 0 | 25.0% |  |  |
-| 318 | Allan | S18a | 0.0958 | 0% | 0% | 0% | 10.9 | 0% | 0% | 23.6% | 18 | 0 | 68.8% |  |  |
-| 319 | Toby | S26a | 0.0956 | 0% | 0% | 0% | 12.3 | 0% | 0% | 9.6% | 22 | 3 | 25.0% |  |  |
-| 320 | Ben | S24b | 0.0955 | 0% | 0% | 0% | 10.4 | 0% | 0% | 24.4% | 20 | 4 | 75.0% |  | Yes |
-| 321 | Alfred | S21 | 0.0954 | 0% | 0% | 0% | 14.5 | 0% | 0% | 11.3% | 10 | 4 | 25.0% |  |  |
-| 322 | Isaac | S9 | 0.0954 | 0% | 0% | 0% | 15.0 | 0% | 0% | 7.8% | 10 | 0 | 16.7% |  |  |
-| 323 | Abu | S2 | 0.0947 | 0% | 0% | 0% | 13.7 | 0% | 0% | 10.0% | 14 | 0 | 25.0% |  |  |
-| 324 | Edwin | S9 | 0.0946 | 0% | 0% | 0% | 14.3 | 0% | 0% | 11.2% | 10 | 0 | 25.0% |  |  |
-| 325 | Michael G | S22 | 0.0942 | 0% | 0% | 0% | 10.3 | 0% | 0% | 16.0% | 27 | 3 | 50.0% |  |  |
-| 326 | Calvin | S6 | 0.0942 | 0% | 0% | 0% | 13.3 | 0% | 0% | 10.4% | 15 | 0 | 25.0% |  |  |
-| 327 | Ghin | S6 | 0.0942 | 0% | 0% | 0% | 13.3 | 0% | 0% | 10.4% | 15 | 0 | 25.0% |  |  |
-| 328 | Edwin | S3 | 0.0940 | 0% | 0% | 0% | 13.7 | 0% | 0% | 10.7% | 13 | 0 | 25.0% |  |  |
-| 329 | Hana | S17 | 0.0939 | 0% | 0% | 0% | 11.7 | 0% | 0% | 16.1% | 14 | 0 | 43.8% |  |  |
-| 330 | Mike | S21 | 0.0927 | 0% | 0% | 0% | 13.3 | 0% | 0% | 10.4% | 10 | 0 | 25.0% |  |  |
-| 331 | Timmy | S19 | 0.0926 | 0% | 0% | 0% | 10.1 | 0% | 0% | 27.5% | 18 | 5 | 87.5% |  |  |
-| 332 | Ghin | S17 | 0.0925 | 0% | 0% | 0% | 12.5 | 0% | 0% | 9.8% | 14 | 0 | 25.0% |  |  |
-| 333 | Alan | S16 | 0.0923 | 0% | 0% | 0% | 12.7 | 0% | 0% | 7.5% | 15 | 0 | 18.8% |  |  |
-| 334 | Techno | S24b | 0.0917 | 0% | 0% | 0% | 11.5 | 0% | 0% | 9.0% | 20 | 0 | 25.0% |  |  |
-| 335 | Austin | S8 | 0.0916 | 0% | 0% | 0% | 11.2 | 0% | 0% | 14.6% | 21 | 0 | 41.7% |  |  |
-| 336 | Isaac | S18a | 0.0916 | 0% | 0% | 0% | 10.4 | 0% | 0% | 32.7% | 18 | 15 | 100.0% |  |  |
-| 337 | Austin | S6 | 0.0916 | 0% | 0% | 0% | 12.5 | 0% | 0% | 13.0% | 15 | 0 | 33.3% |  |  |
-| 338 | Timmy | S22 | 0.0916 | 0% | 0% | 0% | 9.2 | 0% | 0% | 18.0% | 27 | 1 | 62.5% |  |  |
-| 339 | Abu | S24a | 0.0916 | 0% | 0% | 0% | 13.0 | 0% | 0% | 2.5% | 17 | 0 | 6.3% |  |  |
-| 340 | Michael G | S18b | 0.0914 | 0% | 0% | 0% | 11.6 | 0% | 0% | 18.3% | 15 | 0 | 50.0% |  |  |
-| 341 | Joyce | S5 | 0.0903 | 0% | 0% | 0% | 11.4 | 0% | 0% | 20.8% | 13 | 0 | 58.3% |  |  |
-| 342 | Ben | S26a | 0.0898 | 0% | 0% | 0% | 11.5 | 0% | 0% | 9.0% | 22 | 3 | 25.0% |  |  |
-| 343 | Edwin | S7 | 0.0893 | 0% | 0% | 0% | 13.3 | 0% | 0% | 10.4% | 11 | 0 | 25.0% |  |  |
-| 344 | Ghin | S10 | 0.0891 | 0% | 0% | 0% | 11.8 | 0% | 0% | 9.2% | 16 | 0 | 25.0% |  |  |
-| 345 | Ghin | S11 | 0.0891 | 0% | 0% | 0% | 10.2 | 0% | 0% | 23.8% | 14 | 2 | 75.0% |  |  |
-| 346 | Jerry | S20 | 0.0884 | 0% | 0% | 6.3% | 9.0 | 0% | 0% | 12.3% | 17 | 0 | 43.8% |  |  |
-| 347 | Isaac | S15 | 0.0884 | 0% | 0% | 0% | 11.1 | 0% | 0% | 26.0% | 17 | 10 | 75.0% |  |  |
-| 348 | James H | S24a | 0.0884 | 0% | 0% | 0% | 11.5 | 0% | 0% | 9.0% | 17 | 0 | 25.0% |  |  |
-| 349 | Allan | S26a | 0.0879 | 0% | 0% | 0% | 10.8 | 0% | 0% | 8.4% | 22 | 0 | 25.0% |  |  |
-| 350 | Colin | S24b | 0.0877 | 0% | 0% | 0% | 8.3 | 0% | 0% | 25.8% | 20 | 0 | 100.0% |  | Yes |
-| 351 | Michael G | S18a | 0.0873 | 0% | 0% | 0% | 12.3 | 0% | 0% | 9.6% | 18 | 2 | 25.0% |  |  |
-| 352 | Heyzeus | S26a | 0.0865 | 0% | 0% | 0% | 10.8 | 0% | 0% | 8.4% | 22 | 1 | 25.0% |  |  |
-| 353 | Ghin | S13 | 0.0862 | 0% | 0% | 0% | 11.2 | 0% | 0% | 10.9% | 15 | 0 | 31.3% |  |  |
-| 354 | Mike | S25 | 0.0857 | 0% | 0% | 0% | 11.8 | 0% | 0% | 9.2% | 13 | 0 | 25.0% |  |  |
-| 355 | Michael G | S19 | 0.0857 | 0% | 0% | 0% | 9.6 | 0% | 0% | 22.5% | 18 | 4 | 75.0% |  |  |
-| 356 | Clive | S16 | 0.0849 | 0% | 0% | 0% | 12.0 | 0% | 0% | 4.7% | 15 | 0 | 12.5% |  |  |
-| 357 | Caleb | S7 | 0.0838 | 0% | 0% | 0% | 13.0 | 0% | 0% | 6.8% | 11 | 0 | 16.7% |  |  |
-| 358 | Steven | S3 | 0.0828 | 0% | 0% | 0% | 12.5 | 0% | 0% | 6.5% | 13 | 0 | 16.7% |  |  |
-| 359 | Ghin | S2 | 0.0824 | 0% | 0% | 0% | 10.4 | 0% | 0% | 17.9% | 14 | 0 | 58.3% |  |  |
-| 360 | Mike | S24b | 0.0819 | 0% | 0% | 0% | 8.2 | 0% | 0% | 25.6% | 20 | 4 | 100.0% |  |  |
-| 361 | Calvin | S16 | 0.0814 | 0% | 0% | 0% | 11.5 | 0% | 0% | 4.5% | 15 | 0 | 12.5% |  |  |
-| 362 | Wild Card | S11 | 0.0813 | 0% | 0% | 0% | 11.0 | 0% | 0% | 8.6% | 14 | 0 | 25.0% |  |  |
-| 363 | Cheese | S23 | 0.0813 | 0% | 0% | 0% | 11.0 | 0% | 0% | 8.6% | 14 | 0 | 25.0% |  |  |
-| 364 | Big Mike | S2 | 0.0808 | 0% | 0% | 0% | 11.7 | 0% | 0% | 8.6% | 14 | 0 | 25.0% |  |  |
-| 365 | Samson | S20 | 0.0807 | 0% | 0% | 0% | 10.5 | 0% | 0% | 16.4% | 17 | 8 | 50.0% |  |  |
-| 366 | Samson | S18a | 0.0804 | 0% | 0% | 0% | 10.6 | 0% | 0% | 14.6% | 18 | 3 | 43.8% |  |  |
-| 367 | Ivan | S17 | 0.0803 | 0% | 0% | 0% | 11.3 | 0% | 0% | 6.7% | 14 | 1 | 18.8% |  |  |
-| 368 | Isaac | S17 | 0.0801 | 0% | 0% | 0% | 11.7 | 0% | 0% | 6.9% | 14 | 3 | 18.8% |  |  |
-| 369 | Edwin | S4 | 0.0795 | 0% | 0% | 0% | 12.0 | 0% | 0% | 3.1% | 16 | 0 | 8.3% |  |  |
-| 370 | Big Mike | S3 | 0.0795 | 0% | 0% | 0% | 12.0 | 0% | 0% | 6.3% | 13 | 0 | 16.7% |  |  |
-| 371 | Martin | S4 | 0.0787 | 0% | 0% | 0% | 11.0 | 0% | 0% | 8.6% | 16 | 0 | 25.0% |  |  |
-| 372 | Clive | S19 | 0.0778 | 0% | 0% | 0% | 9.0 | 0% | 0% | 14.1% | 18 | 0 | 50.0% |  |  |
-| 373 | Nick | S10 | 0.0778 | 0% | 0% | 0% | 10.3 | 0% | 0% | 8.0% | 16 | 0 | 25.0% |  |  |
-| 374 | Lea | S11 | 0.0776 | 0% | 0% | 0% | 10.5 | 0% | 0% | 8.2% | 14 | 0 | 25.0% |  |  |
-| 375 | Kevin | S15 | 0.0775 | 0% | 0% | 0% | 11.0 | 0% | 0% | 6.4% | 17 | 0 | 18.8% |  |  |
-| 376 | Allen Q | S22 | 0.0771 | 0% | 0% | 0% | 8.8 | 0% | 0% | 10.4% | 27 | 3 | 37.5% |  |  |
-| 377 | Donald | S23 | 0.0768 | 0% | 0% | 0% | 11.0 | 0% | 0% | 4.3% | 14 | 0 | 12.5% |  |  |
-| 378 | Calvin | S10 | 0.0765 | 0% | 0% | 0% | 11.0 | 0% | 0% | 2.1% | 16 | 0 | 6.3% |  |  |
-| 379 | Big Mike | S10 | 0.0765 | 0% | 0% | 0% | 11.0 | 0% | 0% | 2.1% | 16 | 0 | 6.3% |  |  |
-| 380 | Caleb | S4 | 0.0763 | 0% | 0% | 0% | 10.7 | 0% | 0% | 8.3% | 16 | 0 | 25.0% |  |  |
-| 381 | Steven | S4 | 0.0763 | 0% | 0% | 0% | 10.7 | 0% | 0% | 8.3% | 16 | 0 | 25.0% |  |  |
-| 382 | Luke | S4 | 0.0763 | 0% | 0% | 0% | 10.7 | 0% | 0% | 8.3% | 16 | 0 | 25.0% |  |  |
-| 383 | Jerry | S18a | 0.0763 | 0% | 0% | 0% | 11.0 | 0% | 0% | 4.3% | 18 | 0 | 12.5% |  |  |
-| 384 | Green Kyle | S22 | 0.0758 | 0% | 0% | 0% | 8.3 | 0% | 0% | 12.9% | 27 | 3 | 50.0% |  |  |
-| 385 | Ghin | S5 | 0.0757 | 0% | 0% | 0% | 11.0 | 0% | 0% | 8.6% | 13 | 0 | 25.0% |  |  |
-| 386 | Anlac | S6 | 0.0754 | 0% | 0% | 0% | 10.7 | 0% | 0% | 8.3% | 15 | 0 | 25.0% |  |  |
-| 387 | Joyce | S10 | 0.0752 | 0% | 0% | 0% | 10.5 | 0% | 0% | 4.1% | 16 | 0 | 12.5% |  |  |
-| 388 | Allen Q | S25 | 0.0739 | 0% | 0% | 0% | 10.7 | 0% | 0% | 12.5% | 13 | 11 | 37.5% |  |  |
-| 389 | Hana | S18a | 0.0728 | 0% | 0% | 0% | 10.5 | 0% | 0% | 4.1% | 18 | 0 | 12.5% |  |  |
-| 390 | Caleb | S15 | 0.0719 | 0% | 0% | 0% | 10.5 | 0% | 0% | 4.1% | 17 | 0 | 12.5% |  |  |
-| 391 | Green Kyle | S26a | 0.0713 | 0% | 0% | 0% | 9.0 | 0% | 0% | 7.0% | 22 | 2 | 25.0% |  |  |
-| 392 | Kevin | S22 | 0.0712 | 0% | 0% | 0% | 7.8 | 0% | 0% | 12.1% | 27 | 3 | 50.0% |  | Yes |
-| 393 | Alfred | S18b | 0.0706 | 0% | 0% | 0% | 9.9 | 0% | 0% | 15.6% | 15 | 6 | 50.0% |  |  |
-| 394 | Clive | S18a | 0.0705 | 0% | 0% | 0% | 8.6 | 0% | 0% | 13.6% | 18 | 0 | 50.0% |  |  |
-| 395 | Kevin H | S26a | 0.0702 | 0% | 0% | 0% | 9.0 | 0% | 0% | 7.0% | 22 | 3 | 25.0% |  |  |
-| 396 | JingTang | S22 | 0.0680 | 0% | 0% | 0% | 8.0 | 0% | 0% | 7.8% | 27 | 3 | 31.3% |  |  |
-| 397 | Joyce | S19 | 0.0677 | 0% | 0% | 0% | 9.5 | 0% | 0% | 3.7% | 18 | 2 | 12.5% |  |  |
-| 398 | Austin | S13 | 0.0672 | 0% | 0% | 0% | 9.5 | 0% | 0% | 3.7% | 15 | 0 | 12.5% |  |  |
-| 399 | Francis | S23 | 0.0663 | 0% | 0% | 0% | 9.5 | 0% | 0% | 3.7% | 14 | 0 | 12.5% |  |  |
-| 400 | Joyce | S15 | 0.0661 | 0% | 0% | 0% | 9.1 | 0% | 0% | 14.3% | 17 | 10 | 50.0% |  |  |
-| 401 | Viphu | S15 | 0.0652 | 0% | 0% | 0% | 9.0 | 0% | 0% | 7.0% | 17 | 0 | 25.0% |  |  |
-| 402 | Green Kyle | S15 | 0.0652 | 0% | 0% | 0% | 10.0 | 0% | 0% | 7.8% | 17 | 14 | 25.0% |  |  |
-| 403 | Henly | S2 | 0.0644 | 0% | 0% | 0% | 10.0 | 0% | 0% | 2.5% | 14 | 0 | 8.3% |  |  |
-| 404 | Edwin | S13 | 0.0636 | 0% | 0% | 0% | 9.0 | 0% | 0% | 5.3% | 15 | 2 | 18.8% |  |  |
-| 405 | Ghin | S8 | 0.0635 | 0% | 0% | 0% | 8.3 | 0% | 0% | 6.5% | 21 | 0 | 25.0% |  |  |
-| 406 | Henly | S8 | 0.0635 | 0% | 0% | 0% | 9.0 | 0% | 0% | 2.3% | 21 | 0 | 8.3% |  |  |
-| 407 | Ghin | S22 | 0.0626 | 0% | 0% | 0% | 6.5 | 0% | 0% | 10.2% | 27 | 0 | 50.0% |  |  |
-| 408 | Colin | S26a | 0.0624 | 0% | 0% | 0% | 7.8 | 0% | 0% | 6.1% | 22 | 1 | 25.0% |  |  |
-| 409 | Alfred | S22 | 0.0620 | 0% | 0% | 0% | 7.5 | 0% | 0% | 5.9% | 27 | 3 | 25.0% |  | Yes |
-| 410 | Edwin | S8 | 0.0593 | 0% | 0% | 0% | 7.5 | 0% | 0% | 7.8% | 21 | 0 | 33.3% |  |  |
-| 411 | Vincent | S22 | 0.0588 | 0% | 0% | 0% | 7.0 | 0% | 0% | 5.5% | 27 | 2 | 25.0% |  |  |
-| 412 | Caleb | S8 | 0.0587 | 0% | 0% | 0% | 8.0 | 0% | 0% | 4.2% | 21 | 0 | 16.7% |  |  |
-| 413 | Alfred | S19 | 0.0575 | 0% | 0% | 0% | 7.5 | 0% | 0% | 5.9% | 18 | 1 | 25.0% |  |  |
-| 414 | Green Kyle | S24b | 0.0561 | 0% | 0% | 0% | 7.3 | 0% | 0% | 5.7% | 20 | 2 | 25.0% |  | Yes |
-| 415 | Isaac | S16 | 0.0556 | 0% | 0% | 0% | 8.3 | 0% | 0% | 6.5% | 15 | 13 | 25.0% |  |  |
-| 416 | Viphu | S8 | 0.0556 | 0% | 0% | 0% | 6.8 | 0% | 0% | 8.9% | 21 | 0 | 41.7% |  |  |
-| 417 | Timmy | S26a | 0.0531 | 0% | 0% | 0% | 6.5 | 0% | 0% | 5.1% | 22 | 0 | 25.0% |  |  |
-| 418 | Isaac | S20 | 0.0528 | 0% | 0% | 0% | 7.5 | 0% | 0% | 2.9% | 17 | 2 | 12.5% |  |  |
-| 419 | Steven | S8 | 0.0514 | 0% | 0% | 0% | 7.0 | 0% | 0% | 3.6% | 21 | 0 | 16.7% |  |  |
-| 420 | JingTang | S26a | 0.0470 | 0% | 0% | 0% | 5.8 | 0% | 0% | 4.5% | 22 | 0 | 25.0% |  |  |
-| 421 | Aditya | S22 | 0.0450 | 0% | 0% | 0% | 5.5 | 0% | 0% | 2.1% | 27 | 0 | 12.5% |  |  |
-| 422 | Caleb | S24b | 0.0439 | 0% | 0% | 0% | 5.5 | 0% | 0% | 4.3% | 20 | 0 | 25.0% |  |  |
-| 423 | Winston | S22 | 0.0411 | 0% | 0% | 0% | 4.8 | 0% | 0% | 3.7% | 27 | 0 | 25.0% |  |  |
-| 424 | Austin | S18b | 0.0371 | 0% | 0% | 0% | 6.0 | 0% | 0% | 1.2% | 15 | 3 | 6.3% |  |  |
-| 425 | Alfred | S26a | 0.0357 | 0% | 0% | 0% | 4.5 | 0% | 0% | 3.5% | 22 | 2 | 25.0% |  |  |
-| 426 | Gunz71 | S26a | 0.0215 | 0% | 0% | 0% | 2.8 | 0% | 0% | 2.1% | 22 | 3 | 25.0% |  |  |
-| 427 | Bill | S26a | 0.0163 | 0% | 0% | 0% | 2.0 | 0% | 0% | 1.6% | 22 | 0 | 25.0% |  |  |
-| 428 | Jacob | S26a | 0.0143 | 0% | 0% | 0% | 1.8 | 0% | 0% | 1.4% | 22 | 0 | 25.0% |  |  |
-| 429 | Joyce | S26a | 0.0076 | 0% | 0% | 0% | 1.0 | 0% | 0% | 0.4% | 22 | 1 | 12.5% |  |  |
-| 430 | Clive | S26a | 0.0041 | 0% | 0% | 0% | 0.5 | 0% | 0% | 0.4% | 22 | 0 | 25.0% |  |  |
-| 431 | Arren | S20 | 0 | 0% | 0% | 0% | 0 | 0% | 0% | 0% | 17 | 0 | 50.0% |  |  |
+| 1 | Toby | S14 | 1.0312 | 93.8% | 100.0% | 100.0% | 31.7 | 100.0% | 100.0% | 99.0% | 18 | 0 | 100.0% | Yes | Yes |
+| 2 | Josie | S15 | 0.9694 | 81.3% | 93.8% | 100.0% | 30.8 | 100.0% | 100.0% | 96.1% | 17 | 0 | 100.0% | Yes | Yes |
+| 3 | Josie | S14 | 0.9593 | 81.3% | 100.0% | 100.0% | 30.4 | 75.0% | 62.5% | 95.1% | 18 | 0 | 100.0% | Yes | Yes |
+| 4 | Josie | S23 | 0.9343 | 68.8% | 93.8% | 100.0% | 29.7 | 68.8% | 100.0% | 92.8% | 14 | 0 | 100.0% | Yes | Yes |
+| 5 | Josie | S6 | 0.9289 | 83.3% | 91.7% | 100.0% | 30.3 | 91.7% | 83.3% | 94.8% | 15 | 0 | 100.0% | Yes |  |
+| 6 | James | S4 | 0.8928 | 75.0% | 91.7% | 100.0% | 28.9 | 75.0% | 66.7% | 90.4% | 16 | 0 | 100.0% | Yes | Yes |
+| 7 | Josie | S22 | 0.8871 | 50.0% | 75.0% | 87.5% | 26.1 | 62.5% | 62.5% | 81.4% | 27 | 1 | 100.0% | Yes | Yes |
+| 8 | James | S24a | 0.8732 | 50.0% | 100.0% | 100.0% | 28.7 | 75.0% | 62.5% | 89.6% | 17 | 3 | 100.0% | Yes | Yes |
+| 9 | Josie | S13 | 0.8451 | 50.0% | 87.5% | 93.8% | 28.0 | 87.5% | 100.0% | 87.5% | 15 | 2 | 100.0% | Yes | Yes |
+| 10 | Green Kyle | S8 | 0.8266 | 77.8% | 77.8% | 66.7% | 27.7 | 66.7% | 88.9% | 64.8% | 21 | 0 | 75.0% | Yes |  |
+| 11 | Josie | S10 | 0.8255 | 37.5% | 81.3% | 100.0% | 26.8 | 68.8% | 87.5% | 83.8% | 16 | 0 | 100.0% | Yes | Yes |
+| 12 | Josie | S3 | 0.8144 | 66.7% | 75.0% | 100.0% | 28.2 | 83.3% | 83.3% | 88.0% | 13 | 0 | 100.0% | Yes | Yes |
+| 13 | Josie | S11 | 0.8014 | 43.8% | 87.5% | 100.0% | 27.6 | 68.8% | 87.5% | 86.3% | 14 | 3 | 100.0% | Yes |  |
+| 14 | Josie | S24a | 0.8000 | 50.0% | 100.0% | 100.0% | 27.8 | 25.0% | 37.5% | 86.9% | 17 | 5 | 100.0% |  |  |
+| 15 | Josie | S9 | 0.7919 | 66.7% | 83.3% | 100.0% | 28.4 | 66.7% | 83.3% | 88.8% | 10 | 0 | 100.0% | Yes | Yes |
+| 16 | James | S24b | 0.7906 | 50.0% | 87.5% | 93.8% | 26.0 | 62.5% | 75.0% | 81.3% | 20 | 21 | 100.0% | Yes | Yes |
+| 17 | Walnut | S24a | 0.7894 | 43.8% | 81.3% | 100.0% | 26.1 | 31.3% | 25.0% | 81.6% | 17 | 0 | 100.0% | Yes |  |
+| 18 | Josie | S12 | 0.7787 | 56.3% | 100.0% | 100.0% | 28.8 | 62.5% | 62.5% | 90.6% | 10 | 5 | 100.0% | Yes | Yes |
+| 19 | Josie | S25 | 0.7764 | 43.8% | 93.8% | 100.0% | 27.4 | 43.8% | 62.5% | 85.5% | 13 | 3 | 100.0% | Yes | Yes |
+| 20 | Josie | S24b | 0.7667 | 25.0% | 87.5% | 100.0% | 25.5 | 25.0% | 25.0% | 79.7% | 20 | 1 | 100.0% |  |  |
+| 21 | Josie | S26a | 0.7641 | 62.5% | 62.5% | 50.0% | 27.1 | 62.5% | 50.0% | 42.4% | 27 | 0 | 50.0% |  |  |
+| 22 | Josie | S2 | 0.7365 | 66.7% | 66.7% | 83.3% | 27.5 | 50.0% | 58.3% | 80.9% | 14 | 0 | 100.0% | Yes |  |
+| 23 | Josie | S1 | 0.7358 | 44.4% | 88.9% | 88.9% | 29.1 | 88.9% | 100.0% | 85.6% | 8 | 0 | 100.0% | Yes | Yes |
+| 24 | James | S21 | 0.7254 | 56.3% | 81.3% | 93.8% | 26.6 | 93.8% | 100.0% | 83.2% | 10 | 9 | 100.0% | Yes |  |
+| 25 | Josie | S19 | 0.7243 | 56.3% | 75.0% | 81.3% | 25.7 | 43.8% | 37.5% | 80.3% | 18 | 5 | 100.0% | Yes | Yes |
+| 26 | Josie | S7 | 0.7197 | 41.7% | 75.0% | 91.7% | 26.9 | 83.3% | 91.7% | 84.1% | 11 | 0 | 100.0% | Yes | Yes |
+| 27 | James | S25 | 0.7158 | 37.5% | 100.0% | 100.0% | 26.3 | 56.3% | 37.5% | 82.2% | 13 | 21 | 100.0% |  |  |
+| 28 | Josie | S17 | 0.7115 | 50.0% | 75.0% | 87.5% | 26.8 | 62.5% | 87.5% | 84.4% | 14 | 7 | 100.0% | Yes |  |
+| 29 | Josie | S20 | 0.6995 | 37.5% | 75.0% | 100.0% | 24.7 | 62.5% | 50.0% | 77.1% | 17 | 8 | 100.0% | Yes | Yes |
+| 30 | James | S13 | 0.6918 | 37.5% | 75.0% | 93.8% | 24.7 | 12.5% | 0% | 77.1% | 15 | 0 | 100.0% |  |  |
+| 31 | Josie | S5 | 0.6890 | 33.3% | 75.0% | 83.3% | 25.5 | 75.0% | 91.7% | 79.7% | 13 | 0 | 100.0% | Yes |  |
+| 32 | Josie | S21 | 0.6803 | 37.5% | 93.8% | 100.0% | 25.6 | 6.3% | 0% | 79.9% | 10 | 2 | 100.0% |  |  |
+| 33 | James | S12 | 0.6771 | 31.3% | 87.5% | 93.8% | 25.6 | 37.5% | 37.5% | 80.5% | 10 | 2 | 100.0% |  |  |
+| 34 | Josie | S16 | 0.6755 | 53.3% | 66.7% | 68.8% | 25.4 | 66.7% | 80.0% | 75.0% | 15 | 5 | 93.8% |  |  |
+| 35 | Toby | S16 | 0.6668 | 25.0% | 87.5% | 100.0% | 24.3 | 18.8% | 12.5% | 76.4% | 15 | 4 | 100.0% | Yes | Yes |
+| 36 | James | S10 | 0.6660 | 33.3% | 91.7% | 68.8% | 24.9 | 33.3% | 0% | 58.4% | 16 | 0 | 75.0% |  |  |
+| 37 | James | S18a | 0.6637 | 25.0% | 81.3% | 87.5% | 24.4 | 62.5% | 62.5% | 76.8% | 18 | 4 | 100.0% | Yes | Yes |
+| 38 | Lee | S18a | 0.6503 | 12.5% | 75.0% | 100.0% | 24.1 | 25.0% | 25.0% | 76.0% | 18 | 0 | 100.0% |  | Yes |
+| 39 | Lee | S18b | 0.6483 | 18.8% | 75.0% | 93.8% | 24.8 | 31.3% | 50.0% | 78.0% | 15 | 0 | 100.0% | Yes |  |
+| 40 | Lee | S24a | 0.6449 | 41.7% | 75.0% | 68.8% | 25.9 | 58.3% | 66.7% | 60.7% | 17 | 7 | 75.0% |  |  |
+| 41 | James | S23 | 0.6379 | 25.0% | 87.5% | 93.8% | 24.6 | 31.3% | 0% | 76.8% | 14 | 5 | 100.0% |  |  |
+| 42 | James | S2 | 0.6378 | 25.0% | 66.7% | 91.7% | 25.3 | 50.0% | 41.7% | 74.5% | 14 | 0 | 100.0% |  | Yes |
+| 43 | Josie | S18a | 0.6311 | 31.3% | 68.8% | 75.0% | 24.1 | 93.8% | 100.0% | 76.0% | 18 | 15 | 100.0% |  |  |
+| 44 | Lee | S11 | 0.6166 | 43.8% | 75.0% | 81.3% | 23.9 | 18.8% | 0% | 74.8% | 14 | 5 | 100.0% |  | Yes |
+| 45 | Josie | S18b | 0.6153 | 37.5% | 56.3% | 81.3% | 24.6 | 100.0% | 100.0% | 77.6% | 15 | 7 | 100.0% |  |  |
+| 46 | Lee | S7 | 0.6116 | 41.7% | 75.0% | 83.3% | 24.9 | 8.3% | 8.3% | 77.9% | 11 | 0 | 100.0% |  | Yes |
+| 47 | Josie | S4 | 0.6085 | 8.3% | 83.3% | 83.3% | 23.8 | 25.0% | 33.3% | 74.2% | 16 | 0 | 100.0% |  |  |
+| 48 | Dom | S5 | 0.6064 | 45.5% | 63.6% | 83.3% | 24.2 | 18.2% | 9.1% | 69.3% | 13 | 0 | 91.7% |  | Yes |
+| 49 | Brie | S1 | 0.6019 | 44.4% | 77.8% | 88.9% | 25.1 | 11.1% | 0% | 73.9% | 8 | 0 | 100.0% |  |  |
+| 50 | James | S6 | 0.5934 | 8.3% | 75.0% | 100.0% | 23.4 | 0% | 16.7% | 73.2% | 15 | 0 | 100.0% |  |  |
+| 51 | James | S17 | 0.5817 | 18.8% | 62.5% | 93.8% | 23.0 | 37.5% | 12.5% | 72.4% | 14 | 4 | 100.0% |  | Yes |
+| 52 | James | S19 | 0.5797 | 31.3% | 56.3% | 81.3% | 22.2 | 37.5% | 37.5% | 69.3% | 18 | 10 | 100.0% |  |  |
+| 53 | James | S16 | 0.5784 | 6.3% | 87.5% | 93.8% | 23.4 | 12.5% | 12.5% | 73.8% | 15 | 8 | 100.0% |  |  |
+| 54 | Allan | S24a | 0.5718 | 6.3% | 68.8% | 93.8% | 22.2 | 0% | 12.5% | 69.3% | 17 | 3 | 100.0% |  | Yes |
+| 55 | Toby | S17 | 0.5702 | 6.3% | 81.3% | 100.0% | 22.9 | 0% | 0% | 72.2% | 14 | 5 | 100.0% |  |  |
+| 56 | Walnut | S21 | 0.5590 | 6.3% | 68.8% | 100.0% | 22.9 | 0% | 0% | 71.7% | 10 | 0 | 100.0% |  | Yes |
+| 57 | James | S9 | 0.5558 | 8.3% | 83.3% | 83.3% | 23.5 | 33.3% | 16.7% | 73.4% | 10 | 0 | 100.0% |  |  |
+| 58 | James | S22 | 0.5533 | 16.7% | 66.7% | 62.5% | 22.3 | 25.0% | 0% | 52.3% | 27 | 6 | 75.0% |  |  |
+| 59 | Toby | S18b | 0.5452 | 12.5% | 50.0% | 93.8% | 22.1 | 25.0% | 25.0% | 69.7% | 15 | 0 | 100.0% |  | Yes |
+| 60 | Walnut | S14 | 0.5423 | 12.5% | 100.0% | 50.0% | 25.3 | 0% | 0% | 39.5% | 18 | 0 | 50.0% |  |  |
+| 61 | Lee | S10 | 0.5422 | 18.8% | 62.5% | 68.8% | 21.1 | 0% | 12.5% | 66.0% | 16 | 0 | 100.0% |  |  |
+| 62 | Lee | S25 | 0.5306 | 18.8% | 68.8% | 87.5% | 21.9 | 0% | 0% | 68.4% | 13 | 5 | 100.0% |  |  |
+| 63 | Toby | S11 | 0.5300 | 0% | 75.0% | 93.8% | 21.7 | 0% | 0% | 67.8% | 14 | 4 | 100.0% |  |  |
+| 64 | Chris | S24b | 0.5197 | 18.8% | 43.8% | 75.0% | 20.9 | 6.3% | 0% | 65.2% | 20 | 2 | 100.0% |  | Yes |
+| 65 | Tawm | S3 | 0.5142 | 11.1% | 77.8% | 75.0% | 23.3 | 0% | 0% | 54.7% | 13 | 0 | 75.0% |  |  |
+| 66 | Toby | S20 | 0.5116 | 25.0% | 50.0% | 75.0% | 20.4 | 0% | 0% | 63.7% | 17 | 3 | 100.0% |  | Yes |
+| 67 | James | S20 | 0.5094 | 12.5% | 56.3% | 75.0% | 20.2 | 12.5% | 0% | 63.1% | 17 | 2 | 100.0% |  |  |
+| 68 | Joyce | S14 | 0.5076 | 0% | 62.5% | 81.3% | 21.6 | 0% | 0% | 67.6% | 18 | 0 | 100.0% |  |  |
+| 69 | Brie | S7 | 0.5068 | 0% | 75.0% | 91.7% | 21.7 | 0% | 0% | 67.7% | 11 | 0 | 100.0% |  |  |
+| 70 | Lee | S12 | 0.5047 | 6.3% | 62.5% | 93.8% | 21.4 | 0% | 0% | 67.3% | 10 | 2 | 100.0% |  |  |
+| 71 | Josie | S8 | 0.4995 | 0% | 50.0% | 83.3% | 19.8 | 0% | 25.0% | 62.0% | 21 | 0 | 100.0% |  |  |
+| 72 | Lee | S17 | 0.4951 | 12.5% | 56.3% | 75.0% | 21.3 | 0% | 0% | 67.1% | 14 | 2 | 100.0% |  | Yes |
+| 73 | James | S1 | 0.4885 | 11.1% | 66.7% | 88.9% | 22.2 | 0% | 0% | 65.4% | 8 | 0 | 100.0% |  |  |
+| 74 | Isaac | S2 | 0.4880 | 0% | 75.0% | 75.0% | 21.3 | 0% | 0% | 62.7% | 14 | 0 | 100.0% |  | Yes |
+| 75 | Lee | S14 | 0.4835 | 6.3% | 62.5% | 81.3% | 21.4 | 6.3% | 0% | 67.0% | 18 | 5 | 100.0% |  |  |
+| 76 | Brie | S3 | 0.4831 | 0% | 66.7% | 83.3% | 21.1 | 0% | 0% | 65.9% | 13 | 0 | 100.0% |  |  |
+| 77 | James | S15 | 0.4759 | 6.3% | 68.8% | 81.3% | 21.8 | 0% | 0% | 68.0% | 17 | 9 | 100.0% |  |  |
+| 78 | Green Kyle | S6 | 0.4716 | 0% | 58.3% | 83.3% | 20.3 | 0% | 0% | 63.3% | 15 | 0 | 100.0% |  | Yes |
+| 79 | Toby | S18a | 0.4714 | 18.8% | 43.8% | 81.3% | 21.2 | 6.3% | 0% | 66.7% | 18 | 5 | 100.0% |  |  |
+| 80 | Chris | S22 | 0.4708 | 16.7% | 50.0% | 56.3% | 19.7 | 0% | 0% | 46.1% | 27 | 5 | 75.0% |  |  |
+| 81 | James | S14 | 0.4701 | 12.5% | 37.5% | 87.5% | 21.3 | 18.8% | 37.5% | 66.6% | 18 | 10 | 100.0% |  |  |
+| 82 | James | S7 | 0.4696 | 22.2% | 66.7% | 58.3% | 23.2 | 0% | 0% | 54.4% | 11 | 0 | 75.0% |  |  |
+| 83 | Toby | S10 | 0.4692 | 6.3% | 31.3% | 87.5% | 20.0 | 0% | 0% | 62.5% | 16 | 0 | 100.0% |  | Yes |
+| 84 | Dom | S4 | 0.4687 | 22.2% | 55.6% | 58.3% | 22.0 | 0% | 0% | 51.6% | 16 | 0 | 75.0% |  |  |
+| 85 | Walnut | S22 | 0.4666 | 6.3% | 43.8% | 56.3% | 18.9 | 6.3% | 0% | 59.2% | 27 | 2 | 100.0% |  |  |
+| 86 | Brie | S14 | 0.4614 | 0% | 43.8% | 93.8% | 20.4 | 0% | 0% | 63.9% | 18 | 3 | 100.0% |  |  |
+| 87 | Lee | S16 | 0.4606 | 16.7% | 33.3% | 75.0% | 21.3 | 0% | 0% | 50.4% | 15 | 0 | 75.0% |  | Yes |
+| 88 | Tawm | S2 | 0.4603 | 11.1% | 55.6% | 75.0% | 21.7 | 0% | 0% | 47.8% | 14 | 0 | 75.0% |  |  |
+| 89 | Dom | S19 | 0.4575 | 0% | 58.3% | 68.8% | 21.4 | 8.3% | 16.7% | 50.2% | 18 | 5 | 75.0% |  |  |
+| 90 | James | S5 | 0.4572 | 11.1% | 55.6% | 75.0% | 21.7 | 0% | 0% | 50.8% | 13 | 0 | 75.0% |  |  |
+| 91 | Dom | S20 | 0.4554 | 30.0% | 60.0% | 43.8% | 21.4 | 20.0% | 20.0% | 41.8% | 17 | 10 | 62.5% |  |  |
+| 92 | Brie | S12 | 0.4546 | 0% | 43.8% | 93.8% | 20.4 | 0% | 0% | 64.4% | 10 | 1 | 100.0% |  |  |
+| 93 | Colin | S14 | 0.4521 | 0% | 66.7% | 62.5% | 20.8 | 0% | 0% | 48.6% | 18 | 0 | 75.0% |  |  |
+| 94 | Brie | S8 | 0.4509 | 16.7% | 41.7% | 50.0% | 20.1 | 25.0% | 0% | 62.8% | 21 | 0 | 100.0% |  | Yes |
+| 95 | Isaac | S3 | 0.4489 | 8.3% | 58.3% | 66.7% | 20.8 | 0% | 0% | 64.8% | 13 | 0 | 100.0% |  |  |
+| 96 | Lee | S6 | 0.4485 | 0% | 66.7% | 66.7% | 21.3 | 0% | 0% | 50.0% | 15 | 0 | 75.0% |  |  |
+| 97 | James | S26a | 0.4480 | 12.5% | 75.0% | 37.5% | 20.0 | 0% | 0% | 31.3% | 27 | 8 | 50.0% |  |  |
+| 98 | James | S18b | 0.4473 | 18.8% | 62.5% | 75.0% | 19.6 | 0% | 0% | 61.6% | 15 | 37 | 100.0% |  |  |
+| 99 | Allan | S21 | 0.4453 | 0% | 31.3% | 100.0% | 20.1 | 0% | 0% | 62.7% | 10 | 0 | 100.0% |  | Yes |
+| 100 | James | S11 | 0.4395 | 12.5% | 31.3% | 87.5% | 20.4 | 12.5% | 12.5% | 63.9% | 14 | 7 | 100.0% |  |  |
+| 101 | Nick | S8 | 0.4255 | 0% | 33.3% | 75.0% | 18.3 | 8.3% | 8.3% | 57.0% | 21 | 0 | 100.0% |  |  |
+| 102 | Chris | S26a | 0.4249 | 0% | 50.0% | 43.8% | 19.8 | 12.5% | 0% | 30.9% | 27 | 0 | 50.0% |  |  |
+| 103 | DK | S22 | 0.4240 | 0% | 50.0% | 43.8% | 18.8 | 8.3% | 33.3% | 43.9% | 27 | 4 | 75.0% |  |  |
+| 104 | DK | S26a | 0.4238 | 12.5% | 50.0% | 31.3% | 18.6 | 0% | 25.0% | 29.1% | 27 | 0 | 50.0% |  |  |
+| 105 | James | S3 | 0.4185 | 11.1% | 44.4% | 58.3% | 20.9 | 22.2% | 22.2% | 49.0% | 13 | 0 | 75.0% |  |  |
+| 106 | Arren | S24a | 0.4180 | 0% | 41.7% | 68.8% | 19.8 | 25.0% | 0% | 46.5% | 17 | 3 | 75.0% |  |  |
+| 107 | Brie | S16 | 0.4159 | 12.5% | 50.0% | 43.8% | 22.1 | 12.5% | 0% | 34.8% | 15 | 0 | 50.0% |  |  |
+| 108 | Isaac | S1 | 0.4158 | 0% | 33.3% | 100.0% | 20.9 | 0% | 0% | 61.4% | 8 | 0 | 100.0% |  |  |
+| 109 | Toby | S19 | 0.4129 | 0% | 43.8% | 62.5% | 18.7 | 0% | 0% | 58.4% | 18 | 2 | 100.0% |  | Yes |
+| 110 | Toby | S9 | 0.4104 | 8.3% | 41.7% | 75.0% | 20.2 | 0% | 0% | 63.0% | 10 | 0 | 100.0% |  | Yes |
+| 111 | Lee | S26a | 0.4058 | 12.5% | 50.0% | 25.0% | 16.8 | 25.0% | 25.0% | 26.2% | 27 | 0 | 50.0% |  |  |
+| 112 | Lee | S23 | 0.4053 | 6.3% | 37.5% | 62.5% | 18.7 | 0% | 0% | 58.4% | 14 | 0 | 100.0% |  |  |
+| 113 | Green Kyle | S24a | 0.4014 | 0% | 60.0% | 62.5% | 20.3 | 0% | 0% | 39.6% | 17 | 9 | 62.5% |  |  |
+| 114 | Chris | S24a | 0.3980 | 25.0% | 37.5% | 37.5% | 20.9 | 12.5% | 0% | 32.6% | 17 | 1 | 50.0% |  |  |
+| 115 | Isaac | S4 | 0.3979 | 0% | 33.3% | 75.0% | 18.9 | 0% | 0% | 59.1% | 16 | 0 | 100.0% |  | Yes |
+| 116 | Brie | S5 | 0.3880 | 0% | 33.3% | 75.0% | 19.5 | 0% | 0% | 60.9% | 13 | 0 | 100.0% |  |  |
+| 117 | Green Kyle | S9 | 0.3817 | 8.3% | 33.3% | 75.0% | 18.7 | 0% | 0% | 58.3% | 10 | 0 | 100.0% |  |  |
+| 118 | Chris | S23 | 0.3791 | 0% | 37.5% | 56.3% | 18.8 | 0% | 0% | 58.6% | 14 | 0 | 100.0% |  |  |
+| 119 | Brie | S2 | 0.3717 | 0% | 33.3% | 66.7% | 21.0 | 0% | 0% | 46.3% | 14 | 0 | 75.0% |  |  |
+| 120 | Lee | S13 | 0.3711 | 7.1% | 42.9% | 56.3% | 18.5 | 0% | 0% | 50.6% | 15 | 5 | 87.5% |  |  |
+| 121 | Tawm | S1 | 0.3691 | 0% | 50.0% | 66.7% | 21.2 | 0% | 0% | 41.5% | 8 | 0 | 66.7% |  |  |
+| 122 | Toby | S15 | 0.3690 | 0% | 33.3% | 62.5% | 19.7 | 0% | 0% | 46.1% | 17 | 0 | 75.0% |  | Yes |
+| 123 | Isaac | S6 | 0.3651 | 11.1% | 22.2% | 58.3% | 20.4 | 11.1% | 0% | 47.9% | 15 | 0 | 75.0% |  |  |
+| 124 | DK | S24b | 0.3642 | 0% | 57.1% | 31.3% | 19.3 | 0% | 0% | 26.4% | 20 | 0 | 43.8% |  | Yes |
+| 125 | Nick | S14 | 0.3637 | 0% | 75.0% | 25.0% | 21.5 | 0% | 0% | 16.8% | 18 | 0 | 25.0% |  |  |
+| 126 | Donald | S24a | 0.3627 | 8.3% | 33.3% | 56.3% | 18.5 | 0% | 0% | 43.4% | 17 | 4 | 75.0% |  |  |
+| 127 | Toby | S13 | 0.3616 | 0% | 18.8% | 68.8% | 17.8 | 0% | 0% | 55.7% | 15 | 0 | 100.0% |  | Yes |
+| 128 | Tawm | S14 | 0.3607 | 0% | 50.0% | 56.3% | 19.1 | 0% | 0% | 44.7% | 18 | 5 | 75.0% |  |  |
+| 129 | Alfred | S24a | 0.3602 | 0% | 50.0% | 50.0% | 20.4 | 0% | 0% | 31.8% | 17 | 5 | 50.0% |  | Yes |
+| 130 | Lee | S15 | 0.3598 | 0% | 41.7% | 50.0% | 19.6 | 0% | 0% | 45.9% | 17 | 0 | 75.0% |  |  |
+| 131 | Lee | S20 | 0.3580 | 9.1% | 45.5% | 50.0% | 17.6 | 9.1% | 0% | 37.9% | 17 | 6 | 68.8% |  |  |
+| 132 | Brie | S13 | 0.3557 | 8.3% | 41.7% | 56.3% | 18.7 | 0% | 0% | 43.8% | 15 | 12 | 75.0% |  |  |
+| 133 | Lee | S21 | 0.3557 | 0% | 33.3% | 68.8% | 20.1 | 0% | 0% | 47.1% | 10 | 3 | 75.0% |  |  |
+| 134 | Lee | S22 | 0.3536 | 12.5% | 25.0% | 43.8% | 15.8 | 6.3% | 12.5% | 49.4% | 27 | 8 | 100.0% |  |  |
+| 135 | Brie | S10 | 0.3536 | 0% | 18.8% | 62.5% | 17.9 | 0% | 0% | 55.9% | 16 | 0 | 100.0% |  |  |
+| 136 | Colin | S9 | 0.3518 | 11.1% | 22.2% | 66.7% | 20.4 | 0% | 0% | 47.9% | 10 | 0 | 75.0% |  |  |
+| 137 | Lee | S8 | 0.3500 | 8.3% | 25.0% | 50.0% | 16.8 | 0% | 0% | 52.6% | 21 | 0 | 100.0% |  |  |
+| 138 | Jerry | S18b | 0.3442 | 8.3% | 33.3% | 43.8% | 18.3 | 41.7% | 33.3% | 43.3% | 15 | 4 | 75.0% |  |  |
+| 139 | Tawm | S8 | 0.3413 | 22.2% | 33.3% | 25.0% | 17.2 | 11.1% | 0% | 40.4% | 21 | 0 | 75.0% |  | Yes |
+| 140 | Brie | S17 | 0.3393 | 8.3% | 16.7% | 56.3% | 18.8 | 0% | 0% | 44.3% | 14 | 0 | 75.0% |  |  |
+| 141 | Lee | S24b | 0.3375 | 6.3% | 18.8% | 50.0% | 16.9 | 0% | 0% | 52.7% | 20 | 2 | 100.0% |  |  |
+| 142 | Walnut | S18b | 0.3372 | 6.3% | 18.8% | 62.5% | 17.8 | 0% | 0% | 56.1% | 15 | 1 | 100.0% |  | Yes |
+| 143 | Brie | S18a | 0.3316 | 6.3% | 12.5% | 62.5% | 17.9 | 6.3% | 0% | 56.5% | 18 | 3 | 100.0% |  |  |
+| 144 | Brie | S11 | 0.3308 | 0% | 12.5% | 68.8% | 18.1 | 0% | 0% | 56.4% | 14 | 3 | 100.0% |  |  |
+| 145 | Lee | S19 | 0.3282 | 0% | 25.0% | 62.5% | 16.8 | 0% | 0% | 52.3% | 18 | 8 | 100.0% |  |  |
+| 146 | Walnut | S24b | 0.3243 | 0% | 18.8% | 62.5% | 16.8 | 0% | 0% | 52.5% | 20 | 9 | 100.0% |  |  |
+| 147 | Isaac | S10 | 0.3241 | 0% | 28.6% | 43.8% | 17.6 | 0% | 0% | 48.0% | 16 | 0 | 87.5% |  |  |
+| 148 | Green Kyle | S5 | 0.3237 | 11.1% | 33.3% | 41.7% | 18.6 | 0% | 0% | 43.5% | 13 | 0 | 75.0% |  |  |
+| 149 | Walnut | S23 | 0.3181 | 0% | 31.3% | 50.0% | 17.3 | 0% | 0% | 53.9% | 14 | 4 | 100.0% |  |  |
+| 150 | Walnut | S17 | 0.3134 | 16.7% | 33.3% | 31.3% | 19.5 | 0% | 0% | 23.0% | 14 | 2 | 37.5% |  |  |
+| 151 | Caleb | S14 | 0.3123 | 0% | 37.5% | 37.5% | 19.4 | 0% | 0% | 30.3% | 18 | 0 | 50.0% |  | Yes |
+| 152 | Lee | S9 | 0.3122 | 0% | 25.0% | 58.3% | 17.9 | 0% | 0% | 56.0% | 10 | 0 | 100.0% |  |  |
+| 153 | Lee | S4 | 0.3119 | 0% | 25.0% | 50.0% | 16.9 | 0% | 0% | 52.9% | 16 | 0 | 100.0% |  |  |
+| 154 | Mike | S16 | 0.3088 | 0% | 6.3% | 56.3% | 17.8 | 0% | 0% | 55.9% | 15 | 0 | 100.0% |  |  |
+| 155 | Walnut | S25 | 0.3084 | 0% | 16.7% | 68.8% | 18.8 | 0% | 0% | 44.1% | 13 | 8 | 75.0% |  |  |
+| 156 | Brie | S15 | 0.3083 | 0% | 36.4% | 56.3% | 17.8 | 0% | 0% | 38.3% | 17 | 8 | 68.8% |  |  |
+| 157 | Allan | S20 | 0.3067 | 0% | 25.0% | 43.8% | 16.7 | 0% | 50.0% | 39.1% | 17 | 5 | 75.0% |  |  |
+| 158 | Dom | S18a | 0.3029 | 25.0% | 25.0% | 12.5% | 19.8 | 0% | 50.0% | 15.6% | 18 | 0 | 25.0% |  |  |
+| 159 | Arren | S25 | 0.3016 | 0% | 7.1% | 62.5% | 17.6 | 0% | 0% | 48.0% | 13 | 1 | 87.5% |  |  |
+| 160 | Colin | S3 | 0.3015 | 11.1% | 11.1% | 50.0% | 19.1 | 0% | 0% | 44.8% | 13 | 0 | 75.0% |  |  |
+| 161 | Walnut | S13 | 0.2992 | 0% | 18.8% | 50.0% | 16.4 | 0% | 0% | 51.4% | 15 | 2 | 100.0% |  |  |
+| 162 | Jerry | S5 | 0.2992 | 0% | 25.0% | 50.0% | 16.8 | 0% | 0% | 52.6% | 13 | 0 | 100.0% |  |  |
+| 163 | Lee | S5 | 0.2958 | 8.3% | 25.0% | 33.3% | 17.7 | 8.3% | 0% | 55.2% | 13 | 0 | 100.0% |  | Yes |
+| 164 | Walnut | S18a | 0.2923 | 0% | 12.5% | 62.5% | 17.4 | 0% | 0% | 54.7% | 18 | 7 | 100.0% |  |  |
+| 165 | DK | S24a | 0.2914 | 0% | 37.5% | 25.0% | 18.4 | 0% | 0% | 28.7% | 17 | 0 | 50.0% |  |  |
+| 166 | JingTang | S8 | 0.2912 | 0% | 33.3% | 33.3% | 16.0 | 0% | 0% | 37.5% | 21 | 0 | 75.0% |  |  |
+| 167 | Green Kyle | S13 | 0.2890 | 0% | 25.0% | 37.5% | 17.3 | 0% | 0% | 40.4% | 15 | 0 | 75.0% |  |  |
+| 168 | Donald | S22 | 0.2883 | 10.0% | 20.0% | 31.3% | 16.0 | 0% | 0% | 31.3% | 27 | 5 | 62.5% |  |  |
+| 169 | Tawm | S15 | 0.2873 | 0% | 37.5% | 31.3% | 18.9 | 0% | 0% | 29.5% | 17 | 1 | 50.0% |  |  |
+| 170 | DK | S23 | 0.2794 | 0% | 14.3% | 43.8% | 16.9 | 0% | 0% | 46.1% | 14 | 0 | 87.5% |  |  |
+| 171 | Allan | S19 | 0.2755 | 0% | 12.5% | 43.8% | 16.4 | 0% | 0% | 51.4% | 18 | 4 | 100.0% |  |  |
+| 172 | Arren | S22 | 0.2702 | 0% | 25.0% | 25.0% | 15.5 | 0% | 0% | 24.2% | 27 | 0 | 50.0% |  |  |
+| 173 | Tawm | S7 | 0.2691 | 0% | 11.1% | 50.0% | 18.2 | 11.1% | 0% | 42.7% | 11 | 0 | 75.0% |  |  |
+| 174 | James | S8 | 0.2690 | 0% | 16.7% | 33.3% | 16.0 | 0% | 0% | 50.0% | 21 | 0 | 100.0% |  |  |
+| 175 | Colin | S8 | 0.2690 | 0% | 8.3% | 41.7% | 16.0 | 0% | 0% | 50.0% | 21 | 0 | 100.0% |  |  |
+| 176 | Green Kyle | S10 | 0.2677 | 8.3% | 8.3% | 37.5% | 16.3 | 0% | 0% | 38.3% | 16 | 0 | 75.0% |  |  |
+| 177 | Tawm | S12 | 0.2665 | 8.3% | 8.3% | 43.8% | 18.1 | 0% | 0% | 42.7% | 10 | 2 | 75.0% |  |  |
+| 178 | Caleb | S2 | 0.2639 | 0% | 11.1% | 50.0% | 17.2 | 0% | 0% | 38.0% | 14 | 0 | 75.0% |  |  |
+| 179 | Green Kyle | S16 | 0.2611 | 0% | 12.5% | 37.5% | 18.8 | 0% | 0% | 29.5% | 15 | 0 | 50.0% |  |  |
+| 180 | Samson | S14 | 0.2581 | 0% | 33.3% | 25.0% | 17.8 | 0% | 0% | 20.9% | 18 | 0 | 37.5% |  |  |
+| 181 | Brie | S4 | 0.2555 | 0% | 11.1% | 41.7% | 17.1 | 0% | 0% | 40.1% | 16 | 0 | 75.0% |  |  |
+| 182 | Walnut | S26a | 0.2550 | 0% | 12.5% | 31.3% | 15.5 | 0% | 0% | 24.2% | 27 | 0 | 50.0% |  |  |
+| 183 | Colin | S2 | 0.2539 | 0% | 22.2% | 33.3% | 17.3 | 0% | 0% | 38.2% | 14 | 0 | 75.0% |  |  |
+| 184 | Dom | S18b | 0.2506 | 12.5% | 25.0% | 12.5% | 17.5 | 25.0% | 0% | 27.6% | 15 | 0 | 50.0% |  |  |
+| 185 | Brie | S19 | 0.2471 | 6.3% | 18.8% | 31.3% | 14.6 | 0% | 0% | 45.5% | 18 | 17 | 100.0% |  |  |
+| 186 | Mike | S15 | 0.2417 | 0% | 6.3% | 43.8% | 15.7 | 0% | 0% | 49.0% | 17 | 3 | 100.0% |  |  |
+| 187 | Walnut | S15 | 0.2395 | 16.7% | 16.7% | 25.0% | 16.4 | 0% | 0% | 38.5% | 17 | 7 | 75.0% |  |  |
+| 188 | Colin | S10 | 0.2391 | 6.3% | 6.3% | 25.0% | 15.7 | 0% | 0% | 49.0% | 16 | 0 | 100.0% |  |  |
+| 189 | Dom | S22 | 0.2385 | 0% | 0% | 31.3% | 17.8 | 0% | 0% | 20.9% | 27 | 0 | 37.5% |  |  |
+| 190 | Colin | S15 | 0.2373 | 0% | 25.0% | 25.0% | 15.3 | 0% | 0% | 35.9% | 17 | 0 | 75.0% |  |  |
+| 191 | Colin | S7 | 0.2348 | 0% | 0% | 50.0% | 17.2 | 0% | 0% | 40.4% | 11 | 0 | 75.0% |  |  |
+| 192 | Jerry | S19 | 0.2304 | 8.3% | 16.7% | 25.0% | 13.4 | 16.7% | 16.7% | 31.4% | 18 | 11 | 75.0% |  |  |
+| 193 | Allan | S23 | 0.2295 | 0% | 0% | 43.8% | 16.6 | 0% | 0% | 38.9% | 14 | 3 | 75.0% |  |  |
+| 194 | Tawm | S6 | 0.2285 | 0% | 33.3% | 16.7% | 18.3 | 0% | 0% | 14.3% | 15 | 0 | 25.0% |  |  |
+| 195 | Green Kyle | S11 | 0.2262 | 0% | 12.5% | 37.5% | 15.0 | 0% | 0% | 46.9% | 14 | 10 | 100.0% |  | Yes |
+| 196 | Isaac | S5 | 0.2256 | 0% | 22.2% | 25.0% | 16.0 | 0% | 0% | 37.5% | 13 | 0 | 75.0% |  |  |
+| 197 | DK | S25 | 0.2219 | 0% | 33.3% | 25.0% | 15.7 | 0% | 0% | 18.4% | 13 | 5 | 37.5% |  |  |
+| 198 | Isaac | S12 | 0.2205 | 0% | 0% | 43.8% | 16.5 | 0% | 0% | 39.0% | 10 | 2 | 75.0% |  |  |
+| 199 | Jerry | S4 | 0.2151 | 0% | 11.1% | 25.0% | 16.3 | 0% | 0% | 38.3% | 16 | 0 | 75.0% |  |  |
+| 200 | Brie | S9 | 0.2137 | 0% | 33.3% | 16.7% | 18.3 | 0% | 0% | 14.3% | 10 | 0 | 25.0% |  |  |
+| 201 | Mike | S20 | 0.2119 | 0% | 14.3% | 25.0% | 13.6 | 0% | 0% | 37.3% | 17 | 2 | 87.5% |  |  |
+| 202 | Walnut | S20 | 0.2111 | 0% | 0% | 37.5% | 13.4 | 0% | 0% | 41.8% | 17 | 2 | 100.0% |  |  |
+| 203 | Colin | S21 | 0.2100 | 0% | 0% | 37.5% | 15.3 | 0% | 0% | 47.9% | 10 | 2 | 100.0% |  |  |
+| 204 | Tawm | S9 | 0.2080 | 0% | 16.7% | 25.0% | 17.8 | 0% | 0% | 27.9% | 10 | 0 | 50.0% |  |  |
+| 205 | Isaac | S7 | 0.2072 | 0% | 16.7% | 25.0% | 17.3 | 0% | 0% | 27.1% | 11 | 0 | 50.0% |  |  |
+| 206 | Walnut | S19 | 0.2070 | 0% | 12.5% | 25.0% | 15.6 | 0% | 0% | 24.4% | 18 | 3 | 50.0% |  |  |
+| 207 | Vincent | S24b | 0.2007 | 0% | 0% | 31.3% | 15.1 | 0% | 0% | 29.5% | 20 | 3 | 62.5% |  |  |
+| 208 | Colin | S17 | 0.1998 | 0% | 0% | 25.0% | 15.0 | 0% | 0% | 47.2% | 14 | 0 | 100.0% |  | Yes |
+| 209 | Donald | S26a | 0.1966 | 0% | 0% | 18.8% | 17.5 | 0% | 0% | 13.7% | 27 | 0 | 25.0% |  |  |
+| 210 | Kevin | S3 | 0.1962 | 0% | 0% | 33.3% | 16.7 | 0% | 0% | 30.5% | 13 | 0 | 58.3% |  |  |
+| 211 | Colin | S6 | 0.1945 | 0% | 0% | 25.0% | 15.4 | 0% | 0% | 48.2% | 15 | 0 | 100.0% |  | Yes |
+| 212 | Toby | S25 | 0.1938 | 0% | 0% | 37.5% | 17.1 | 0% | 0% | 26.8% | 13 | 8 | 50.0% |  |  |
+| 213 | Allan | S18b | 0.1926 | 0% | 8.3% | 31.3% | 15.4 | 0% | 0% | 36.4% | 15 | 6 | 75.0% |  |  |
+| 214 | Kevin | S7 | 0.1925 | 0% | 0% | 33.3% | 16.4 | 0% | 0% | 34.1% | 11 | 0 | 66.7% |  |  |
+| 215 | Colin | S16 | 0.1898 | 0% | 0% | 25.0% | 16.5 | 0% | 0% | 26.0% | 15 | 0 | 50.0% |  |  |
+| 216 | Tawm | S4 | 0.1887 | 0% | 16.7% | 16.7% | 15.3 | 0% | 0% | 24.0% | 16 | 0 | 50.0% |  |  |
+| 217 | Calvin | S1 | 0.1874 | 0% | 0% | 33.3% | 17.0 | 0% | 0% | 33.3% | 8 | 0 | 66.7% |  |  |
+| 218 | Joyce | S4 | 0.1867 | 0% | 0% | 25.0% | 14.3 | 0% | 0% | 44.8% | 16 | 0 | 100.0% |  |  |
+| 219 | Timmy | S24a | 0.1849 | 0% | 0% | 25.0% | 14.6 | 0% | 0% | 34.2% | 17 | 2 | 75.0% |  |  |
+| 220 | Austin | S14 | 0.1842 | 0% | 0% | 25.0% | 17.2 | 0% | 0% | 20.1% | 18 | 0 | 37.5% |  |  |
+| 221 | Green Kyle | S7 | 0.1840 | 0% | 16.7% | 16.7% | 16.3 | 0% | 0% | 25.5% | 11 | 0 | 50.0% |  |  |
+| 222 | Mike | S14 | 0.1819 | 0% | 0% | 18.8% | 15.3 | 0% | 0% | 47.7% | 18 | 2 | 100.0% |  |  |
+| 223 | Arren | S23 | 0.1798 | 0% | 0% | 25.0% | 14.8 | 0% | 0% | 40.4% | 14 | 4 | 87.5% |  |  |
+| 224 | Tawm | S11 | 0.1789 | 0% | 12.5% | 12.5% | 15.5 | 0% | 0% | 24.2% | 14 | 0 | 50.0% |  |  |
+| 225 | Calvin | S2 | 0.1782 | 0% | 0% | 25.0% | 15.4 | 0% | 0% | 34.1% | 14 | 0 | 75.0% |  |  |
+| 226 | Isaac | S14 | 0.1764 | 0% | 8.3% | 18.8% | 15.4 | 0% | 0% | 36.1% | 18 | 6 | 75.0% |  |  |
+| 227 | Ben | S24a | 0.1756 | 0% | 0% | 25.0% | 14.5 | 0% | 0% | 34.0% | 17 | 5 | 75.0% |  |  |
+| 228 | Tawm | S17 | 0.1754 | 0% | 0% | 18.8% | 16.2 | 0% | 0% | 28.7% | 14 | 0 | 56.3% |  |  |
+| 229 | Isaac | S13 | 0.1732 | 0% | 8.3% | 18.8% | 14.8 | 0% | 0% | 34.8% | 15 | 9 | 75.0% |  |  |
+| 230 | Kevin | S8 | 0.1730 | 0% | 16.7% | 8.3% | 14.2 | 0% | 0% | 22.1% | 21 | 0 | 50.0% |  |  |
+| 231 | Colin | S4 | 0.1708 | 0% | 0% | 16.7% | 14.4 | 0% | 0% | 45.1% | 16 | 0 | 100.0% |  |  |
+| 232 | Colin | S20 | 0.1696 | 0% | 8.3% | 12.5% | 13.6 | 0% | 0% | 31.8% | 17 | 1 | 75.0% |  |  |
+| 233 | Green Kyle | S12 | 0.1687 | 0% | 0% | 25.0% | 14.3 | 0% | 0% | 44.9% | 10 | 5 | 100.0% |  |  |
+| 234 | Allan | S24b | 0.1685 | 0% | 6.3% | 12.5% | 12.9 | 0% | 0% | 40.4% | 20 | 4 | 100.0% |  | Yes |
+| 235 | Tawm | S13 | 0.1680 | 0% | 25.0% | 6.3% | 15.5 | 0% | 0% | 12.1% | 15 | 5 | 25.0% |  |  |
+| 236 | Joyce | S3 | 0.1673 | 0% | 0% | 16.7% | 14.8 | 0% | 0% | 46.1% | 13 | 0 | 100.0% |  | Yes |
+| 237 | Isaac | S8 | 0.1657 | 0% | 0% | 16.7% | 13.6 | 0% | 0% | 35.4% | 21 | 0 | 83.3% |  |  |
+| 238 | Samson | S22 | 0.1651 | 0% | 0% | 18.8% | 14.8 | 0% | 0% | 11.5% | 27 | 3 | 25.0% |  |  |
+| 239 | Tawm | S5 | 0.1649 | 0% | 0% | 25.0% | 13.9 | 0% | 0% | 32.6% | 13 | 0 | 75.0% |  |  |
+| 240 | Abu | S1 | 0.1636 | 0% | 0% | 22.2% | 16.5 | 0% | 0% | 32.4% | 8 | 0 | 66.7% |  |  |
+| 241 | Allan | S22 | 0.1615 | 0% | 0% | 12.5% | 13.7 | 0% | 0% | 32.0% | 27 | 5 | 75.0% |  |  |
+| 242 | Toby | S6 | 0.1600 | 0% | 0% | 16.7% | 18.0 | 0% | 0% | 14.1% | 15 | 0 | 25.0% |  |  |
+| 243 | Joyce | S8 | 0.1595 | 0% | 16.7% | 8.3% | 11.5 | 16.7% | 0% | 18.0% | 21 | 0 | 50.0% |  |  |
+| 244 | Toby | S22 | 0.1591 | 0% | 0% | 6.3% | 12.5 | 0% | 0% | 39.1% | 27 | 0 | 100.0% |  | Yes |
+| 245 | Kevin H | S24b | 0.1590 | 0% | 0% | 18.8% | 12.3 | 0% | 0% | 38.3% | 20 | 5 | 100.0% |  | Yes |
+| 246 | Timmy | S20 | 0.1564 | 0% | 6.3% | 12.5% | 11.8 | 0% | 0% | 36.9% | 17 | 2 | 100.0% |  |  |
+| 247 | Joyce | S6 | 0.1532 | 0% | 0% | 16.7% | 15.3 | 0% | 0% | 24.0% | 15 | 0 | 50.0% |  |  |
+| 248 | Donald | S24b | 0.1531 | 0% | 14.3% | 6.3% | 12.4 | 0% | 0% | 17.0% | 20 | 0 | 43.8% |  |  |
+| 249 | Brie | S6 | 0.1519 | 0% | 0% | 16.7% | 15.2 | 0% | 0% | 23.7% | 15 | 0 | 50.0% |  |  |
+| 250 | Cheese | S22 | 0.1512 | 0% | 12.5% | 6.3% | 11.5 | 0% | 0% | 18.0% | 27 | 2 | 50.0% |  |  |
+| 251 | Heyzeus | S24b | 0.1504 | 0% | 6.3% | 12.5% | 11.6 | 0% | 0% | 36.3% | 20 | 6 | 100.0% |  | Yes |
+| 252 | Sunny | S14 | 0.1503 | 0% | 0% | 12.5% | 17.0 | 0% | 0% | 13.3% | 18 | 0 | 25.0% |  |  |
+| 253 | Mike | S19 | 0.1498 | 0% | 6.3% | 12.5% | 12.1 | 0% | 0% | 37.9% | 18 | 7 | 100.0% |  |  |
+| 254 | Mike | S17 | 0.1480 | 0% | 0% | 12.5% | 14.9 | 0% | 0% | 23.4% | 14 | 0 | 50.0% |  |  |
+| 255 | Alfred | S25 | 0.1475 | 0% | 6.3% | 6.3% | 14.3 | 0% | 0% | 44.5% | 13 | 8 | 100.0% |  | Yes |
+| 256 | Colin | S11 | 0.1474 | 0% | 0% | 12.5% | 13.6 | 0% | 0% | 42.4% | 14 | 5 | 100.0% |  | Yes |
+| 257 | Mike | S13 | 0.1465 | 0% | 0% | 12.5% | 13.0 | 0% | 0% | 40.6% | 15 | 4 | 100.0% |  |  |
+| 258 | Colin | S23 | 0.1408 | 0% | 0% | 6.3% | 13.0 | 0% | 0% | 40.6% | 14 | 0 | 100.0% |  | Yes |
+| 259 | Arren | S26a | 0.1399 | 0% | 0% | 6.3% | 13.0 | 0% | 0% | 20.3% | 27 | 0 | 50.0% |  |  |
+| 260 | Alfred | S23 | 0.1392 | 0% | 0% | 18.8% | 12.8 | 0% | 0% | 30.1% | 14 | 16 | 75.0% |  | Yes |
+| 261 | Colin | S5 | 0.1383 | 0% | 0% | 8.3% | 14.6 | 0% | 0% | 34.1% | 13 | 0 | 75.0% |  |  |
+| 262 | Colin | S13 | 0.1370 | 0% | 0% | 0% | 13.8 | 0% | 0% | 43.0% | 15 | 0 | 100.0% |  |  |
+| 263 | Mike | S11 | 0.1359 | 0% | 0% | 6.3% | 12.5 | 0% | 0% | 39.1% | 14 | 0 | 100.0% |  |  |
+| 264 | Green Kyle | S4 | 0.1344 | 0% | 0% | 8.3% | 14.8 | 0% | 0% | 23.2% | 16 | 0 | 50.0% |  |  |
+| 265 | Toby | S26a | 0.1336 | 0% | 0% | 6.3% | 13.0 | 0% | 0% | 20.3% | 27 | 3 | 50.0% |  |  |
+| 266 | Samson | S15 | 0.1325 | 0% | 0% | 12.5% | 14.4 | 0% | 0% | 22.5% | 17 | 4 | 50.0% |  |  |
+| 267 | Green Kyle | S18a | 0.1307 | 0% | 0% | 12.5% | 11.9 | 6.3% | 0% | 37.4% | 18 | 20 | 100.0% |  |  |
+| 268 | Alfred | S14 | 0.1306 | 0% | 0% | 12.5% | 13.3 | 0% | 0% | 31.3% | 18 | 12 | 75.0% |  |  |
+| 269 | Ghin | S1 | 0.1298 | 0% | 0% | 11.1% | 14.7 | 0% | 0% | 28.8% | 8 | 0 | 66.7% |  | Yes |
+| 270 | Joyce | S12 | 0.1269 | 0% | 0% | 6.3% | 12.7 | 0% | 0% | 40.0% | 10 | 2 | 100.0% |  | Yes |
+| 271 | Austin | S10 | 0.1265 | 0% | 0% | 6.3% | 14.2 | 0% | 0% | 16.6% | 16 | 0 | 37.5% |  |  |
+| 272 | Mike | S12 | 0.1260 | 0% | 0% | 0% | 14.1 | 0% | 0% | 44.5% | 10 | 3 | 100.0% |  |  |
+| 273 | Abu | S3 | 0.1260 | 0% | 0% | 8.3% | 16.0 | 0% | 0% | 12.5% | 13 | 0 | 25.0% |  |  |
+| 274 | Green Kyle | S14 | 0.1257 | 0% | 0% | 6.3% | 13.5 | 0% | 0% | 31.6% | 18 | 4 | 75.0% |  |  |
+| 275 | Mike | S24a | 0.1252 | 0% | 0% | 0% | 14.0 | 0% | 0% | 27.3% | 17 | 0 | 62.5% |  |  |
+| 276 | Caleb | S3 | 0.1242 | 0% | 0% | 8.3% | 14.2 | 0% | 0% | 22.1% | 13 | 0 | 50.0% |  |  |
+| 277 | Alfred | S15 | 0.1241 | 0% | 0% | 12.5% | 13.0 | 0% | 0% | 20.3% | 17 | 3 | 50.0% |  |  |
+| 278 | Timmy | S18b | 0.1228 | 0% | 0% | 6.3% | 13.0 | 0% | 0% | 30.7% | 15 | 1 | 75.0% |  |  |
+| 279 | Brie | S22 | 0.1211 | 0% | 0% | 12.5% | 10.2 | 0% | 0% | 19.9% | 27 | 6 | 62.5% |  |  |
+| 280 | Martin | S6 | 0.1206 | 0% | 0% | 0% | 12.8 | 0% | 0% | 40.1% | 15 | 0 | 100.0% |  | Yes |
+| 281 | Mike | S10 | 0.1195 | 0% | 0% | 0% | 12.9 | 0% | 0% | 30.3% | 16 | 0 | 75.0% |  |  |
+| 282 | Green Kyle | S20 | 0.1181 | 0% | 12.5% | 6.3% | 10.0 | 0% | 0% | 15.6% | 17 | 4 | 50.0% |  |  |
+| 283 | Mike | S18a | 0.1181 | 0% | 0% | 0% | 13.2 | 0% | 0% | 31.1% | 18 | 0 | 75.0% |  |  |
+| 284 | Colin | S22 | 0.1181 | 0% | 0% | 6.3% | 9.8 | 0% | 0% | 22.9% | 27 | 0 | 75.0% |  |  |
+| 285 | Toby | S8 | 0.1177 | 0% | 0% | 8.3% | 11.8 | 0% | 0% | 18.5% | 21 | 0 | 50.0% |  |  |
+| 286 | Joyce | S2 | 0.1175 | 0% | 0% | 0% | 12.9 | 0% | 0% | 38.0% | 14 | 0 | 100.0% |  |  |
+| 287 | Arren | S19 | 0.1160 | 0% | 0% | 6.3% | 12.5 | 0% | 0% | 19.5% | 18 | 3 | 50.0% |  |  |
+| 288 | Ben | S25 | 0.1156 | 0% | 0% | 6.3% | 13.0 | 0% | 0% | 30.5% | 13 | 7 | 75.0% |  |  |
+| 289 | Mike | S22 | 0.1151 | 0% | 0% | 0% | 11.3 | 0% | 0% | 30.9% | 27 | 5 | 87.5% |  |  |
+| 290 | Isaac | S11 | 0.1148 | 0% | 0% | 0% | 13.3 | 0% | 0% | 31.3% | 14 | 3 | 75.0% |  |  |
+| 291 | Lucian | S16 | 0.1140 | 0% | 0% | 0% | 15.3 | 0% | 0% | 12.0% | 15 | 0 | 25.0% |  | Yes |
+| 292 | Colin | S12 | 0.1127 | 0% | 0% | 0% | 13.2 | 0% | 0% | 31.1% | 10 | 0 | 75.0% |  |  |
+| 293 | Alfred | S16 | 0.1122 | 0% | 0% | 0% | 13.5 | 0% | 0% | 21.3% | 15 | 0 | 50.0% |  |  |
+| 294 | Colin | S25 | 0.1119 | 0% | 0% | 0% | 13.2 | 0% | 0% | 30.9% | 13 | 3 | 75.0% |  |  |
+| 295 | Alfred | S13 | 0.1118 | 0% | 0% | 6.3% | 11.6 | 0% | 0% | 27.1% | 15 | 4 | 75.0% |  |  |
+| 296 | Brie | S21 | 0.1103 | 0% | 0% | 0% | 14.9 | 0% | 0% | 23.2% | 10 | 3 | 50.0% |  |  |
+| 297 | Ryan | S11 | 0.1089 | 0% | 0% | 0% | 12.1 | 0% | 0% | 28.3% | 14 | 0 | 75.0% |  |  |
+| 298 | Ben | S26a | 0.1076 | 0% | 0% | 0% | 11.8 | 0% | 0% | 18.4% | 27 | 3 | 50.0% |  |  |
+| 299 | Mike | S8 | 0.1063 | 0% | 0% | 0% | 10.5 | 0% | 0% | 32.8% | 21 | 0 | 100.0% |  | Yes |
+| 300 | Ghin | S16 | 0.1060 | 0% | 0% | 0% | 12.8 | 0% | 0% | 20.1% | 15 | 0 | 50.0% |  |  |
+| 301 | Luke | S5 | 0.1053 | 0% | 0% | 0% | 11.5 | 0% | 0% | 35.9% | 13 | 0 | 100.0% |  |  |
+| 302 | Arren | S24b | 0.1045 | 0% | 0% | 0% | 11.1 | 0% | 0% | 26.0% | 20 | 2 | 75.0% |  |  |
+| 303 | Austin | S18a | 0.1045 | 0% | 0% | 6.3% | 12.5 | 0% | 0% | 9.8% | 18 | 0 | 25.0% |  |  |
+| 304 | Colin | S18b | 0.1037 | 0% | 0% | 0% | 12.6 | 0% | 0% | 29.7% | 15 | 3 | 75.0% |  |  |
+| 305 | Allen Q | S26a | 0.1036 | 0% | 0% | 0% | 12.0 | 0% | 0% | 9.4% | 27 | 0 | 25.0% |  |  |
+| 306 | Donald | S25 | 0.1027 | 0% | 0% | 6.3% | 13.5 | 0% | 0% | 10.5% | 13 | 5 | 25.0% |  |  |
+| 307 | Timmy | S24b | 0.1013 | 0% | 0% | 6.3% | 9.9 | 0% | 0% | 15.4% | 20 | 0 | 50.0% |  | Yes |
+| 308 | Isaac | S19 | 0.1009 | 0% | 0% | 0% | 13.0 | 0% | 0% | 10.2% | 18 | 0 | 25.0% |  |  |
+| 309 | Mike | S18b | 0.0990 | 0% | 0% | 0% | 12.6 | 0% | 0% | 19.9% | 15 | 0 | 50.0% |  |  |
+| 310 | Tawm | S21 | 0.0990 | 0% | 0% | 0% | 15.0 | 0% | 0% | 5.9% | 10 | 0 | 12.5% |  |  |
+| 311 | Michael G | S20 | 0.0987 | 0% | 0% | 6.3% | 10.2 | 0% | 0% | 21.9% | 17 | 5 | 68.8% |  |  |
+| 312 | Kevin | S10 | 0.0985 | 0% | 0% | 0% | 12.3 | 0% | 0% | 14.5% | 16 | 0 | 37.5% |  |  |
+| 313 | Alfred | S17 | 0.0979 | 0% | 0% | 0% | 13.3 | 0% | 0% | 20.9% | 14 | 7 | 50.0% |  |  |
+| 314 | JingTang | S20 | 0.0979 | 0% | 0% | 6.3% | 10.2 | 0% | 0% | 23.8% | 17 | 9 | 75.0% |  |  |
+| 315 | Allen Q | S24a | 0.0978 | 0% | 0% | 0% | 13.8 | 0% | 0% | 13.5% | 17 | 7 | 31.3% |  |  |
+| 316 | Ivan | S18a | 0.0978 | 0% | 0% | 0% | 12.0 | 0% | 0% | 18.9% | 18 | 0 | 50.0% |  |  |
+| 317 | Colin | S19 | 0.0977 | 0% | 0% | 0% | 10.4 | 0% | 0% | 32.4% | 18 | 6 | 100.0% |  |  |
+| 318 | Tawm | S18b | 0.0976 | 0% | 0% | 6.3% | 12.3 | 0% | 0% | 19.3% | 15 | 8 | 50.0% |  |  |
+| 319 | Viphu | S2 | 0.0976 | 0% | 0% | 0% | 11.7 | 0% | 0% | 25.7% | 14 | 0 | 75.0% |  |  |
+| 320 | Allan | S26a | 0.0971 | 0% | 0% | 0% | 10.1 | 0% | 0% | 15.8% | 27 | 0 | 50.0% |  |  |
+| 321 | Heyzeus | S26a | 0.0968 | 0% | 0% | 0% | 10.3 | 0% | 0% | 16.0% | 27 | 1 | 50.0% |  |  |
+| 322 | Tim H | S24b | 0.0961 | 0% | 0% | 0% | 10.9 | 0% | 0% | 17.0% | 20 | 0 | 50.0% |  |  |
+| 323 | Timmy | S23 | 0.0959 | 0% | 0% | 0% | 13.0 | 0% | 0% | 10.2% | 14 | 0 | 25.0% |  |  |
+| 324 | Allan | S18a | 0.0956 | 0% | 0% | 0% | 10.9 | 0% | 0% | 23.6% | 18 | 0 | 68.8% |  |  |
+| 325 | Alfred | S21 | 0.0952 | 0% | 0% | 0% | 14.5 | 0% | 0% | 11.3% | 10 | 4 | 25.0% |  |  |
+| 326 | Isaac | S9 | 0.0952 | 0% | 0% | 0% | 15.0 | 0% | 0% | 7.8% | 10 | 0 | 16.7% |  |  |
+| 327 | Ben | S24b | 0.0952 | 0% | 0% | 0% | 10.4 | 0% | 0% | 24.4% | 20 | 4 | 75.0% |  | Yes |
+| 328 | Edwin | S9 | 0.0945 | 0% | 0% | 0% | 14.3 | 0% | 0% | 11.2% | 10 | 0 | 25.0% |  |  |
+| 329 | Abu | S2 | 0.0945 | 0% | 0% | 0% | 13.7 | 0% | 0% | 10.0% | 14 | 0 | 25.0% |  |  |
+| 330 | Calvin | S6 | 0.0940 | 0% | 0% | 0% | 13.3 | 0% | 0% | 10.4% | 15 | 0 | 25.0% |  |  |
+| 331 | Ghin | S6 | 0.0940 | 0% | 0% | 0% | 13.3 | 0% | 0% | 10.4% | 15 | 0 | 25.0% |  |  |
+| 332 | Michael G | S22 | 0.0939 | 0% | 0% | 0% | 10.3 | 0% | 0% | 16.0% | 27 | 3 | 50.0% |  |  |
+| 333 | Edwin | S3 | 0.0938 | 0% | 0% | 0% | 13.7 | 0% | 0% | 10.7% | 13 | 0 | 25.0% |  |  |
+| 334 | Hana | S17 | 0.0937 | 0% | 0% | 0% | 11.7 | 0% | 0% | 16.1% | 14 | 0 | 43.8% |  |  |
+| 335 | Mike | S21 | 0.0926 | 0% | 0% | 0% | 13.3 | 0% | 0% | 10.4% | 10 | 0 | 25.0% |  |  |
+| 336 | Timmy | S19 | 0.0924 | 0% | 0% | 0% | 10.1 | 0% | 0% | 27.5% | 18 | 5 | 87.5% |  |  |
+| 337 | Ghin | S17 | 0.0923 | 0% | 0% | 0% | 12.5 | 0% | 0% | 9.8% | 14 | 0 | 25.0% |  |  |
+| 338 | Alan | S16 | 0.0921 | 0% | 0% | 0% | 12.7 | 0% | 0% | 7.5% | 15 | 0 | 18.8% |  |  |
+| 339 | Techno | S24b | 0.0915 | 0% | 0% | 0% | 11.5 | 0% | 0% | 9.0% | 20 | 0 | 25.0% |  |  |
+| 340 | Isaac | S18a | 0.0914 | 0% | 0% | 0% | 10.4 | 0% | 0% | 32.7% | 18 | 15 | 100.0% |  |  |
+| 341 | Austin | S8 | 0.0914 | 0% | 0% | 0% | 11.2 | 0% | 0% | 14.6% | 21 | 0 | 41.7% |  |  |
+| 342 | Austin | S6 | 0.0914 | 0% | 0% | 0% | 12.5 | 0% | 0% | 13.0% | 15 | 0 | 33.3% |  |  |
+| 343 | Abu | S24a | 0.0913 | 0% | 0% | 0% | 13.0 | 0% | 0% | 2.5% | 17 | 0 | 6.3% |  |  |
+| 344 | Timmy | S22 | 0.0913 | 0% | 0% | 0% | 9.2 | 0% | 0% | 18.0% | 27 | 1 | 62.5% |  |  |
+| 345 | Michael G | S18b | 0.0912 | 0% | 0% | 0% | 11.6 | 0% | 0% | 18.3% | 15 | 0 | 50.0% |  |  |
+| 346 | Joyce | S5 | 0.0901 | 0% | 0% | 0% | 11.4 | 0% | 0% | 20.8% | 13 | 0 | 58.3% |  |  |
+| 347 | Edwin | S7 | 0.0891 | 0% | 0% | 0% | 13.3 | 0% | 0% | 10.4% | 11 | 0 | 25.0% |  |  |
+| 348 | Ghin | S10 | 0.0889 | 0% | 0% | 0% | 11.8 | 0% | 0% | 9.2% | 16 | 0 | 25.0% |  |  |
+| 349 | Ghin | S11 | 0.0889 | 0% | 0% | 0% | 10.2 | 0% | 0% | 23.8% | 14 | 2 | 75.0% |  |  |
+| 350 | Jerry | S20 | 0.0882 | 0% | 0% | 6.3% | 9.0 | 0% | 0% | 12.3% | 17 | 0 | 43.8% |  |  |
+| 351 | Isaac | S15 | 0.0882 | 0% | 0% | 0% | 11.1 | 0% | 0% | 26.0% | 17 | 10 | 75.0% |  |  |
+| 352 | James H | S24a | 0.0881 | 0% | 0% | 0% | 11.5 | 0% | 0% | 9.0% | 17 | 0 | 25.0% |  |  |
+| 353 | Colin | S24b | 0.0875 | 0% | 0% | 0% | 8.3 | 0% | 0% | 25.8% | 20 | 0 | 100.0% |  | Yes |
+| 354 | Michael G | S18a | 0.0871 | 0% | 0% | 0% | 12.3 | 0% | 0% | 9.6% | 18 | 2 | 25.0% |  |  |
+| 355 | Ghin | S13 | 0.0860 | 0% | 0% | 0% | 11.2 | 0% | 0% | 10.9% | 15 | 0 | 31.3% |  |  |
+| 356 | Mike | S25 | 0.0855 | 0% | 0% | 0% | 11.8 | 0% | 0% | 9.2% | 13 | 0 | 25.0% |  |  |
+| 357 | Michael G | S19 | 0.0855 | 0% | 0% | 0% | 9.6 | 0% | 0% | 22.5% | 18 | 4 | 75.0% |  |  |
+| 358 | Clive | S16 | 0.0847 | 0% | 0% | 0% | 12.0 | 0% | 0% | 4.7% | 15 | 0 | 12.5% |  |  |
+| 359 | Caleb | S7 | 0.0837 | 0% | 0% | 0% | 13.0 | 0% | 0% | 6.8% | 11 | 0 | 16.7% |  |  |
+| 360 | Steven | S3 | 0.0826 | 0% | 0% | 0% | 12.5 | 0% | 0% | 6.5% | 13 | 0 | 16.7% |  |  |
+| 361 | Ghin | S2 | 0.0822 | 0% | 0% | 0% | 10.4 | 0% | 0% | 17.9% | 14 | 0 | 58.3% |  |  |
+| 362 | Mike | S24b | 0.0816 | 0% | 0% | 0% | 8.2 | 0% | 0% | 25.6% | 20 | 4 | 100.0% |  |  |
+| 363 | Calvin | S16 | 0.0812 | 0% | 0% | 0% | 11.5 | 0% | 0% | 4.5% | 15 | 0 | 12.5% |  |  |
+| 364 | Wild Card | S11 | 0.0811 | 0% | 0% | 0% | 11.0 | 0% | 0% | 8.6% | 14 | 0 | 25.0% |  |  |
+| 365 | Cheese | S23 | 0.0811 | 0% | 0% | 0% | 11.0 | 0% | 0% | 8.6% | 14 | 0 | 25.0% |  |  |
+| 366 | Big Mike | S2 | 0.0806 | 0% | 0% | 0% | 11.7 | 0% | 0% | 8.6% | 14 | 0 | 25.0% |  |  |
+| 367 | Samson | S20 | 0.0805 | 0% | 0% | 0% | 10.5 | 0% | 0% | 16.4% | 17 | 8 | 50.0% |  |  |
+| 368 | Samson | S18a | 0.0802 | 0% | 0% | 0% | 10.6 | 0% | 0% | 14.6% | 18 | 3 | 43.8% |  |  |
+| 369 | Ivan | S17 | 0.0801 | 0% | 0% | 0% | 11.3 | 0% | 0% | 6.7% | 14 | 1 | 18.8% |  |  |
+| 370 | Isaac | S17 | 0.0799 | 0% | 0% | 0% | 11.7 | 0% | 0% | 6.9% | 14 | 3 | 18.8% |  |  |
+| 371 | Big Mike | S3 | 0.0793 | 0% | 0% | 0% | 12.0 | 0% | 0% | 6.3% | 13 | 0 | 16.7% |  |  |
+| 372 | Edwin | S4 | 0.0793 | 0% | 0% | 0% | 12.0 | 0% | 0% | 3.1% | 16 | 0 | 8.3% |  |  |
+| 373 | Martin | S4 | 0.0785 | 0% | 0% | 0% | 11.0 | 0% | 0% | 8.6% | 16 | 0 | 25.0% |  |  |
+| 374 | Clive | S19 | 0.0776 | 0% | 0% | 0% | 9.0 | 0% | 0% | 14.1% | 18 | 0 | 50.0% |  |  |
+| 375 | Nick | S10 | 0.0776 | 0% | 0% | 0% | 10.3 | 0% | 0% | 8.0% | 16 | 0 | 25.0% |  |  |
+| 376 | Lea | S11 | 0.0774 | 0% | 0% | 0% | 10.5 | 0% | 0% | 8.2% | 14 | 0 | 25.0% |  |  |
+| 377 | Kevin | S15 | 0.0773 | 0% | 0% | 0% | 11.0 | 0% | 0% | 6.4% | 17 | 0 | 18.8% |  |  |
+| 378 | Allen Q | S22 | 0.0769 | 0% | 0% | 0% | 8.8 | 0% | 0% | 10.4% | 27 | 3 | 37.5% |  |  |
+| 379 | Donald | S23 | 0.0766 | 0% | 0% | 0% | 11.0 | 0% | 0% | 4.3% | 14 | 0 | 12.5% |  |  |
+| 380 | Calvin | S10 | 0.0763 | 0% | 0% | 0% | 11.0 | 0% | 0% | 2.1% | 16 | 0 | 6.3% |  |  |
+| 381 | Big Mike | S10 | 0.0763 | 0% | 0% | 0% | 11.0 | 0% | 0% | 2.1% | 16 | 0 | 6.3% |  |  |
+| 382 | Caleb | S4 | 0.0762 | 0% | 0% | 0% | 10.7 | 0% | 0% | 8.3% | 16 | 0 | 25.0% |  |  |
+| 383 | Steven | S4 | 0.0762 | 0% | 0% | 0% | 10.7 | 0% | 0% | 8.3% | 16 | 0 | 25.0% |  |  |
+| 384 | Luke | S4 | 0.0762 | 0% | 0% | 0% | 10.7 | 0% | 0% | 8.3% | 16 | 0 | 25.0% |  |  |
+| 385 | Jerry | S18a | 0.0761 | 0% | 0% | 0% | 11.0 | 0% | 0% | 4.3% | 18 | 0 | 12.5% |  |  |
+| 386 | Colin | S26a | 0.0756 | 0% | 0% | 0% | 8.0 | 0% | 0% | 12.5% | 27 | 1 | 50.0% |  |  |
+| 387 | Green Kyle | S22 | 0.0756 | 0% | 0% | 0% | 8.3 | 0% | 0% | 12.9% | 27 | 3 | 50.0% |  |  |
+| 388 | Ghin | S5 | 0.0755 | 0% | 0% | 0% | 11.0 | 0% | 0% | 8.6% | 13 | 0 | 25.0% |  |  |
+| 389 | Anlac | S6 | 0.0752 | 0% | 0% | 0% | 10.7 | 0% | 0% | 8.3% | 15 | 0 | 25.0% |  |  |
+| 390 | Joyce | S10 | 0.0750 | 0% | 0% | 0% | 10.5 | 0% | 0% | 4.1% | 16 | 0 | 12.5% |  |  |
+| 391 | Allen Q | S25 | 0.0738 | 0% | 0% | 0% | 10.7 | 0% | 0% | 12.5% | 13 | 11 | 37.5% |  |  |
+| 392 | Hana | S18a | 0.0726 | 0% | 0% | 0% | 10.5 | 0% | 0% | 4.1% | 18 | 0 | 12.5% |  |  |
+| 393 | Caleb | S15 | 0.0717 | 0% | 0% | 0% | 10.5 | 0% | 0% | 4.1% | 17 | 0 | 12.5% |  |  |
+| 394 | Kevin | S22 | 0.0710 | 0% | 0% | 0% | 7.8 | 0% | 0% | 12.1% | 27 | 3 | 50.0% |  | Yes |
+| 395 | Alfred | S18b | 0.0705 | 0% | 0% | 0% | 9.9 | 0% | 0% | 15.6% | 15 | 6 | 50.0% |  |  |
+| 396 | Clive | S18a | 0.0703 | 0% | 0% | 0% | 8.6 | 0% | 0% | 13.6% | 18 | 0 | 50.0% |  |  |
+| 397 | JingTang | S22 | 0.0678 | 0% | 0% | 0% | 8.0 | 0% | 0% | 7.8% | 27 | 3 | 31.3% |  |  |
+| 398 | Joyce | S19 | 0.0675 | 0% | 0% | 0% | 9.5 | 0% | 0% | 3.7% | 18 | 2 | 12.5% |  |  |
+| 399 | Austin | S13 | 0.0670 | 0% | 0% | 0% | 9.5 | 0% | 0% | 3.7% | 15 | 0 | 12.5% |  |  |
+| 400 | Francis | S23 | 0.0662 | 0% | 0% | 0% | 9.5 | 0% | 0% | 3.7% | 14 | 0 | 12.5% |  |  |
+| 401 | Joyce | S15 | 0.0660 | 0% | 0% | 0% | 9.1 | 0% | 0% | 14.3% | 17 | 10 | 50.0% |  |  |
+| 402 | Viphu | S15 | 0.0651 | 0% | 0% | 0% | 9.0 | 0% | 0% | 7.0% | 17 | 0 | 25.0% |  |  |
+| 403 | Green Kyle | S15 | 0.0651 | 0% | 0% | 0% | 10.0 | 0% | 0% | 7.8% | 17 | 14 | 25.0% |  |  |
+| 404 | Henly | S2 | 0.0643 | 0% | 0% | 0% | 10.0 | 0% | 0% | 2.5% | 14 | 0 | 8.3% |  |  |
+| 405 | Edwin | S13 | 0.0634 | 0% | 0% | 0% | 9.0 | 0% | 0% | 5.3% | 15 | 2 | 18.8% |  |  |
+| 406 | Ghin | S8 | 0.0633 | 0% | 0% | 0% | 8.3 | 0% | 0% | 6.5% | 21 | 0 | 25.0% |  |  |
+| 407 | Henly | S8 | 0.0633 | 0% | 0% | 0% | 9.0 | 0% | 0% | 2.3% | 21 | 0 | 8.3% |  |  |
+| 408 | Ghin | S22 | 0.0623 | 0% | 0% | 0% | 6.5 | 0% | 0% | 10.2% | 27 | 0 | 50.0% |  |  |
+| 409 | Alfred | S22 | 0.0618 | 0% | 0% | 0% | 7.5 | 0% | 0% | 5.9% | 27 | 3 | 25.0% |  | Yes |
+| 410 | Timmy | S26a | 0.0611 | 0% | 0% | 0% | 6.4 | 0% | 0% | 10.0% | 27 | 0 | 50.0% |  |  |
+| 411 | Kevin H | S26a | 0.0607 | 0% | 0% | 0% | 6.6 | 0% | 0% | 10.4% | 27 | 3 | 50.0% |  |  |
+| 412 | Edwin | S8 | 0.0591 | 0% | 0% | 0% | 7.5 | 0% | 0% | 7.8% | 21 | 0 | 33.3% |  |  |
+| 413 | Vincent | S22 | 0.0586 | 0% | 0% | 0% | 7.0 | 0% | 0% | 5.5% | 27 | 2 | 25.0% |  |  |
+| 414 | Caleb | S8 | 0.0585 | 0% | 0% | 0% | 8.0 | 0% | 0% | 4.2% | 21 | 0 | 16.7% |  |  |
+| 415 | Alfred | S19 | 0.0573 | 0% | 0% | 0% | 7.5 | 0% | 0% | 5.9% | 18 | 1 | 25.0% |  |  |
+| 416 | Green Kyle | S24b | 0.0559 | 0% | 0% | 0% | 7.3 | 0% | 0% | 5.7% | 20 | 2 | 25.0% |  | Yes |
+| 417 | Isaac | S16 | 0.0555 | 0% | 0% | 0% | 8.3 | 0% | 0% | 6.5% | 15 | 13 | 25.0% |  |  |
+| 418 | Viphu | S8 | 0.0555 | 0% | 0% | 0% | 6.8 | 0% | 0% | 8.9% | 21 | 0 | 41.7% |  |  |
+| 419 | Isaac | S20 | 0.0527 | 0% | 0% | 0% | 7.5 | 0% | 0% | 2.9% | 17 | 2 | 12.5% |  |  |
+| 420 | Steven | S8 | 0.0512 | 0% | 0% | 0% | 7.0 | 0% | 0% | 3.6% | 21 | 0 | 16.7% |  |  |
+| 421 | Green Kyle | S26a | 0.0500 | 0% | 0% | 0% | 5.4 | 0% | 0% | 8.4% | 27 | 2 | 50.0% |  |  |
+| 422 | Aditya | S22 | 0.0448 | 0% | 0% | 0% | 5.5 | 0% | 0% | 2.1% | 27 | 0 | 12.5% |  |  |
+| 423 | Alfred | S26a | 0.0442 | 0% | 0% | 0% | 4.8 | 0% | 0% | 7.4% | 27 | 2 | 50.0% |  |  |
+| 424 | Caleb | S24b | 0.0438 | 0% | 0% | 0% | 5.5 | 0% | 0% | 4.3% | 20 | 0 | 25.0% |  |  |
+| 425 | Aditya | S26a | 0.0420 | 0% | 0% | 0% | 5.0 | 0% | 0% | 2.9% | 27 | 0 | 18.8% |  |  |
+| 426 | Winston | S22 | 0.0410 | 0% | 0% | 0% | 4.8 | 0% | 0% | 3.7% | 27 | 0 | 25.0% |  |  |
+| 427 | Gunz71 | S26a | 0.0401 | 0% | 0% | 0% | 4.4 | 0% | 0% | 6.8% | 27 | 3 | 50.0% |  |  |
+| 428 | Austin | S18b | 0.0370 | 0% | 0% | 0% | 6.0 | 0% | 0% | 1.2% | 15 | 3 | 6.3% |  |  |
+| 429 | JingTang | S26a | 0.0349 | 0% | 0% | 0% | 3.8 | 0% | 0% | 4.5% | 27 | 0 | 37.5% |  |  |
+| 430 | Bill | S26a | 0.0156 | 0% | 0% | 0% | 1.6 | 0% | 0% | 2.5% | 27 | 0 | 50.0% |  |  |
+| 431 | Chris Jin | S26a | 0.0108 | 0% | 0% | 0% | 1.3 | 0% | 0% | 1.0% | 27 | 0 | 25.0% |  |  |
+| 432 | Jacob | S26a | 0.0096 | 0% | 0% | 0% | 1.0 | 0% | 0% | 1.6% | 27 | 0 | 50.0% |  |  |
+| 433 | Joyce | S26a | 0.0080 | 0% | 0% | 0% | 1.0 | 0% | 0% | 0.4% | 27 | 1 | 12.5% |  |  |
+| 434 | Clive | S26a | 0.0043 | 0% | 0% | 0% | 0.5 | 0% | 0% | 0.4% | 27 | 0 | 25.0% |  |  |
+| 435 | Arren | S20 | 0 | 0% | 0% | 0% | 0 | 0% | 0% | 0% | 17 | 0 | 50.0% |  |  |
+| 436 | Austin | S26a | 0 | 0% | 0% | 0% | 0 | 0% | 0% | 0% | 27 | 0 | 12.5% |  |  |
 
 ## Best Season by Driver
 
-- **Toby**: Best = S14 (1.0339) — 93.8% wins, 100.0% podiums, 31.7 pts/race
-- **Josie**: Best = S15 (0.9718) — 81.3% wins, 93.8% podiums, 30.8 pts/race
-- **James**: Best = S4 (0.8949) — 75.0% wins, 91.7% podiums, 28.9 pts/race
-- **Green Kyle**: Best = S8 (0.8290) — 77.8% wins, 77.8% podiums, 27.7 pts/race
-- **Walnut**: Best = S24a (0.7914) — 43.8% wins, 81.3% podiums, 26.1 pts/race
-- **Lee**: Best = S18a (0.6520) — 12.5% wins, 75.0% podiums, 24.1 pts/race
-- **Dom**: Best = S5 (0.6076) — 45.5% wins, 63.6% podiums, 24.2 pts/race
-- **Brie**: Best = S1 (0.6027) — 44.4% wins, 77.8% podiums, 25.1 pts/race
-- **Allan**: Best = S24a (0.5732) — 6.3% wins, 68.8% podiums, 22.2 pts/race
-- **Chris**: Best = S24b (0.5212) — 18.8% wins, 43.8% podiums, 20.9 pts/race
-- **Tawm**: Best = S3 (0.5152) — 11.1% wins, 77.8% podiums, 23.3 pts/race
-- **Joyce**: Best = S14 (0.5089) — 0% wins, 62.5% podiums, 21.6 pts/race
-- **Isaac**: Best = S2 (0.4890) — 0% wins, 75.0% podiums, 21.3 pts/race
-- **Colin**: Best = S14 (0.4533) — 0% wins, 66.7% podiums, 20.8 pts/race
-- **Nick**: Best = S8 (0.4268) — 0% wins, 33.3% podiums, 18.3 pts/race
-- **DK**: Best = S22 (0.4255) — 0% wins, 50.0% podiums, 18.8 pts/race
-- **Arren**: Best = S24a (0.4190) — 0% wins, 41.7% podiums, 19.8 pts/race
-- **Donald**: Best = S24a (0.3636) — 8.3% wins, 33.3% podiums, 18.5 pts/race
-- **Alfred**: Best = S24a (0.3611) — 0% wins, 50.0% podiums, 20.4 pts/race
-- **Jerry**: Best = S18b (0.3450) — 8.3% wins, 33.3% podiums, 18.3 pts/race
-- **Caleb**: Best = S14 (0.3131) — 0% wins, 37.5% podiums, 19.4 pts/race
-- **Mike**: Best = S16 (0.3095) — 0% wins, 6.3% podiums, 17.8 pts/race
-- **JingTang**: Best = S8 (0.2920) — 0% wins, 33.3% podiums, 16.0 pts/race
-- **Samson**: Best = S14 (0.2588) — 0% wins, 33.3% podiums, 17.8 pts/race
-- **Vincent**: Best = S24b (0.2013) — 0% wins, 0% podiums, 15.1 pts/race
-- **Kevin**: Best = S3 (0.1966) — 0% wins, 0% podiums, 16.7 pts/race
-- **Calvin**: Best = S1 (0.1877) — 0% wins, 0% podiums, 17.0 pts/race
-- **Timmy**: Best = S24a (0.1853) — 0% wins, 0% podiums, 14.6 pts/race
-- **Austin**: Best = S14 (0.1847) — 0% wins, 0% podiums, 17.2 pts/race
-- **Ben**: Best = S24a (0.1760) — 0% wins, 0% podiums, 14.5 pts/race
-- **Abu**: Best = S1 (0.1638) — 0% wins, 0% podiums, 16.5 pts/race
-- **Kevin H**: Best = S24b (0.1595) — 0% wins, 0% podiums, 12.3 pts/race
-- **Cheese**: Best = S22 (0.1517) — 0% wins, 12.5% podiums, 11.5 pts/race
-- **Heyzeus**: Best = S24b (0.1509) — 0% wins, 6.3% podiums, 11.6 pts/race
-- **Sunny**: Best = S14 (0.1506) — 0% wins, 0% podiums, 17.0 pts/race
-- **Ghin**: Best = S1 (0.1300) — 0% wins, 0% podiums, 14.7 pts/race
-- **Martin**: Best = S6 (0.1209) — 0% wins, 0% podiums, 12.8 pts/race
-- **Lucian**: Best = S16 (0.1143) — 0% wins, 0% podiums, 15.3 pts/race
-- **Ryan**: Best = S11 (0.1091) — 0% wins, 0% podiums, 12.1 pts/race
-- **Luke**: Best = S5 (0.1055) — 0% wins, 0% podiums, 11.5 pts/race
-- **Michael G**: Best = S20 (0.0990) — 0% wins, 0% podiums, 10.2 pts/race
-- **Allen Q**: Best = S24a (0.0981) — 0% wins, 0% podiums, 13.8 pts/race
-- **Ivan**: Best = S18a (0.0980) — 0% wins, 0% podiums, 12.0 pts/race
-- **Viphu**: Best = S2 (0.0978) — 0% wins, 0% podiums, 11.7 pts/race
-- **Tim H**: Best = S24b (0.0964) — 0% wins, 0% podiums, 10.9 pts/race
-- **Edwin**: Best = S9 (0.0946) — 0% wins, 0% podiums, 14.3 pts/race
-- **Hana**: Best = S17 (0.0939) — 0% wins, 0% podiums, 11.7 pts/race
-- **Alan**: Best = S16 (0.0923) — 0% wins, 0% podiums, 12.7 pts/race
-- **Techno**: Best = S24b (0.0917) — 0% wins, 0% podiums, 11.5 pts/race
-- **James H**: Best = S24a (0.0884) — 0% wins, 0% podiums, 11.5 pts/race
-- **Clive**: Best = S16 (0.0849) — 0% wins, 0% podiums, 12.0 pts/race
-- **Steven**: Best = S3 (0.0828) — 0% wins, 0% podiums, 12.5 pts/race
-- **Wild Card**: Best = S11 (0.0813) — 0% wins, 0% podiums, 11.0 pts/race
-- **Big Mike**: Best = S2 (0.0808) — 0% wins, 0% podiums, 11.7 pts/race
-- **Lea**: Best = S11 (0.0776) — 0% wins, 0% podiums, 10.5 pts/race
-- **Anlac**: Best = S6 (0.0754) — 0% wins, 0% podiums, 10.7 pts/race
-- **Francis**: Best = S23 (0.0663) — 0% wins, 0% podiums, 9.5 pts/race
-- **Henly**: Best = S2 (0.0644) — 0% wins, 0% podiums, 10.0 pts/race
-- **Aditya**: Best = S22 (0.0450) — 0% wins, 0% podiums, 5.5 pts/race
-- **Winston**: Best = S22 (0.0411) — 0% wins, 0% podiums, 4.8 pts/race
-- **Gunz71**: Best = S26a (0.0215) — 0% wins, 0% podiums, 2.8 pts/race
-- **Bill**: Best = S26a (0.0163) — 0% wins, 0% podiums, 2.0 pts/race
-- **Jacob**: Best = S26a (0.0143) — 0% wins, 0% podiums, 1.8 pts/race
+- **Toby**: Best = S14 (1.0312) — 93.8% wins, 100.0% podiums, 31.7 pts/race
+- **Josie**: Best = S15 (0.9694) — 81.3% wins, 93.8% podiums, 30.8 pts/race
+- **James**: Best = S4 (0.8928) — 75.0% wins, 91.7% podiums, 28.9 pts/race
+- **Green Kyle**: Best = S8 (0.8266) — 77.8% wins, 77.8% podiums, 27.7 pts/race
+- **Walnut**: Best = S24a (0.7894) — 43.8% wins, 81.3% podiums, 26.1 pts/race
+- **Lee**: Best = S18a (0.6503) — 12.5% wins, 75.0% podiums, 24.1 pts/race
+- **Dom**: Best = S5 (0.6064) — 45.5% wins, 63.6% podiums, 24.2 pts/race
+- **Brie**: Best = S1 (0.6019) — 44.4% wins, 77.8% podiums, 25.1 pts/race
+- **Allan**: Best = S24a (0.5718) — 6.3% wins, 68.8% podiums, 22.2 pts/race
+- **Chris**: Best = S24b (0.5197) — 18.8% wins, 43.8% podiums, 20.9 pts/race
+- **Tawm**: Best = S3 (0.5142) — 11.1% wins, 77.8% podiums, 23.3 pts/race
+- **Joyce**: Best = S14 (0.5076) — 0% wins, 62.5% podiums, 21.6 pts/race
+- **Isaac**: Best = S2 (0.4880) — 0% wins, 75.0% podiums, 21.3 pts/race
+- **Colin**: Best = S14 (0.4521) — 0% wins, 66.7% podiums, 20.8 pts/race
+- **Nick**: Best = S8 (0.4255) — 0% wins, 33.3% podiums, 18.3 pts/race
+- **DK**: Best = S22 (0.4240) — 0% wins, 50.0% podiums, 18.8 pts/race
+- **Arren**: Best = S24a (0.4180) — 0% wins, 41.7% podiums, 19.8 pts/race
+- **Donald**: Best = S24a (0.3627) — 8.3% wins, 33.3% podiums, 18.5 pts/race
+- **Alfred**: Best = S24a (0.3602) — 0% wins, 50.0% podiums, 20.4 pts/race
+- **Jerry**: Best = S18b (0.3442) — 8.3% wins, 33.3% podiums, 18.3 pts/race
+- **Caleb**: Best = S14 (0.3123) — 0% wins, 37.5% podiums, 19.4 pts/race
+- **Mike**: Best = S16 (0.3088) — 0% wins, 6.3% podiums, 17.8 pts/race
+- **JingTang**: Best = S8 (0.2912) — 0% wins, 33.3% podiums, 16.0 pts/race
+- **Samson**: Best = S14 (0.2581) — 0% wins, 33.3% podiums, 17.8 pts/race
+- **Vincent**: Best = S24b (0.2007) — 0% wins, 0% podiums, 15.1 pts/race
+- **Kevin**: Best = S3 (0.1962) — 0% wins, 0% podiums, 16.7 pts/race
+- **Calvin**: Best = S1 (0.1874) — 0% wins, 0% podiums, 17.0 pts/race
+- **Timmy**: Best = S24a (0.1849) — 0% wins, 0% podiums, 14.6 pts/race
+- **Austin**: Best = S14 (0.1842) — 0% wins, 0% podiums, 17.2 pts/race
+- **Ben**: Best = S24a (0.1756) — 0% wins, 0% podiums, 14.5 pts/race
+- **Abu**: Best = S1 (0.1636) — 0% wins, 0% podiums, 16.5 pts/race
+- **Kevin H**: Best = S24b (0.1590) — 0% wins, 0% podiums, 12.3 pts/race
+- **Cheese**: Best = S22 (0.1512) — 0% wins, 12.5% podiums, 11.5 pts/race
+- **Heyzeus**: Best = S24b (0.1504) — 0% wins, 6.3% podiums, 11.6 pts/race
+- **Sunny**: Best = S14 (0.1503) — 0% wins, 0% podiums, 17.0 pts/race
+- **Ghin**: Best = S1 (0.1298) — 0% wins, 0% podiums, 14.7 pts/race
+- **Martin**: Best = S6 (0.1206) — 0% wins, 0% podiums, 12.8 pts/race
+- **Lucian**: Best = S16 (0.1140) — 0% wins, 0% podiums, 15.3 pts/race
+- **Ryan**: Best = S11 (0.1089) — 0% wins, 0% podiums, 12.1 pts/race
+- **Luke**: Best = S5 (0.1053) — 0% wins, 0% podiums, 11.5 pts/race
+- **Allen Q**: Best = S26a (0.1036) — 0% wins, 0% podiums, 12.0 pts/race
+- **Michael G**: Best = S20 (0.0987) — 0% wins, 0% podiums, 10.2 pts/race
+- **Ivan**: Best = S18a (0.0978) — 0% wins, 0% podiums, 12.0 pts/race
+- **Viphu**: Best = S2 (0.0976) — 0% wins, 0% podiums, 11.7 pts/race
+- **Tim H**: Best = S24b (0.0961) — 0% wins, 0% podiums, 10.9 pts/race
+- **Edwin**: Best = S9 (0.0945) — 0% wins, 0% podiums, 14.3 pts/race
+- **Hana**: Best = S17 (0.0937) — 0% wins, 0% podiums, 11.7 pts/race
+- **Alan**: Best = S16 (0.0921) — 0% wins, 0% podiums, 12.7 pts/race
+- **Techno**: Best = S24b (0.0915) — 0% wins, 0% podiums, 11.5 pts/race
+- **James H**: Best = S24a (0.0881) — 0% wins, 0% podiums, 11.5 pts/race
+- **Clive**: Best = S16 (0.0847) — 0% wins, 0% podiums, 12.0 pts/race
+- **Steven**: Best = S3 (0.0826) — 0% wins, 0% podiums, 12.5 pts/race
+- **Wild Card**: Best = S11 (0.0811) — 0% wins, 0% podiums, 11.0 pts/race
+- **Big Mike**: Best = S2 (0.0806) — 0% wins, 0% podiums, 11.7 pts/race
+- **Lea**: Best = S11 (0.0774) — 0% wins, 0% podiums, 10.5 pts/race
+- **Anlac**: Best = S6 (0.0752) — 0% wins, 0% podiums, 10.7 pts/race
+- **Francis**: Best = S23 (0.0662) — 0% wins, 0% podiums, 9.5 pts/race
+- **Henly**: Best = S2 (0.0643) — 0% wins, 0% podiums, 10.0 pts/race
+- **Aditya**: Best = S22 (0.0448) — 0% wins, 0% podiums, 5.5 pts/race
+- **Winston**: Best = S22 (0.0410) — 0% wins, 0% podiums, 4.8 pts/race
+- **Gunz71**: Best = S26a (0.0401) — 0% wins, 0% podiums, 4.4 pts/race
+- **Bill**: Best = S26a (0.0156) — 0% wins, 0% podiums, 1.6 pts/race
+- **Chris Jin**: Best = S26a (0.0108) — 0% wins, 0% podiums, 1.3 pts/race
+- **Jacob**: Best = S26a (0.0096) — 0% wins, 0% podiums, 1.0 pts/race
 
 # Cup Racing Career Rating
 
@@ -1136,579 +1146,588 @@ preventing fluky short appearances from distorting ratings.
 
 | Rank | Driver | Rating | Last Season | Career Races | Seasons | WDC | WCC |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Josie | 2922.0 | S26a | 396 | 28 | 19 | 14 |
-| 2 | James | 2068.1 | S26a | 380 | 28 | 5 | 6 |
-| 3 | Lee | 1556.2 | S26a | 338 | 25 | 1 | 6 |
-| 4 | Toby | 1419.3 | S26a | 221 | 17 | 2 | 10 |
-| 5 | Walnut | 1412.7 | S26a | 194 | 15 | 1 | 2 |
-| 6 | Chris | 1299.3 | S26a | 56 | 5 | 0 | 1 |
-| 7 | Dom | 1296.0 | S22 | 60 | 7 | 0 | 1 |
-| 8 | Brie | 1217.3 | S22 | 241 | 21 | 0 | 1 |
-| 9 | Allan | 1184.7 | S26a | 127 | 10 | 0 | 3 |
-| 10 | DK | 1174.3 | S26a | 51 | 6 | 0 | 1 |
-| 11 | Arren | 1085.6 | S26a | 80 | 8 | 0 | 0 |
-| 12 | Nick | 1073.8 | S14 | 20 | 3 | 0 | 0 |
-| 13 | Jerry | 1071.8 | S20 | 54 | 6 | 0 | 0 |
-| 14 | Green Kyle | 1071.2 | S26a | 184 | 19 | 1 | 3 |
-| 15 | Tawm | 1064.1 | S21 | 129 | 17 | 0 | 1 |
-| 16 | Donald | 1056.9 | S25 | 35 | 5 | 0 | 0 |
+| 1 | Josie | 2931.1 | S26a | 400 | 28 | 19 | 14 |
+| 2 | James | 2071.3 | S26a | 384 | 28 | 5 | 6 |
+| 3 | Lee | 1524.9 | S26a | 342 | 25 | 1 | 6 |
+| 4 | Walnut | 1419.1 | S26a | 198 | 15 | 1 | 2 |
+| 5 | Toby | 1414.4 | S26a | 225 | 17 | 2 | 10 |
+| 6 | Chris | 1337.2 | S26a | 60 | 5 | 0 | 1 |
+| 7 | Dom | 1296.1 | S22 | 60 | 7 | 0 | 1 |
+| 8 | DK | 1221.4 | S26a | 55 | 6 | 0 | 1 |
+| 9 | Brie | 1217.4 | S22 | 241 | 21 | 0 | 1 |
+| 10 | Allan | 1175.3 | S26a | 131 | 10 | 0 | 3 |
+| 11 | Nick | 1073.8 | S14 | 20 | 3 | 0 | 0 |
+| 12 | Arren | 1072.1 | S26a | 84 | 8 | 0 | 0 |
+| 13 | Jerry | 1071.9 | S20 | 54 | 6 | 0 | 0 |
+| 14 | Donald | 1068.4 | S26a | 39 | 6 | 0 | 0 |
+| 15 | Tawm | 1064.2 | S21 | 129 | 17 | 0 | 1 |
+| 16 | Green Kyle | 1060.1 | S26a | 188 | 19 | 1 | 3 |
 | 17 | Vincent | 1006.2 | S24b | 14 | 2 | 0 | 0 |
-| 18 | Heyzeus | 1004.4 | S26a | 20 | 2 | 0 | 1 |
-| 19 | Kevin H | 1002.5 | S26a | 20 | 2 | 0 | 1 |
-| 20 | Techno | 999.7 | S24b | 4 | 1 | 0 | 0 |
-| 21 | Francis | 999.1 | S23 | 2 | 1 | 0 | 0 |
-| 22 | JingTang | 997.1 | S26a | 30 | 4 | 0 | 0 |
-| 23 | Aditya | 997.0 | S22 | 2 | 1 | 0 | 0 |
-| 24 | Alan | 995.8 | S16 | 3 | 1 | 0 | 0 |
-| 25 | Lucian | 993.6 | S16 | 4 | 1 | 0 | 1 |
-| 26 | Cheese | 993.6 | S23 | 12 | 2 | 0 | 0 |
-| 27 | Ivan | 992.5 | S18a | 11 | 2 | 0 | 0 |
-| 28 | Tim H | 991.2 | S24b | 8 | 1 | 0 | 0 |
-| 29 | Hana | 990.0 | S18a | 9 | 2 | 0 | 0 |
-| 30 | Wild Card | 989.1 | S11 | 4 | 1 | 0 | 0 |
-| 31 | Gunz71 | 989.1 | S26a | 4 | 1 | 0 | 0 |
-| 32 | Lea | 988.7 | S11 | 4 | 1 | 0 | 0 |
-| 33 | Bill | 987.8 | S26a | 4 | 1 | 0 | 0 |
-| 34 | Winston | 987.5 | S22 | 4 | 1 | 0 | 0 |
-| 35 | Jacob | 987.3 | S26a | 4 | 1 | 0 | 0 |
-| 36 | Isaac | 986.1 | S20 | 184 | 20 | 0 | 2 |
-| 37 | Anlac | 981.8 | S6 | 3 | 1 | 0 | 0 |
-| 38 | Henly | 978.2 | S8 | 2 | 2 | 0 | 0 |
+| 18 | Heyzeus | 1005.0 | S26a | 24 | 2 | 0 | 1 |
+| 19 | Techno | 999.6 | S24b | 4 | 1 | 0 | 0 |
+| 20 | Aditya | 999.4 | S26a | 5 | 2 | 0 | 0 |
+| 21 | Francis | 999.0 | S23 | 2 | 1 | 0 | 0 |
+| 22 | Chris Jin | 996.1 | S26a | 4 | 1 | 0 | 0 |
+| 23 | Alan | 995.8 | S16 | 3 | 1 | 0 | 0 |
+| 24 | Kevin H | 995.4 | S26a | 24 | 2 | 0 | 1 |
+| 25 | JingTang | 994.8 | S26a | 32 | 4 | 0 | 0 |
+| 26 | Lucian | 993.6 | S16 | 4 | 1 | 0 | 1 |
+| 27 | Cheese | 993.6 | S23 | 12 | 2 | 0 | 0 |
+| 28 | Ivan | 992.4 | S18a | 11 | 2 | 0 | 0 |
+| 29 | Tim H | 991.2 | S24b | 8 | 1 | 0 | 0 |
+| 30 | Hana | 990.0 | S18a | 9 | 2 | 0 | 0 |
+| 31 | Wild Card | 989.1 | S11 | 4 | 1 | 0 | 0 |
+| 32 | Lea | 988.6 | S11 | 4 | 1 | 0 | 0 |
+| 33 | Winston | 987.5 | S22 | 4 | 1 | 0 | 0 |
+| 34 | Isaac | 986.2 | S20 | 184 | 20 | 0 | 2 |
+| 35 | Anlac | 981.7 | S6 | 3 | 1 | 0 | 0 |
+| 36 | Gunz71 | 981.4 | S26a | 8 | 1 | 0 | 0 |
+| 37 | Clive | 978.8 | S26a | 22 | 4 | 0 | 0 |
+| 38 | Henly | 978.1 | S8 | 2 | 2 | 0 | 0 |
 | 39 | Sunny | 976.5 | S14 | 4 | 1 | 0 | 0 |
 | 40 | Samson | 976.3 | S22 | 33 | 5 | 0 | 0 |
-| 41 | Clive | 972.2 | S26a | 22 | 4 | 0 | 0 |
-| 42 | Ben | 969.7 | S26a | 40 | 4 | 0 | 1 |
+| 41 | Bill | 969.5 | S26a | 8 | 1 | 0 | 0 |
+| 42 | Allen Q | 969.1 | S26a | 21 | 4 | 0 | 0 |
 | 43 | James H | 968.4 | S24a | 4 | 1 | 0 | 0 |
-| 44 | Ryan | 965.6 | S11 | 12 | 1 | 0 | 0 |
-| 45 | Allen Q | 963.5 | S25 | 17 | 3 | 0 | 0 |
-| 46 | Big Mike | 958.5 | S10 | 6 | 3 | 0 | 0 |
-| 47 | Steven | 956.2 | S8 | 7 | 3 | 0 | 0 |
-| 48 | Michael G | 953.4 | S22 | 43 | 5 | 0 | 0 |
-| 49 | Austin | 950.2 | S18b | 28 | 7 | 0 | 0 |
-| 50 | Joyce | 949.0 | S26a | 101 | 12 | 0 | 2 |
-| 51 | Caleb | 942.8 | S24b | 36 | 8 | 0 | 1 |
-| 52 | Martin | 940.2 | S6 | 15 | 2 | 0 | 1 |
-| 53 | Kevin | 936.4 | S22 | 38 | 6 | 0 | 1 |
-| 54 | Timmy | 935.7 | S26a | 80 | 8 | 0 | 1 |
-| 55 | Luke | 925.1 | S5 | 15 | 2 | 0 | 0 |
-| 56 | Edwin | 917.4 | S13 | 17 | 6 | 0 | 0 |
-| 57 | Calvin | 915.1 | S16 | 21 | 5 | 0 | 0 |
-| 58 | Alfred | 913.4 | S26a | 108 | 13 | 0 | 4 |
-| 59 | Viphu | 910.5 | S15 | 18 | 3 | 0 | 0 |
-| 60 | Colin | 908.0 | S26a | 305 | 25 | 0 | 5 |
-| 61 | Abu | 897.3 | S24a | 13 | 4 | 0 | 0 |
-| 62 | Mike | 879.5 | S25 | 226 | 18 | 0 | 1 |
-| 63 | Ghin | 832.5 | S22 | 63 | 11 | 0 | 1 |
+| 44 | Jacob | 967.9 | S26a | 8 | 1 | 0 | 0 |
+| 45 | Ben | 966.2 | S26a | 44 | 4 | 0 | 1 |
+| 46 | Ryan | 965.6 | S11 | 12 | 1 | 0 | 0 |
+| 47 | Big Mike | 958.3 | S10 | 6 | 3 | 0 | 0 |
+| 48 | Steven | 956.1 | S8 | 7 | 3 | 0 | 0 |
+| 49 | Austin | 954.9 | S26a | 30 | 8 | 0 | 0 |
+| 50 | Michael G | 953.4 | S22 | 43 | 5 | 0 | 0 |
+| 51 | Joyce | 951.3 | S26a | 101 | 12 | 0 | 2 |
+| 52 | Caleb | 942.7 | S24b | 36 | 8 | 0 | 1 |
+| 53 | Martin | 940.2 | S6 | 15 | 2 | 0 | 1 |
+| 54 | Kevin | 936.4 | S22 | 38 | 6 | 0 | 1 |
+| 55 | Timmy | 933.3 | S26a | 84 | 8 | 0 | 1 |
+| 56 | Luke | 925.1 | S5 | 15 | 2 | 0 | 0 |
+| 57 | Edwin | 917.2 | S13 | 17 | 6 | 0 | 0 |
+| 58 | Calvin | 915.0 | S16 | 21 | 5 | 0 | 0 |
+| 59 | Colin | 910.6 | S26a | 309 | 25 | 0 | 5 |
+| 60 | Viphu | 910.4 | S15 | 18 | 3 | 0 | 0 |
+| 61 | Alfred | 905.9 | S26a | 112 | 13 | 0 | 4 |
+| 62 | Abu | 897.2 | S24a | 13 | 4 | 0 | 0 |
+| 63 | Mike | 879.8 | S25 | 226 | 18 | 0 | 1 |
+| 64 | Ghin | 832.4 | S22 | 63 | 11 | 0 | 1 |
 
 ## Rating Trajectory (All Checkpoints)
 
 | Driver | Through Season | Rating | Change | Score | Expected | Upset Bonus | Confidence | Field Size |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Abu | S1 | 928.9 | -71.1 | 0.320 | 0.510 | 0 | 67% | 8 |
-| Abu | S2 | 913.6 | -15.4 | 0.246 | 0.329 | 1.1 | 50% | 14 |
+| Abu | S2 | 913.5 | -15.4 | 0.246 | 0.329 | 1.1 | 50% | 14 |
 | Abu | S3 | 903.3 | -10.2 | 0.260 | 0.326 | 1.3 | 50% | 13 |
-| Abu | S24a | 897.3 | -6.1 | 0.263 | 0.298 | 0 | 50% | 17 |
-| Aditya | S22 | 997.0 | -3.0 | 0.192 | 0.203 | 0 | 50% | 27 |
-| Alan | S16 | 995.8 | -4.2 | 0.237 | 0.253 | 0.2 | 50% | 15 |
-| Alfred | S13 | 971.7 | -28.3 | 0.192 | 0.260 | 0 | 75% | 15 |
+| Abu | S24a | 897.2 | -6.1 | 0.263 | 0.298 | 0 | 50% | 17 |
+| Aditya | S22 | 996.9 | -3.1 | 0.191 | 0.202 | 0 | 50% | 27 |
+| Aditya | S26a | 999.4 | +2.5 | 0.173 | 0.161 | 0.0 | 50% | 27 |
+| Alan | S16 | 995.8 | -4.2 | 0.236 | 0.252 | 0.2 | 50% | 15 |
+| Alfred | S13 | 971.8 | -28.2 | 0.192 | 0.260 | 0 | 75% | 15 |
 | Alfred | S14 | 937.8 | -34.0 | 0.212 | 0.339 | 3.8 | 75% | 18 |
-| Alfred | S15 | 935.6 | -2.1 | 0.213 | 0.235 | 1.7 | 50% | 17 |
-| Alfred | S16 | 927.4 | -8.2 | 0.206 | 0.253 | 0 | 50% | 15 |
-| Alfred | S17 | 922.2 | -5.2 | 0.210 | 0.246 | 1.1 | 50% | 14 |
-| Alfred | S18b | 910.1 | -12.1 | 0.182 | 0.251 | 0 | 50% | 15 |
-| Alfred | S19 | 906.7 | -3.4 | 0.192 | 0.212 | 0 | 50% | 18 |
-| Alfred | S21 | 895.9 | -10.8 | 0.273 | 0.338 | 0.7 | 50% | 10 |
+| Alfred | S15 | 935.7 | -2.1 | 0.213 | 0.235 | 1.7 | 50% | 17 |
+| Alfred | S16 | 927.5 | -8.2 | 0.206 | 0.253 | 0 | 50% | 15 |
+| Alfred | S17 | 922.3 | -5.2 | 0.209 | 0.245 | 1.1 | 50% | 14 |
+| Alfred | S18b | 910.2 | -12.1 | 0.182 | 0.251 | 0 | 50% | 15 |
+| Alfred | S19 | 906.7 | -3.5 | 0.192 | 0.212 | 0 | 50% | 18 |
+| Alfred | S21 | 895.9 | -10.8 | 0.272 | 0.338 | 0.7 | 50% | 10 |
 | Alfred | S22 | 896.9 | +1.0 | 0.167 | 0.198 | 6.4 | 50% | 27 |
-| Alfred | S23 | 890.0 | -6.8 | 0.222 | 0.252 | 1.0 | 75% | 14 |
-| Alfred | S24a | 911.5 | +21.5 | 0.362 | 0.284 | 7.8 | 50% | 17 |
-| Alfred | S25 | 906.8 | -4.8 | 0.225 | 0.242 | 1.2 | 100% | 13 |
-| Alfred | S26a | 913.4 | +6.7 | 0.170 | 0.181 | 10.6 | 100% | 22 |
+| Alfred | S23 | 890.1 | -6.8 | 0.222 | 0.251 | 1.0 | 75% | 14 |
+| Alfred | S24a | 911.6 | +21.5 | 0.362 | 0.283 | 7.8 | 50% | 17 |
+| Alfred | S25 | 906.9 | -4.7 | 0.225 | 0.242 | 1.2 | 100% | 13 |
+| Alfred | S26a | 905.9 | -0.9 | 0.132 | 0.159 | 8.4 | 100% | 27 |
 | Allan | S18a | 983.3 | -16.7 | 0.173 | 0.217 | 0.1 | 69% | 18 |
-| Allan | S18b | 992.9 | +9.6 | 0.268 | 0.247 | 3.3 | 75% | 15 |
-| Allan | S19 | 1035.6 | +42.7 | 0.302 | 0.210 | 10.6 | 100% | 18 |
-| Allan | S20 | 1072.1 | +36.5 | 0.333 | 0.210 | 4.1 | 75% | 17 |
-| Allan | S21 | 1131.7 | +59.6 | 0.483 | 0.344 | 11.3 | 100% | 10 |
-| Allan | S22 | 1139.5 | +7.8 | 0.200 | 0.214 | 11.5 | 75% | 27 |
-| Allan | S23 | 1139.6 | +0.1 | 0.285 | 0.285 | 0 | 75% | 14 |
-| Allan | S24a | 1205.3 | +65.7 | 0.539 | 0.351 | 0 | 100% | 17 |
-| Allan | S24b | 1188.7 | -16.6 | 0.206 | 0.254 | 0 | 100% | 20 |
-| Allan | S26a | 1184.7 | -3.9 | 0.188 | 0.199 | 0 | 100% | 22 |
-| Allen Q | S22 | 989.8 | -10.2 | 0.164 | 0.204 | 1.2 | 50% | 27 |
-| Allen Q | S24a | 969.7 | -20.1 | 0.216 | 0.318 | 0.2 | 50% | 17 |
+| Allan | S18b | 993.0 | +9.7 | 0.268 | 0.247 | 3.3 | 75% | 15 |
+| Allan | S19 | 1035.7 | +42.7 | 0.302 | 0.210 | 10.6 | 100% | 18 |
+| Allan | S20 | 1072.2 | +36.5 | 0.333 | 0.210 | 4.1 | 75% | 17 |
+| Allan | S21 | 1131.9 | +59.7 | 0.483 | 0.344 | 11.3 | 100% | 10 |
+| Allan | S22 | 1139.7 | +7.8 | 0.200 | 0.214 | 11.5 | 75% | 27 |
+| Allan | S23 | 1139.8 | +0.1 | 0.285 | 0.285 | 0 | 75% | 14 |
+| Allan | S24a | 1205.5 | +65.7 | 0.539 | 0.351 | 0 | 100% | 17 |
+| Allan | S24b | 1188.9 | -16.6 | 0.206 | 0.254 | 0 | 100% | 20 |
+| Allan | S26a | 1175.3 | -13.6 | 0.155 | 0.194 | 0 | 100% | 27 |
+| Allen Q | S22 | 989.8 | -10.2 | 0.163 | 0.204 | 1.2 | 50% | 27 |
+| Allen Q | S24a | 969.6 | -20.1 | 0.215 | 0.318 | 0.2 | 50% | 17 |
 | Allen Q | S25 | 963.5 | -6.2 | 0.215 | 0.250 | 0 | 50% | 13 |
-| Anlac | S6 | 981.8 | -18.2 | 0.232 | 0.297 | 0 | 50% | 15 |
+| Allen Q | S26a | 969.1 | +5.6 | 0.180 | 0.159 | 1.9 | 50% | 27 |
+| Anlac | S6 | 981.7 | -18.3 | 0.232 | 0.297 | 0 | 50% | 15 |
 | Arren | S19 | 996.6 | -3.4 | 0.208 | 0.220 | 0 | 50% | 18 |
 | Arren | S20 | 976.9 | -19.7 | 0.125 | 0.224 | 0 | 50% | 17 |
-| Arren | S22 | 999.3 | +22.4 | 0.249 | 0.198 | 13.5 | 50% | 27 |
-| Arren | S23 | 997.3 | -2.0 | 0.254 | 0.261 | 0 | 88% | 14 |
-| Arren | S24a | 1037.5 | +40.2 | 0.418 | 0.300 | 9.3 | 75% | 17 |
-| Arren | S24b | 1025.4 | -12.1 | 0.165 | 0.211 | 0 | 75% | 20 |
-| Arren | S25 | 1058.9 | +33.5 | 0.347 | 0.237 | 0 | 88% | 13 |
-| Arren | S26a | 1085.6 | +26.7 | 0.216 | 0.185 | 15.9 | 100% | 22 |
+| Arren | S22 | 999.3 | +22.5 | 0.249 | 0.198 | 13.5 | 50% | 27 |
+| Arren | S23 | 997.4 | -2.0 | 0.254 | 0.260 | 0 | 88% | 14 |
+| Arren | S24a | 1037.6 | +40.2 | 0.418 | 0.300 | 9.3 | 75% | 17 |
+| Arren | S24b | 1025.5 | -12.1 | 0.165 | 0.211 | 0 | 75% | 20 |
+| Arren | S25 | 1059.0 | +33.5 | 0.347 | 0.237 | 0 | 88% | 13 |
+| Arren | S26a | 1072.1 | +13.1 | 0.192 | 0.167 | 4.3 | 100% | 27 |
 | Austin | S6 | 982.4 | -17.6 | 0.234 | 0.297 | 0 | 50% | 15 |
 | Austin | S8 | 967.2 | -15.2 | 0.193 | 0.270 | 0 | 50% | 21 |
-| Austin | S10 | 957.8 | -9.4 | 0.212 | 0.276 | 2.0 | 50% | 16 |
-| Austin | S13 | 958.4 | +0.6 | 0.249 | 0.246 | 0 | 50% | 15 |
-| Austin | S14 | 944.3 | -14.2 | 0.253 | 0.334 | 0 | 50% | 18 |
-| Austin | S18a | 945.1 | +0.8 | 0.207 | 0.207 | 0.8 | 50% | 18 |
-| Austin | S18b | 950.2 | +5.1 | 0.271 | 0.242 | 0 | 50% | 15 |
+| Austin | S10 | 957.8 | -9.4 | 0.211 | 0.276 | 2.0 | 50% | 16 |
+| Austin | S13 | 958.4 | +0.6 | 0.249 | 0.245 | 0 | 50% | 15 |
+| Austin | S14 | 944.2 | -14.2 | 0.253 | 0.334 | 0 | 50% | 18 |
+| Austin | S18a | 945.0 | +0.8 | 0.207 | 0.207 | 0.8 | 50% | 18 |
+| Austin | S18b | 950.1 | +5.0 | 0.271 | 0.242 | 0 | 50% | 15 |
+| Austin | S26a | 954.9 | +4.8 | 0.181 | 0.158 | 0.7 | 50% | 27 |
 | Ben | S24a | 964.1 | -35.9 | 0.233 | 0.319 | 0 | 75% | 17 |
 | Ben | S24b | 952.8 | -11.3 | 0.161 | 0.199 | 0 | 75% | 20 |
-| Ben | S25 | 943.7 | -9.1 | 0.214 | 0.248 | 0 | 75% | 13 |
-| Ben | S26a | 969.7 | +26.1 | 0.190 | 0.180 | 22.6 | 100% | 22 |
-| Big Mike | S2 | 971.1 | -28.9 | 0.242 | 0.345 | 0 | 50% | 14 |
+| Ben | S25 | 943.8 | -9.1 | 0.214 | 0.248 | 0 | 75% | 13 |
+| Ben | S26a | 966.2 | +22.4 | 0.161 | 0.159 | 21.4 | 100% | 27 |
+| Big Mike | S2 | 971.1 | -28.9 | 0.241 | 0.344 | 0 | 50% | 14 |
 | Big Mike | S3 | 958.5 | -12.6 | 0.271 | 0.337 | 0.4 | 50% | 13 |
-| Big Mike | S10 | 958.5 | -0.1 | 0.268 | 0.269 | 0 | 50% | 16 |
-| Bill | S26a | 987.8 | -12.2 | 0.163 | 0.184 | 0 | 100% | 22 |
-| Brie | S1 | 1099.6 | +99.6 | 0.642 | 0.464 | 0 | 100% | 8 |
-| Brie | S2 | 1106.6 | +7.0 | 0.387 | 0.363 | 0 | 75% | 14 |
-| Brie | S3 | 1151.1 | +44.5 | 0.489 | 0.367 | 1.6 | 100% | 13 |
+| Big Mike | S10 | 958.3 | -0.1 | 0.268 | 0.268 | 0 | 50% | 16 |
+| Bill | S26a | 969.5 | -30.5 | 0.110 | 0.165 | 0 | 100% | 27 |
+| Brie | S1 | 1099.7 | +99.7 | 0.642 | 0.464 | 0 | 100% | 8 |
+| Brie | S2 | 1106.7 | +7.0 | 0.387 | 0.363 | 0 | 75% | 14 |
+| Brie | S3 | 1151.2 | +44.5 | 0.489 | 0.367 | 1.6 | 100% | 13 |
 | Brie | S4 | 1139.2 | -11.9 | 0.303 | 0.348 | 0 | 75% | 16 |
-| Brie | S5 | 1162.9 | +23.7 | 0.415 | 0.348 | 0.1 | 100% | 13 |
+| Brie | S5 | 1163.0 | +23.7 | 0.415 | 0.348 | 0.1 | 100% | 13 |
 | Brie | S6 | 1146.0 | -16.9 | 0.239 | 0.336 | 0 | 50% | 15 |
-| Brie | S7 | 1202.7 | +56.7 | 0.527 | 0.384 | 6.8 | 100% | 11 |
-| Brie | S8 | 1248.7 | +46.0 | 0.427 | 0.309 | 4.7 | 100% | 21 |
-| Brie | S9 | 1235.0 | -13.6 | 0.350 | 0.427 | 0 | 50% | 10 |
-| Brie | S10 | 1235.3 | +0.2 | 0.360 | 0.360 | 0 | 100% | 16 |
-| Brie | S11 | 1235.9 | +0.6 | 0.368 | 0.366 | 0 | 100% | 14 |
-| Brie | S12 | 1267.8 | +32.0 | 0.493 | 0.402 | 0 | 100% | 10 |
-| Brie | S13 | 1278.5 | +10.6 | 0.390 | 0.350 | 0 | 75% | 15 |
-| Brie | S14 | 1275.5 | -3.0 | 0.466 | 0.475 | 0 | 100% | 18 |
-| Brie | S15 | 1282.4 | +6.9 | 0.347 | 0.318 | 0 | 69% | 17 |
-| Brie | S16 | 1279.2 | -3.2 | 0.405 | 0.423 | 0 | 50% | 15 |
-| Brie | S17 | 1269.8 | -9.4 | 0.359 | 0.395 | 0 | 75% | 14 |
-| Brie | S18a | 1277.5 | +7.7 | 0.365 | 0.343 | 0 | 100% | 18 |
-| Brie | S19 | 1269.5 | -8.0 | 0.286 | 0.309 | 0 | 100% | 18 |
-| Brie | S21 | 1232.9 | -36.6 | 0.244 | 0.453 | 0 | 50% | 10 |
-| Brie | S22 | 1217.3 | -15.6 | 0.167 | 0.238 | 0 | 63% | 27 |
+| Brie | S7 | 1202.8 | +56.7 | 0.527 | 0.384 | 6.8 | 100% | 11 |
+| Brie | S8 | 1248.8 | +46.0 | 0.427 | 0.309 | 4.7 | 100% | 21 |
+| Brie | S9 | 1235.1 | -13.7 | 0.349 | 0.427 | 0 | 50% | 10 |
+| Brie | S10 | 1235.4 | +0.2 | 0.360 | 0.359 | 0 | 100% | 16 |
+| Brie | S11 | 1236.0 | +0.6 | 0.368 | 0.366 | 0 | 100% | 14 |
+| Brie | S12 | 1268.0 | +32.0 | 0.493 | 0.402 | 0 | 100% | 10 |
+| Brie | S13 | 1278.6 | +10.6 | 0.390 | 0.350 | 0 | 75% | 15 |
+| Brie | S14 | 1275.6 | -3.0 | 0.466 | 0.474 | 0 | 100% | 18 |
+| Brie | S15 | 1282.5 | +6.9 | 0.347 | 0.318 | 0 | 69% | 17 |
+| Brie | S16 | 1279.3 | -3.2 | 0.405 | 0.423 | 0 | 50% | 15 |
+| Brie | S17 | 1269.9 | -9.4 | 0.359 | 0.395 | 0 | 75% | 14 |
+| Brie | S18a | 1277.7 | +7.7 | 0.365 | 0.342 | 0 | 100% | 18 |
+| Brie | S19 | 1269.7 | -8.0 | 0.286 | 0.309 | 0 | 100% | 18 |
+| Brie | S21 | 1233.0 | -36.7 | 0.244 | 0.453 | 0 | 50% | 10 |
+| Brie | S22 | 1217.4 | -15.6 | 0.167 | 0.238 | 0 | 63% | 27 |
 | Caleb | S2 | 991.9 | -8.1 | 0.319 | 0.338 | 0 | 75% | 14 |
-| Caleb | S3 | 972.6 | -19.3 | 0.247 | 0.344 | 0 | 50% | 13 |
-| Caleb | S4 | 960.4 | -12.3 | 0.226 | 0.296 | 0 | 50% | 16 |
-| Caleb | S7 | 948.8 | -11.6 | 0.296 | 0.363 | 0.1 | 50% | 11 |
-| Caleb | S8 | 940.5 | -8.3 | 0.214 | 0.263 | 0.3 | 50% | 21 |
-| Caleb | S14 | 944.7 | +4.3 | 0.315 | 0.327 | 6.5 | 50% | 18 |
-| Caleb | S15 | 945.7 | +0.9 | 0.238 | 0.233 | 0.0 | 50% | 17 |
-| Caleb | S24b | 942.8 | -2.9 | 0.179 | 0.196 | 0 | 50% | 20 |
+| Caleb | S3 | 972.7 | -19.3 | 0.247 | 0.344 | 0 | 50% | 13 |
+| Caleb | S4 | 960.4 | -12.3 | 0.225 | 0.296 | 0 | 50% | 16 |
+| Caleb | S7 | 948.7 | -11.6 | 0.296 | 0.363 | 0.1 | 50% | 11 |
+| Caleb | S8 | 940.4 | -8.3 | 0.214 | 0.263 | 0.3 | 50% | 21 |
+| Caleb | S14 | 944.7 | +4.3 | 0.314 | 0.327 | 6.5 | 50% | 18 |
+| Caleb | S15 | 945.6 | +0.9 | 0.237 | 0.232 | 0.0 | 50% | 17 |
+| Caleb | S24b | 942.7 | -2.9 | 0.179 | 0.195 | 0 | 50% | 20 |
 | Calvin | S1 | 937.9 | -62.1 | 0.341 | 0.507 | 0 | 67% | 8 |
-| Calvin | S2 | 917.0 | -20.9 | 0.251 | 0.331 | 2.8 | 75% | 14 |
-| Calvin | S6 | 911.2 | -5.8 | 0.238 | 0.286 | 2.5 | 50% | 15 |
-| Calvin | S10 | 912.7 | +1.5 | 0.268 | 0.260 | 0 | 50% | 16 |
-| Calvin | S16 | 915.1 | +2.4 | 0.253 | 0.246 | 1.3 | 50% | 15 |
-| Cheese | S22 | 1001.7 | +1.7 | 0.192 | 0.203 | 4.7 | 50% | 27 |
+| Calvin | S2 | 917.0 | -20.9 | 0.251 | 0.330 | 2.8 | 75% | 14 |
+| Calvin | S6 | 911.2 | -5.8 | 0.238 | 0.285 | 2.5 | 50% | 15 |
+| Calvin | S10 | 912.6 | +1.4 | 0.268 | 0.260 | 0 | 50% | 16 |
+| Calvin | S16 | 915.0 | +2.4 | 0.252 | 0.246 | 1.3 | 50% | 15 |
+| Cheese | S22 | 1001.7 | +1.7 | 0.192 | 0.202 | 4.7 | 50% | 27 |
 | Cheese | S23 | 993.6 | -8.1 | 0.224 | 0.265 | 0 | 50% | 14 |
-| Chris | S22 | 1127.6 | +127.6 | 0.406 | 0.191 | 37.4 | 75% | 27 |
-| Chris | S23 | 1179.0 | +51.4 | 0.388 | 0.275 | 6.5 | 100% | 14 |
-| Chris | S24a | 1178.9 | -0.1 | 0.379 | 0.380 | 0 | 50% | 17 |
-| Chris | S24b | 1278.5 | +99.6 | 0.475 | 0.237 | 16.3 | 100% | 20 |
-| Chris | S26a | 1299.3 | +20.8 | 0.246 | 0.213 | 9.2 | 100% | 22 |
-| Clive | S16 | 1000.9 | +0.9 | 0.254 | 0.251 | 0 | 50% | 15 |
-| Clive | S18a | 990.7 | -10.2 | 0.166 | 0.218 | 0 | 50% | 18 |
+| Chris | S22 | 1127.7 | +127.7 | 0.406 | 0.191 | 37.4 | 75% | 27 |
+| Chris | S23 | 1179.1 | +51.4 | 0.388 | 0.275 | 6.5 | 100% | 14 |
+| Chris | S24a | 1179.0 | -0.1 | 0.379 | 0.379 | 0 | 50% | 17 |
+| Chris | S24b | 1278.7 | +99.7 | 0.475 | 0.236 | 16.3 | 100% | 20 |
+| Chris | S26a | 1337.2 | +58.5 | 0.339 | 0.218 | 16.0 | 100% | 27 |
+| Chris Jin | S26a | 996.1 | -3.9 | 0.149 | 0.163 | 0.0 | 50% | 27 |
+| Clive | S16 | 1000.8 | +0.8 | 0.253 | 0.250 | 0 | 50% | 15 |
+| Clive | S18a | 990.7 | -10.1 | 0.166 | 0.217 | 0 | 50% | 18 |
 | Clive | S19 | 981.2 | -9.5 | 0.168 | 0.222 | 0 | 50% | 18 |
-| Clive | S26a | 972.2 | -9.0 | 0.158 | 0.184 | 0 | 100% | 22 |
-| Colin | S2 | 984.4 | -15.6 | 0.302 | 0.339 | 0 | 75% | 14 |
-| Colin | S3 | 992.7 | +8.2 | 0.357 | 0.331 | 0.5 | 75% | 13 |
-| Colin | S4 | 968.2 | -24.5 | 0.230 | 0.300 | 0 | 100% | 16 |
-| Colin | S5 | 945.9 | -22.2 | 0.236 | 0.322 | 0.2 | 75% | 13 |
-| Colin | S6 | 936.4 | -9.6 | 0.257 | 0.287 | 1.0 | 100% | 15 |
-| Colin | S7 | 939.1 | +2.7 | 0.330 | 0.353 | 8.6 | 75% | 11 |
-| Colin | S8 | 968.2 | +29.2 | 0.283 | 0.257 | 20.0 | 100% | 21 |
-| Colin | S9 | 987.7 | +19.4 | 0.413 | 0.368 | 7.4 | 75% | 10 |
-| Colin | S10 | 986.9 | -0.8 | 0.273 | 0.275 | 0 | 100% | 16 |
-| Colin | S11 | 976.8 | -10.2 | 0.219 | 0.259 | 3.8 | 100% | 14 |
-| Colin | S12 | 958.9 | -17.9 | 0.219 | 0.287 | 0 | 75% | 10 |
-| Colin | S13 | 940.4 | -18.6 | 0.196 | 0.252 | 1.2 | 100% | 15 |
-| Colin | S14 | 981.8 | +41.5 | 0.432 | 0.315 | 10.7 | 75% | 18 |
-| Colin | S15 | 994.0 | +12.2 | 0.272 | 0.231 | 1.3 | 75% | 17 |
-| Colin | S16 | 994.2 | +0.2 | 0.252 | 0.250 | 0 | 50% | 15 |
-| Colin | S17 | 996.4 | +2.1 | 0.253 | 0.247 | 0 | 100% | 14 |
-| Colin | S18b | 979.1 | -17.3 | 0.191 | 0.257 | 0.0 | 75% | 15 |
-| Colin | S19 | 957.5 | -21.5 | 0.160 | 0.222 | 0 | 100% | 18 |
-| Colin | S20 | 967.3 | +9.7 | 0.228 | 0.212 | 5.6 | 75% | 17 |
-| Colin | S21 | 948.1 | -19.2 | 0.293 | 0.348 | 0 | 100% | 10 |
-| Colin | S22 | 940.8 | -7.3 | 0.161 | 0.201 | 3.2 | 75% | 27 |
-| Colin | S23 | 922.1 | -18.7 | 0.205 | 0.259 | 0 | 100% | 14 |
-| Colin | S24b | 902.4 | -19.7 | 0.140 | 0.196 | 0 | 100% | 20 |
-| Colin | S25 | 890.9 | -11.5 | 0.202 | 0.246 | 0 | 75% | 13 |
-| Colin | S26a | 908.0 | +17.2 | 0.179 | 0.180 | 17.4 | 100% | 22 |
-| DK | S22 | 1102.4 | +102.4 | 0.362 | 0.193 | 31.4 | 75% | 27 |
-| DK | S23 | 1115.2 | +12.7 | 0.309 | 0.275 | 1.0 | 88% | 14 |
-| DK | S24a | 1105.4 | -9.8 | 0.297 | 0.353 | 0 | 50% | 17 |
-| DK | S24b | 1123.2 | +17.8 | 0.320 | 0.218 | 0 | 50% | 20 |
-| DK | S25 | 1135.8 | +12.6 | 0.307 | 0.265 | 5.3 | 50% | 13 |
-| DK | S26a | 1174.3 | +38.5 | 0.245 | 0.191 | 19.4 | 100% | 22 |
+| Clive | S26a | 978.8 | -2.3 | 0.147 | 0.162 | 0.3 | 50% | 27 |
+| Colin | S2 | 984.5 | -15.5 | 0.302 | 0.339 | 0 | 75% | 14 |
+| Colin | S3 | 992.7 | +8.3 | 0.357 | 0.331 | 0.5 | 75% | 13 |
+| Colin | S4 | 968.2 | -24.5 | 0.229 | 0.299 | 0 | 100% | 16 |
+| Colin | S5 | 946.0 | -22.2 | 0.236 | 0.322 | 0.2 | 75% | 13 |
+| Colin | S6 | 936.5 | -9.5 | 0.257 | 0.287 | 1.0 | 100% | 15 |
+| Colin | S7 | 939.2 | +2.7 | 0.330 | 0.353 | 8.6 | 75% | 11 |
+| Colin | S8 | 968.4 | +29.2 | 0.283 | 0.257 | 20.0 | 100% | 21 |
+| Colin | S9 | 987.9 | +19.5 | 0.413 | 0.367 | 7.4 | 75% | 10 |
+| Colin | S10 | 987.2 | -0.7 | 0.272 | 0.274 | 0 | 100% | 16 |
+| Colin | S11 | 977.0 | -10.2 | 0.219 | 0.259 | 3.8 | 100% | 14 |
+| Colin | S12 | 959.2 | -17.9 | 0.219 | 0.287 | 0 | 75% | 10 |
+| Colin | S13 | 940.6 | -18.5 | 0.196 | 0.252 | 1.2 | 100% | 15 |
+| Colin | S14 | 982.1 | +41.5 | 0.432 | 0.315 | 10.7 | 75% | 18 |
+| Colin | S15 | 994.3 | +12.2 | 0.272 | 0.231 | 1.3 | 75% | 17 |
+| Colin | S16 | 994.5 | +0.3 | 0.252 | 0.250 | 0 | 50% | 15 |
+| Colin | S17 | 996.7 | +2.2 | 0.253 | 0.247 | 0 | 100% | 14 |
+| Colin | S18b | 979.4 | -17.3 | 0.191 | 0.257 | 0.0 | 75% | 15 |
+| Colin | S19 | 957.9 | -21.5 | 0.160 | 0.221 | 0 | 100% | 18 |
+| Colin | S20 | 967.6 | +9.7 | 0.228 | 0.212 | 5.6 | 75% | 17 |
+| Colin | S21 | 948.5 | -19.1 | 0.293 | 0.348 | 0 | 100% | 10 |
+| Colin | S22 | 941.2 | -7.3 | 0.161 | 0.201 | 3.2 | 75% | 27 |
+| Colin | S23 | 922.5 | -18.7 | 0.205 | 0.259 | 0 | 100% | 14 |
+| Colin | S24b | 902.8 | -19.7 | 0.140 | 0.196 | 0 | 100% | 20 |
+| Colin | S25 | 891.3 | -11.5 | 0.202 | 0.245 | 0 | 75% | 13 |
+| Colin | S26a | 910.6 | +19.3 | 0.146 | 0.157 | 23.4 | 100% | 27 |
+| DK | S22 | 1102.5 | +102.5 | 0.362 | 0.193 | 31.5 | 75% | 27 |
+| DK | S23 | 1115.3 | +12.8 | 0.309 | 0.275 | 1.0 | 88% | 14 |
+| DK | S24a | 1105.5 | -9.8 | 0.297 | 0.353 | 0 | 50% | 17 |
+| DK | S24b | 1123.3 | +17.8 | 0.320 | 0.218 | 0 | 50% | 20 |
+| DK | S25 | 1136.0 | +12.6 | 0.307 | 0.265 | 5.3 | 50% | 13 |
+| DK | S26a | 1221.4 | +85.4 | 0.336 | 0.179 | 30.4 | 100% | 27 |
 | Dom | S4 | 1072.3 | +72.3 | 0.438 | 0.284 | 7.7 | 75% | 16 |
-| Dom | S5 | 1184.6 | +112.3 | 0.593 | 0.315 | 11.3 | 92% | 13 |
-| Dom | S18a | 1193.5 | +8.9 | 0.323 | 0.273 | 0 | 50% | 18 |
-| Dom | S18b | 1194.7 | +1.2 | 0.307 | 0.300 | 0 | 50% | 15 |
-| Dom | S19 | 1257.6 | +62.9 | 0.439 | 0.260 | 15.9 | 75% | 18 |
-| Dom | S20 | 1298.3 | +40.7 | 0.447 | 0.279 | 3.8 | 63% | 17 |
-| Dom | S22 | 1296.0 | -2.3 | 0.235 | 0.248 | 0 | 50% | 27 |
-| Donald | S22 | 1049.8 | +49.8 | 0.273 | 0.198 | 23.9 | 63% | 27 |
-| Donald | S23 | 1048.1 | -1.8 | 0.260 | 0.269 | 0 | 50% | 14 |
+| Dom | S5 | 1184.7 | +112.3 | 0.593 | 0.315 | 11.3 | 92% | 13 |
+| Dom | S18a | 1193.6 | +8.9 | 0.323 | 0.272 | 0 | 50% | 18 |
+| Dom | S18b | 1194.8 | +1.2 | 0.307 | 0.300 | 0 | 50% | 15 |
+| Dom | S19 | 1257.7 | +62.9 | 0.439 | 0.260 | 16.0 | 75% | 18 |
+| Dom | S20 | 1298.4 | +40.7 | 0.447 | 0.278 | 3.8 | 63% | 17 |
+| Dom | S22 | 1296.1 | -2.3 | 0.235 | 0.248 | 0 | 50% | 27 |
+| Donald | S22 | 1049.9 | +49.9 | 0.272 | 0.198 | 23.9 | 63% | 27 |
+| Donald | S23 | 1048.1 | -1.8 | 0.259 | 0.269 | 0 | 50% | 14 |
 | Donald | S24a | 1063.2 | +15.1 | 0.372 | 0.320 | 1.5 | 75% | 17 |
-| Donald | S24b | 1060.8 | -2.4 | 0.200 | 0.213 | 0 | 50% | 20 |
-| Donald | S25 | 1056.9 | -3.9 | 0.239 | 0.261 | 0 | 50% | 13 |
-| Edwin | S3 | 974.5 | -25.5 | 0.255 | 0.346 | 0 | 50% | 13 |
-| Edwin | S4 | 969.9 | -4.6 | 0.269 | 0.293 | 0 | 50% | 16 |
-| Edwin | S7 | 953.4 | -16.4 | 0.275 | 0.369 | 0 | 50% | 11 |
-| Edwin | S8 | 938.6 | -14.8 | 0.182 | 0.266 | 0 | 50% | 21 |
-| Edwin | S9 | 920.0 | -18.6 | 0.291 | 0.397 | 0 | 50% | 10 |
-| Edwin | S13 | 917.4 | -2.7 | 0.228 | 0.243 | 0 | 50% | 15 |
-| Francis | S23 | 999.1 | -0.9 | 0.257 | 0.260 | 0 | 50% | 14 |
-| Ghin | S1 | 926.1 | -73.9 | 0.313 | 0.511 | 0 | 67% | 8 |
-| Ghin | S2 | 896.0 | -30.0 | 0.198 | 0.334 | 1.3 | 58% | 14 |
-| Ghin | S5 | 885.9 | -10.1 | 0.248 | 0.306 | 0 | 50% | 13 |
-| Ghin | S6 | 881.7 | -4.2 | 0.238 | 0.282 | 3.4 | 50% | 15 |
-| Ghin | S8 | 875.1 | -6.6 | 0.198 | 0.255 | 3.4 | 50% | 21 |
-| Ghin | S10 | 872.8 | -2.3 | 0.214 | 0.261 | 6.0 | 50% | 16 |
-| Ghin | S11 | 856.8 | -16.0 | 0.176 | 0.237 | 0 | 75% | 14 |
-| Ghin | S13 | 853.0 | -3.8 | 0.217 | 0.239 | 0 | 50% | 15 |
-| Ghin | S16 | 844.2 | -8.8 | 0.203 | 0.254 | 0 | 50% | 15 |
-| Ghin | S17 | 842.7 | -1.5 | 0.228 | 0.237 | 0 | 50% | 14 |
-| Ghin | S22 | 832.5 | -10.1 | 0.140 | 0.198 | 0 | 50% | 27 |
+| Donald | S24b | 1060.8 | -2.4 | 0.199 | 0.213 | 0 | 50% | 20 |
+| Donald | S25 | 1056.9 | -3.9 | 0.238 | 0.261 | 0 | 50% | 13 |
+| Donald | S26a | 1068.4 | +11.5 | 0.232 | 0.166 | 0 | 50% | 27 |
+| Edwin | S3 | 974.4 | -25.6 | 0.254 | 0.346 | 0 | 50% | 13 |
+| Edwin | S4 | 969.8 | -4.6 | 0.269 | 0.292 | 0 | 50% | 16 |
+| Edwin | S7 | 953.3 | -16.5 | 0.274 | 0.368 | 0 | 50% | 11 |
+| Edwin | S8 | 938.5 | -14.8 | 0.181 | 0.266 | 0 | 50% | 21 |
+| Edwin | S9 | 919.9 | -18.6 | 0.290 | 0.397 | 0 | 50% | 10 |
+| Edwin | S13 | 917.2 | -2.7 | 0.228 | 0.243 | 0 | 50% | 15 |
+| Francis | S23 | 999.0 | -1.0 | 0.257 | 0.260 | 0 | 50% | 14 |
+| Ghin | S1 | 926.0 | -74.0 | 0.313 | 0.511 | 0 | 67% | 8 |
+| Ghin | S2 | 896.0 | -30.0 | 0.198 | 0.333 | 1.3 | 58% | 14 |
+| Ghin | S5 | 885.9 | -10.2 | 0.248 | 0.306 | 0 | 50% | 13 |
+| Ghin | S6 | 881.6 | -4.2 | 0.238 | 0.282 | 3.4 | 50% | 15 |
+| Ghin | S8 | 875.0 | -6.6 | 0.197 | 0.255 | 3.4 | 50% | 21 |
+| Ghin | S10 | 872.7 | -2.3 | 0.214 | 0.261 | 6.0 | 50% | 16 |
+| Ghin | S11 | 856.8 | -15.9 | 0.176 | 0.237 | 0 | 75% | 14 |
+| Ghin | S13 | 852.9 | -3.9 | 0.216 | 0.238 | 0 | 50% | 15 |
+| Ghin | S16 | 844.1 | -8.8 | 0.203 | 0.253 | 0 | 50% | 15 |
+| Ghin | S17 | 842.6 | -1.5 | 0.228 | 0.237 | 0 | 50% | 14 |
+| Ghin | S22 | 832.4 | -10.1 | 0.139 | 0.197 | 0 | 50% | 27 |
 | Green Kyle | S4 | 981.1 | -18.9 | 0.233 | 0.301 | 0 | 50% | 16 |
-| Green Kyle | S5 | 1005.0 | +24.0 | 0.367 | 0.309 | 6.6 | 75% | 13 |
-| Green Kyle | S6 | 1076.2 | +71.2 | 0.466 | 0.276 | 4.7 | 100% | 15 |
-| Green Kyle | S7 | 1060.1 | -16.1 | 0.298 | 0.390 | 0 | 50% | 11 |
-| Green Kyle | S8 | 1196.9 | +136.8 | 0.676 | 0.267 | 29.3 | 75% | 21 |
-| Green Kyle | S9 | 1213.0 | +16.1 | 0.443 | 0.397 | 0.2 | 100% | 10 |
-| Green Kyle | S10 | 1198.9 | -14.2 | 0.303 | 0.357 | 0 | 75% | 16 |
-| Green Kyle | S11 | 1177.4 | -21.5 | 0.293 | 0.355 | 0 | 100% | 14 |
-| Green Kyle | S12 | 1128.8 | -48.5 | 0.261 | 0.400 | 0 | 100% | 10 |
-| Green Kyle | S13 | 1138.5 | +9.6 | 0.320 | 0.283 | 0 | 75% | 15 |
-| Green Kyle | S14 | 1086.3 | -52.2 | 0.200 | 0.399 | 0 | 75% | 18 |
-| Green Kyle | S15 | 1078.2 | -8.1 | 0.204 | 0.250 | 0 | 50% | 17 |
-| Green Kyle | S16 | 1084.1 | +5.9 | 0.293 | 0.259 | 0 | 50% | 15 |
-| Green Kyle | S18a | 1072.8 | -11.3 | 0.201 | 0.233 | 0 | 100% | 18 |
-| Green Kyle | S20 | 1069.7 | -3.1 | 0.207 | 0.225 | 0.1 | 50% | 17 |
-| Green Kyle | S22 | 1058.6 | -11.1 | 0.147 | 0.210 | 0 | 50% | 27 |
-| Green Kyle | S24a | 1078.5 | +19.9 | 0.398 | 0.322 | 3.3 | 63% | 17 |
-| Green Kyle | S24b | 1072.6 | -5.9 | 0.184 | 0.218 | 0 | 50% | 20 |
-| Green Kyle | S26a | 1071.2 | -1.4 | 0.183 | 0.187 | 0 | 100% | 22 |
-| Gunz71 | S26a | 989.1 | -10.9 | 0.165 | 0.184 | 0 | 100% | 22 |
+| Green Kyle | S5 | 1005.1 | +24.0 | 0.367 | 0.309 | 6.6 | 75% | 13 |
+| Green Kyle | S6 | 1076.3 | +71.2 | 0.466 | 0.276 | 4.7 | 100% | 15 |
+| Green Kyle | S7 | 1060.2 | -16.1 | 0.298 | 0.390 | 0 | 50% | 11 |
+| Green Kyle | S8 | 1197.0 | +136.8 | 0.676 | 0.267 | 29.3 | 75% | 21 |
+| Green Kyle | S9 | 1213.2 | +16.2 | 0.443 | 0.397 | 0.2 | 100% | 10 |
+| Green Kyle | S10 | 1199.0 | -14.2 | 0.303 | 0.357 | 0 | 75% | 16 |
+| Green Kyle | S11 | 1177.5 | -21.5 | 0.293 | 0.355 | 0 | 100% | 14 |
+| Green Kyle | S12 | 1129.0 | -48.5 | 0.261 | 0.400 | 0 | 100% | 10 |
+| Green Kyle | S13 | 1138.6 | +9.6 | 0.320 | 0.283 | 0 | 75% | 15 |
+| Green Kyle | S14 | 1086.4 | -52.2 | 0.200 | 0.399 | 0 | 75% | 18 |
+| Green Kyle | S15 | 1078.3 | -8.1 | 0.204 | 0.250 | 0 | 50% | 17 |
+| Green Kyle | S16 | 1084.2 | +5.9 | 0.292 | 0.259 | 0 | 50% | 15 |
+| Green Kyle | S18a | 1073.0 | -11.3 | 0.201 | 0.233 | 0 | 100% | 18 |
+| Green Kyle | S20 | 1069.9 | -3.1 | 0.207 | 0.225 | 0.1 | 50% | 17 |
+| Green Kyle | S22 | 1058.8 | -11.1 | 0.147 | 0.210 | 0 | 50% | 27 |
+| Green Kyle | S24a | 1078.7 | +19.9 | 0.398 | 0.322 | 3.3 | 63% | 17 |
+| Green Kyle | S24b | 1072.7 | -5.9 | 0.184 | 0.218 | 0 | 50% | 20 |
+| Green Kyle | S26a | 1060.1 | -12.7 | 0.135 | 0.171 | 0 | 100% | 27 |
+| Gunz71 | S26a | 981.4 | -18.6 | 0.131 | 0.164 | 0 | 100% | 27 |
 | Hana | S17 | 985.5 | -14.5 | 0.203 | 0.255 | 0 | 50% | 14 |
-| Hana | S18a | 990.0 | +4.5 | 0.232 | 0.210 | 0 | 50% | 18 |
-| Henly | S2 | 984.2 | -15.8 | 0.284 | 0.341 | 0 | 50% | 14 |
-| Henly | S8 | 978.2 | -6.0 | 0.238 | 0.268 | 0 | 50% | 21 |
-| Heyzeus | S24b | 999.9 | -0.1 | 0.200 | 0.202 | 1.1 | 100% | 20 |
-| Heyzeus | S26a | 1004.4 | +4.5 | 0.188 | 0.183 | 2.3 | 100% | 22 |
+| Hana | S18a | 990.0 | +4.5 | 0.232 | 0.209 | 0 | 50% | 18 |
+| Henly | S2 | 984.1 | -15.9 | 0.284 | 0.341 | 0 | 50% | 14 |
+| Henly | S8 | 978.1 | -6.0 | 0.237 | 0.268 | 0 | 50% | 21 |
+| Heyzeus | S24b | 1000.0 | -0.0 | 0.199 | 0.201 | 1.1 | 100% | 20 |
+| Heyzeus | S26a | 1005.0 | +5.0 | 0.155 | 0.162 | 8.0 | 100% | 27 |
 | Isaac | S1 | 1006.9 | +6.9 | 0.497 | 0.485 | 0 | 100% | 8 |
-| Isaac | S2 | 1072.5 | +65.7 | 0.485 | 0.326 | 2.8 | 100% | 14 |
-| Isaac | S3 | 1114.2 | +41.7 | 0.465 | 0.353 | 2.6 | 100% | 13 |
-| Isaac | S4 | 1141.5 | +27.3 | 0.402 | 0.327 | 1.1 | 100% | 16 |
-| Isaac | S5 | 1121.5 | -20.0 | 0.286 | 0.362 | 0 | 75% | 13 |
-| Isaac | S6 | 1140.4 | +18.9 | 0.377 | 0.308 | 0.9 | 75% | 15 |
-| Isaac | S7 | 1125.6 | -14.8 | 0.321 | 0.406 | 0 | 50% | 11 |
-| Isaac | S8 | 1102.5 | -23.1 | 0.221 | 0.301 | 0 | 83% | 21 |
-| Isaac | S9 | 1088.1 | -14.4 | 0.315 | 0.398 | 0 | 50% | 10 |
-| Isaac | S10 | 1101.8 | +13.7 | 0.334 | 0.300 | 3.3 | 88% | 16 |
-| Isaac | S11 | 1072.5 | -29.3 | 0.198 | 0.310 | 0 | 75% | 14 |
-| Isaac | S12 | 1073.9 | +1.4 | 0.306 | 0.310 | 2.4 | 75% | 10 |
-| Isaac | S13 | 1065.4 | -8.6 | 0.240 | 0.272 | 0 | 75% | 15 |
-| Isaac | S14 | 1034.4 | -31.0 | 0.234 | 0.358 | 1.6 | 75% | 18 |
-| Isaac | S15 | 1014.9 | -19.5 | 0.171 | 0.246 | 0 | 75% | 17 |
-| Isaac | S16 | 1006.5 | -8.4 | 0.209 | 0.257 | 0 | 50% | 15 |
-| Isaac | S17 | 1004.9 | -1.6 | 0.242 | 0.250 | 0 | 50% | 14 |
-| Isaac | S18a | 984.4 | -20.5 | 0.160 | 0.219 | 0 | 100% | 18 |
-| Isaac | S19 | 982.7 | -1.6 | 0.208 | 0.218 | 0 | 50% | 18 |
-| Isaac | S20 | 986.1 | +3.4 | 0.232 | 0.213 | 0 | 50% | 17 |
-| Ivan | S17 | 997.5 | -2.5 | 0.241 | 0.250 | 0 | 50% | 14 |
-| Ivan | S18a | 992.5 | -5.1 | 0.189 | 0.215 | 0.1 | 50% | 18 |
-| Jacob | S26a | 987.3 | -12.7 | 0.162 | 0.185 | 0 | 100% | 22 |
+| Isaac | S2 | 1072.6 | +65.7 | 0.485 | 0.326 | 2.8 | 100% | 14 |
+| Isaac | S3 | 1114.3 | +41.8 | 0.465 | 0.353 | 2.6 | 100% | 13 |
+| Isaac | S4 | 1141.7 | +27.3 | 0.402 | 0.327 | 1.1 | 100% | 16 |
+| Isaac | S5 | 1121.7 | -20.0 | 0.286 | 0.362 | 0 | 75% | 13 |
+| Isaac | S6 | 1140.6 | +18.9 | 0.377 | 0.308 | 0.9 | 75% | 15 |
+| Isaac | S7 | 1125.8 | -14.8 | 0.321 | 0.406 | 0 | 50% | 11 |
+| Isaac | S8 | 1102.6 | -23.1 | 0.221 | 0.300 | 0 | 83% | 21 |
+| Isaac | S9 | 1088.2 | -14.5 | 0.315 | 0.398 | 0 | 50% | 10 |
+| Isaac | S10 | 1101.9 | +13.8 | 0.334 | 0.299 | 3.3 | 88% | 16 |
+| Isaac | S11 | 1072.6 | -29.3 | 0.198 | 0.310 | 0 | 75% | 14 |
+| Isaac | S12 | 1074.0 | +1.4 | 0.306 | 0.310 | 2.4 | 75% | 10 |
+| Isaac | S13 | 1065.5 | -8.6 | 0.239 | 0.272 | 0 | 75% | 15 |
+| Isaac | S14 | 1034.5 | -31.0 | 0.234 | 0.358 | 1.6 | 75% | 18 |
+| Isaac | S15 | 1015.0 | -19.5 | 0.171 | 0.245 | 0 | 75% | 17 |
+| Isaac | S16 | 1006.6 | -8.4 | 0.209 | 0.257 | 0 | 50% | 15 |
+| Isaac | S17 | 1005.0 | -1.6 | 0.241 | 0.250 | 0 | 50% | 14 |
+| Isaac | S18a | 984.5 | -20.5 | 0.160 | 0.219 | 0 | 100% | 18 |
+| Isaac | S19 | 982.9 | -1.7 | 0.208 | 0.218 | 0 | 50% | 18 |
+| Isaac | S20 | 986.2 | +3.3 | 0.232 | 0.213 | 0 | 50% | 17 |
+| Ivan | S17 | 997.5 | -2.5 | 0.240 | 0.249 | 0 | 50% | 14 |
+| Ivan | S18a | 992.4 | -5.0 | 0.189 | 0.215 | 0.1 | 50% | 18 |
+| Jacob | S26a | 967.9 | -32.1 | 0.108 | 0.165 | 0 | 100% | 27 |
 | James | S1 | 1038.6 | +38.6 | 0.547 | 0.478 | 0 | 100% | 8 |
-| James | S2 | 1160.6 | +122.0 | 0.632 | 0.328 | 1.8 | 100% | 14 |
-| James | S3 | 1169.8 | +9.2 | 0.434 | 0.399 | 0 | 75% | 13 |
-| James | S4 | 1346.0 | +176.1 | 0.823 | 0.342 | 7.8 | 100% | 16 |
-| James | S5 | 1340.3 | -5.6 | 0.464 | 0.485 | 0 | 75% | 13 |
-| James | S6 | 1371.0 | +30.7 | 0.559 | 0.471 | 0 | 100% | 15 |
-| James | S7 | 1359.8 | -11.2 | 0.483 | 0.526 | 0 | 75% | 11 |
-| James | S8 | 1335.2 | -24.6 | 0.282 | 0.352 | 0 | 100% | 21 |
-| James | S9 | 1388.9 | +53.7 | 0.600 | 0.447 | 0 | 100% | 10 |
-| James | S10 | 1423.6 | +34.8 | 0.587 | 0.455 | 0 | 75% | 16 |
-| James | S11 | 1424.1 | +0.5 | 0.488 | 0.486 | 0 | 100% | 14 |
-| James | S12 | 1482.4 | +58.2 | 0.717 | 0.551 | 0 | 100% | 10 |
-| James | S13 | 1531.6 | +49.3 | 0.637 | 0.496 | 0 | 100% | 15 |
-| James | S14 | 1477.9 | -53.7 | 0.516 | 0.669 | 0 | 100% | 18 |
-| James | S15 | 1500.1 | +22.2 | 0.509 | 0.446 | 0 | 100% | 17 |
-| James | S16 | 1515.3 | +15.2 | 0.597 | 0.553 | 0 | 100% | 15 |
-| James | S17 | 1550.4 | +35.1 | 0.607 | 0.507 | 0.0 | 100% | 14 |
-| James | S18a | 1591.5 | +41.1 | 0.683 | 0.565 | 0 | 100% | 18 |
-| James | S18b | 1568.5 | -23.0 | 0.500 | 0.566 | 0 | 100% | 15 |
-| James | S19 | 1618.5 | +50.1 | 0.592 | 0.449 | 0 | 100% | 18 |
-| James | S20 | 1619.6 | +1.1 | 0.490 | 0.487 | 0 | 100% | 17 |
-| James | S21 | 1744.7 | +125.1 | 0.845 | 0.571 | 29.0 | 100% | 10 |
-| James | S22 | 1768.2 | +23.5 | 0.477 | 0.388 | 0 | 75% | 27 |
-| James | S23 | 1809.3 | +41.1 | 0.653 | 0.535 | 0 | 100% | 14 |
-| James | S24a | 1887.4 | +78.1 | 0.828 | 0.687 | 29.0 | 100% | 17 |
-| James | S24b | 2002.0 | +114.7 | 0.767 | 0.517 | 27.3 | 100% | 20 |
-| James | S25 | 2062.0 | +60.0 | 0.767 | 0.595 | 0 | 100% | 13 |
-| James | S26a | 2068.1 | +6.1 | 0.343 | 0.326 | 0 | 100% | 22 |
+| James | S2 | 1160.7 | +122.0 | 0.632 | 0.328 | 1.8 | 100% | 14 |
+| James | S3 | 1169.9 | +9.3 | 0.434 | 0.398 | 0 | 75% | 13 |
+| James | S4 | 1346.1 | +176.2 | 0.823 | 0.342 | 7.8 | 100% | 16 |
+| James | S5 | 1340.4 | -5.7 | 0.463 | 0.485 | 0 | 75% | 13 |
+| James | S6 | 1371.1 | +30.7 | 0.559 | 0.471 | 0 | 100% | 15 |
+| James | S7 | 1359.9 | -11.2 | 0.483 | 0.526 | 0 | 75% | 11 |
+| James | S8 | 1335.3 | -24.6 | 0.282 | 0.352 | 0 | 100% | 21 |
+| James | S9 | 1389.0 | +53.7 | 0.600 | 0.446 | 0 | 100% | 10 |
+| James | S10 | 1423.8 | +34.7 | 0.587 | 0.454 | 0 | 75% | 16 |
+| James | S11 | 1424.2 | +0.5 | 0.488 | 0.486 | 0 | 100% | 14 |
+| James | S12 | 1482.5 | +58.2 | 0.717 | 0.551 | 0 | 100% | 10 |
+| James | S13 | 1531.8 | +49.3 | 0.637 | 0.496 | 0 | 100% | 15 |
+| James | S14 | 1478.1 | -53.7 | 0.516 | 0.669 | 0 | 100% | 18 |
+| James | S15 | 1500.3 | +22.2 | 0.509 | 0.446 | 0 | 100% | 17 |
+| James | S16 | 1515.5 | +15.2 | 0.596 | 0.553 | 0 | 100% | 15 |
+| James | S17 | 1550.6 | +35.1 | 0.607 | 0.506 | 0.0 | 100% | 14 |
+| James | S18a | 1591.6 | +41.1 | 0.683 | 0.565 | 0 | 100% | 18 |
+| James | S18b | 1568.6 | -23.0 | 0.500 | 0.566 | 0 | 100% | 15 |
+| James | S19 | 1618.7 | +50.1 | 0.592 | 0.449 | 0 | 100% | 18 |
+| James | S20 | 1619.8 | +1.1 | 0.490 | 0.487 | 0 | 100% | 17 |
+| James | S21 | 1744.9 | +125.1 | 0.845 | 0.571 | 29.0 | 100% | 10 |
+| James | S22 | 1768.4 | +23.5 | 0.477 | 0.388 | 0 | 75% | 27 |
+| James | S23 | 1809.5 | +41.1 | 0.653 | 0.535 | 0 | 100% | 14 |
+| James | S24a | 1887.6 | +78.1 | 0.827 | 0.687 | 29.0 | 100% | 17 |
+| James | S24b | 2002.2 | +114.7 | 0.766 | 0.517 | 27.3 | 100% | 20 |
+| James | S25 | 2062.2 | +60.0 | 0.767 | 0.595 | 0 | 100% | 13 |
+| James | S26a | 2071.3 | +9.1 | 0.371 | 0.345 | 0 | 100% | 27 |
 | James H | S24a | 968.4 | -31.6 | 0.208 | 0.321 | 0 | 50% | 17 |
-| Jerry | S4 | 985.7 | -14.3 | 0.261 | 0.299 | 1.7 | 75% | 16 |
-| Jerry | S5 | 1005.5 | +19.9 | 0.345 | 0.313 | 7.0 | 100% | 13 |
+| Jerry | S4 | 985.7 | -14.3 | 0.260 | 0.298 | 1.7 | 75% | 16 |
+| Jerry | S5 | 1005.6 | +19.9 | 0.345 | 0.313 | 7.0 | 100% | 13 |
 | Jerry | S18a | 1009.2 | +3.6 | 0.233 | 0.212 | 0 | 50% | 18 |
-| Jerry | S18b | 1062.2 | +53.0 | 0.403 | 0.235 | 8.9 | 75% | 15 |
-| Jerry | S19 | 1080.6 | +18.4 | 0.286 | 0.226 | 2.7 | 75% | 18 |
-| Jerry | S20 | 1071.8 | -8.8 | 0.179 | 0.229 | 0 | 50% | 17 |
+| Jerry | S18b | 1062.3 | +53.1 | 0.403 | 0.235 | 8.9 | 75% | 15 |
+| Jerry | S19 | 1080.7 | +18.4 | 0.285 | 0.226 | 2.7 | 75% | 18 |
+| Jerry | S20 | 1071.9 | -8.8 | 0.179 | 0.229 | 0 | 50% | 17 |
 | JingTang | S8 | 1020.1 | +20.1 | 0.289 | 0.267 | 10.9 | 75% | 21 |
-| JingTang | S20 | 1007.8 | -12.3 | 0.180 | 0.221 | 0 | 75% | 17 |
-| JingTang | S22 | 1000.7 | -7.2 | 0.159 | 0.205 | 0.9 | 50% | 27 |
-| JingTang | S26a | 997.1 | -3.5 | 0.174 | 0.184 | 0 | 100% | 22 |
-| Josie | S1 | 1190.5 | +190.5 | 0.784 | 0.444 | 0 | 100% | 8 |
-| Josie | S2 | 1322.1 | +131.6 | 0.715 | 0.383 | 0 | 100% | 14 |
-| Josie | S3 | 1430.3 | +108.2 | 0.808 | 0.498 | 0 | 100% | 13 |
-| Josie | S4 | 1464.8 | +34.5 | 0.573 | 0.474 | 0 | 100% | 16 |
-| Josie | S5 | 1537.0 | +72.2 | 0.701 | 0.495 | 0 | 100% | 13 |
-| Josie | S6 | 1657.6 | +120.6 | 0.870 | 0.525 | 0 | 100% | 15 |
-| Josie | S7 | 1724.5 | +67.0 | 0.753 | 0.562 | 0 | 100% | 11 |
-| Josie | S8 | 1755.4 | +30.8 | 0.442 | 0.354 | 0 | 100% | 21 |
-| Josie | S9 | 1846.8 | +91.4 | 0.823 | 0.562 | 0 | 100% | 10 |
-| Josie | S10 | 1923.5 | +76.7 | 0.768 | 0.549 | 0 | 100% | 16 |
-| Josie | S11 | 2005.0 | +81.5 | 0.805 | 0.572 | 0 | 100% | 14 |
-| Josie | S12 | 2081.7 | +76.7 | 0.853 | 0.633 | 0 | 100% | 10 |
-| Josie | S13 | 2162.9 | +81.2 | 0.829 | 0.597 | 0 | 100% | 15 |
-| Josie | S14 | 2221.9 | +59.0 | 0.899 | 0.731 | 0 | 100% | 18 |
-| Josie | S15 | 2330.6 | +108.7 | 0.936 | 0.625 | 0 | 100% | 17 |
-| Josie | S16 | 2362.2 | +31.6 | 0.695 | 0.599 | 0 | 94% | 15 |
-| Josie | S17 | 2411.7 | +49.6 | 0.766 | 0.624 | 0 | 100% | 14 |
-| Josie | S18a | 2442.7 | +31.0 | 0.702 | 0.613 | 0 | 100% | 18 |
-| Josie | S18b | 2484.1 | +41.3 | 0.720 | 0.602 | 0 | 100% | 15 |
-| Josie | S19 | 2539.3 | +55.3 | 0.703 | 0.546 | 0 | 100% | 18 |
-| Josie | S20 | 2587.5 | +48.2 | 0.715 | 0.578 | 0 | 100% | 17 |
-| Josie | S21 | 2620.3 | +32.8 | 0.700 | 0.607 | 0 | 100% | 10 |
-| Josie | S22 | 2694.8 | +74.5 | 0.723 | 0.510 | 0 | 100% | 27 |
-| Josie | S23 | 2774.8 | +80.0 | 0.884 | 0.655 | 0 | 100% | 14 |
-| Josie | S24a | 2796.3 | +21.5 | 0.762 | 0.701 | 0 | 100% | 17 |
-| Josie | S24b | 2839.7 | +43.4 | 0.667 | 0.543 | 0 | 100% | 20 |
-| Josie | S25 | 2888.2 | +48.5 | 0.780 | 0.641 | 0 | 100% | 13 |
-| Josie | S26a | 2922.0 | +33.7 | 0.483 | 0.387 | 0 | 100% | 22 |
+| JingTang | S20 | 1007.9 | -12.2 | 0.180 | 0.221 | 0 | 75% | 17 |
+| JingTang | S22 | 1000.7 | -7.2 | 0.158 | 0.205 | 0.9 | 50% | 27 |
+| JingTang | S26a | 994.8 | -5.9 | 0.135 | 0.164 | 1.6 | 75% | 27 |
+| Josie | S1 | 1190.6 | +190.6 | 0.784 | 0.444 | 0 | 100% | 8 |
+| Josie | S2 | 1322.2 | +131.6 | 0.715 | 0.383 | 0 | 100% | 14 |
+| Josie | S3 | 1430.4 | +108.2 | 0.807 | 0.498 | 0 | 100% | 13 |
+| Josie | S4 | 1464.9 | +34.5 | 0.573 | 0.474 | 0 | 100% | 16 |
+| Josie | S5 | 1537.1 | +72.2 | 0.701 | 0.495 | 0 | 100% | 13 |
+| Josie | S6 | 1657.7 | +120.6 | 0.870 | 0.525 | 0 | 100% | 15 |
+| Josie | S7 | 1724.7 | +67.0 | 0.753 | 0.562 | 0 | 100% | 11 |
+| Josie | S8 | 1755.5 | +30.8 | 0.442 | 0.354 | 0 | 100% | 21 |
+| Josie | S9 | 1846.9 | +91.4 | 0.823 | 0.562 | 0 | 100% | 10 |
+| Josie | S10 | 1923.6 | +76.7 | 0.768 | 0.549 | 0 | 100% | 16 |
+| Josie | S11 | 2005.2 | +81.5 | 0.805 | 0.572 | 0 | 100% | 14 |
+| Josie | S12 | 2081.9 | +76.7 | 0.853 | 0.633 | 0 | 100% | 10 |
+| Josie | S13 | 2163.1 | +81.2 | 0.829 | 0.597 | 0 | 100% | 15 |
+| Josie | S14 | 2222.1 | +59.0 | 0.899 | 0.731 | 0 | 100% | 18 |
+| Josie | S15 | 2330.8 | +108.7 | 0.936 | 0.625 | 0 | 100% | 17 |
+| Josie | S16 | 2362.4 | +31.6 | 0.695 | 0.598 | 0 | 94% | 15 |
+| Josie | S17 | 2412.0 | +49.6 | 0.766 | 0.624 | 0 | 100% | 14 |
+| Josie | S18a | 2442.9 | +31.0 | 0.701 | 0.613 | 0 | 100% | 18 |
+| Josie | S18b | 2484.3 | +41.3 | 0.720 | 0.602 | 0 | 100% | 15 |
+| Josie | S19 | 2539.5 | +55.3 | 0.703 | 0.546 | 0 | 100% | 18 |
+| Josie | S20 | 2587.8 | +48.2 | 0.715 | 0.577 | 0 | 100% | 17 |
+| Josie | S21 | 2620.5 | +32.8 | 0.700 | 0.607 | 0 | 100% | 10 |
+| Josie | S22 | 2695.0 | +74.5 | 0.723 | 0.510 | 0 | 100% | 27 |
+| Josie | S23 | 2775.0 | +80.0 | 0.884 | 0.655 | 0 | 100% | 14 |
+| Josie | S24a | 2796.6 | +21.5 | 0.762 | 0.701 | 0 | 100% | 17 |
+| Josie | S24b | 2840.0 | +43.4 | 0.667 | 0.543 | 0 | 100% | 20 |
+| Josie | S25 | 2888.5 | +48.5 | 0.780 | 0.641 | 0 | 100% | 13 |
+| Josie | S26a | 2931.1 | +42.6 | 0.543 | 0.421 | 0 | 100% | 27 |
 | Joyce | S2 | 919.0 | -81.0 | 0.203 | 0.348 | 0 | 100% | 14 |
-| Joyce | S3 | 887.4 | -31.6 | 0.249 | 0.328 | 0 | 100% | 13 |
-| Joyce | S4 | 876.7 | -10.7 | 0.242 | 0.282 | 3.2 | 100% | 16 |
-| Joyce | S5 | 856.0 | -20.7 | 0.208 | 0.309 | 0 | 58% | 13 |
-| Joyce | S6 | 855.9 | -0.1 | 0.240 | 0.279 | 6.8 | 50% | 15 |
-| Joyce | S8 | 865.4 | +9.5 | 0.233 | 0.249 | 12.3 | 50% | 21 |
-| Joyce | S10 | 863.3 | -2.1 | 0.244 | 0.256 | 0 | 50% | 16 |
-| Joyce | S12 | 846.9 | -16.4 | 0.216 | 0.263 | 0 | 100% | 10 |
-| Joyce | S14 | 953.1 | +106.2 | 0.485 | 0.303 | 42.2 | 100% | 18 |
-| Joyce | S15 | 942.4 | -10.7 | 0.172 | 0.240 | 1.2 | 50% | 17 |
-| Joyce | S19 | 945.9 | +3.4 | 0.230 | 0.211 | 0 | 50% | 18 |
-| Joyce | S26a | 949.0 | +3.1 | 0.198 | 0.180 | 0 | 50% | 22 |
+| Joyce | S3 | 887.5 | -31.5 | 0.249 | 0.328 | 0 | 100% | 13 |
+| Joyce | S4 | 876.9 | -10.7 | 0.242 | 0.281 | 3.2 | 100% | 16 |
+| Joyce | S5 | 856.1 | -20.8 | 0.207 | 0.309 | 0 | 58% | 13 |
+| Joyce | S6 | 856.1 | -0.1 | 0.240 | 0.279 | 6.8 | 50% | 15 |
+| Joyce | S8 | 865.6 | +9.5 | 0.233 | 0.249 | 12.3 | 50% | 21 |
+| Joyce | S10 | 863.4 | -2.2 | 0.243 | 0.256 | 0 | 50% | 16 |
+| Joyce | S12 | 847.0 | -16.4 | 0.216 | 0.262 | 0 | 100% | 10 |
+| Joyce | S14 | 953.3 | +106.3 | 0.485 | 0.302 | 42.3 | 100% | 18 |
+| Joyce | S15 | 942.6 | -10.7 | 0.171 | 0.239 | 1.2 | 50% | 17 |
+| Joyce | S19 | 946.0 | +3.4 | 0.230 | 0.211 | 0 | 50% | 18 |
+| Joyce | S26a | 951.3 | +5.3 | 0.183 | 0.157 | 0.8 | 50% | 27 |
 | Kevin | S3 | 976.9 | -23.1 | 0.273 | 0.344 | 0 | 58% | 13 |
-| Kevin | S7 | 961.3 | -15.6 | 0.300 | 0.366 | 2.0 | 67% | 11 |
-| Kevin | S8 | 958.9 | -2.4 | 0.232 | 0.264 | 3.3 | 50% | 21 |
-| Kevin | S10 | 946.6 | -12.3 | 0.205 | 0.275 | 0 | 50% | 16 |
-| Kevin | S15 | 946.4 | -0.2 | 0.221 | 0.234 | 2.1 | 50% | 17 |
+| Kevin | S7 | 961.4 | -15.6 | 0.300 | 0.366 | 2.0 | 67% | 11 |
+| Kevin | S8 | 959.0 | -2.4 | 0.232 | 0.264 | 3.3 | 50% | 21 |
+| Kevin | S10 | 946.7 | -12.3 | 0.205 | 0.275 | 0 | 50% | 16 |
+| Kevin | S15 | 946.4 | -0.3 | 0.221 | 0.234 | 2.1 | 50% | 17 |
 | Kevin | S22 | 936.4 | -10.0 | 0.145 | 0.202 | 0 | 50% | 27 |
-| Kevin H | S24b | 1002.5 | +2.5 | 0.204 | 0.201 | 1.1 | 100% | 20 |
-| Kevin H | S26a | 1002.5 | +0.0 | 0.183 | 0.183 | 0 | 100% | 22 |
-| Lea | S11 | 988.7 | -11.3 | 0.222 | 0.263 | 0 | 50% | 14 |
-| Lee | S4 | 1028.1 | +28.1 | 0.335 | 0.293 | 4.5 | 100% | 16 |
-| Lee | S5 | 1044.4 | +16.3 | 0.352 | 0.322 | 4.5 | 100% | 13 |
-| Lee | S6 | 1087.2 | +42.8 | 0.434 | 0.288 | 4.4 | 75% | 15 |
-| Lee | S7 | 1188.7 | +101.4 | 0.620 | 0.359 | 10.3 | 100% | 11 |
-| Lee | S8 | 1204.4 | +15.7 | 0.338 | 0.307 | 5.1 | 100% | 21 |
-| Lee | S9 | 1198.2 | -6.2 | 0.387 | 0.405 | 0 | 100% | 10 |
-| Lee | S10 | 1259.2 | +61.1 | 0.507 | 0.337 | 1.6 | 100% | 16 |
-| Lee | S11 | 1356.5 | +97.3 | 0.632 | 0.369 | 4.9 | 100% | 14 |
-| Lee | S12 | 1375.0 | +18.4 | 0.544 | 0.491 | 0 | 100% | 10 |
-| Lee | S13 | 1365.6 | -9.3 | 0.398 | 0.429 | 0 | 88% | 15 |
-| Lee | S14 | 1356.6 | -9.0 | 0.502 | 0.528 | 0 | 100% | 18 |
-| Lee | S15 | 1357.4 | +0.8 | 0.368 | 0.365 | 0 | 75% | 17 |
-| Lee | S16 | 1344.3 | -13.0 | 0.438 | 0.488 | 0 | 75% | 15 |
-| Lee | S17 | 1361.9 | +17.6 | 0.497 | 0.447 | 0 | 100% | 14 |
-| Lee | S18a | 1427.1 | +65.2 | 0.615 | 0.442 | 4.9 | 100% | 18 |
-| Lee | S18b | 1489.0 | +61.8 | 0.644 | 0.489 | 7.4 | 100% | 15 |
-| Lee | S19 | 1460.1 | -28.9 | 0.354 | 0.436 | 0 | 100% | 18 |
-| Lee | S20 | 1447.2 | -12.9 | 0.381 | 0.435 | 0 | 69% | 17 |
-| Lee | S21 | 1422.5 | -24.6 | 0.416 | 0.510 | 0 | 75% | 10 |
-| Lee | S22 | 1453.5 | +31.0 | 0.342 | 0.263 | 3.5 | 100% | 27 |
-| Lee | S23 | 1454.2 | +0.7 | 0.410 | 0.408 | 0 | 100% | 14 |
-| Lee | S24a | 1459.2 | +5.0 | 0.632 | 0.613 | 0 | 75% | 17 |
-| Lee | S24b | 1436.0 | -23.2 | 0.332 | 0.399 | 0 | 100% | 20 |
-| Lee | S25 | 1504.6 | +68.5 | 0.555 | 0.359 | 0 | 100% | 13 |
-| Lee | S26a | 1556.2 | +51.6 | 0.359 | 0.259 | 16.7 | 100% | 22 |
+| Kevin H | S24b | 1002.6 | +2.6 | 0.204 | 0.201 | 1.1 | 100% | 20 |
+| Kevin H | S26a | 995.4 | -7.2 | 0.140 | 0.164 | 2.1 | 100% | 27 |
+| Lea | S11 | 988.6 | -11.4 | 0.222 | 0.263 | 0 | 50% | 14 |
+| Lee | S4 | 1028.2 | +28.2 | 0.335 | 0.293 | 4.5 | 100% | 16 |
+| Lee | S5 | 1044.5 | +16.3 | 0.352 | 0.322 | 4.5 | 100% | 13 |
+| Lee | S6 | 1087.3 | +42.9 | 0.434 | 0.288 | 4.4 | 75% | 15 |
+| Lee | S7 | 1188.8 | +101.5 | 0.620 | 0.359 | 10.3 | 100% | 11 |
+| Lee | S8 | 1204.6 | +15.8 | 0.338 | 0.307 | 5.1 | 100% | 21 |
+| Lee | S9 | 1198.4 | -6.2 | 0.387 | 0.405 | 0 | 100% | 10 |
+| Lee | S10 | 1259.4 | +61.1 | 0.507 | 0.337 | 1.5 | 100% | 16 |
+| Lee | S11 | 1356.7 | +97.3 | 0.632 | 0.369 | 4.9 | 100% | 14 |
+| Lee | S12 | 1375.1 | +18.4 | 0.544 | 0.491 | 0 | 100% | 10 |
+| Lee | S13 | 1365.8 | -9.4 | 0.398 | 0.429 | 0 | 88% | 15 |
+| Lee | S14 | 1356.7 | -9.0 | 0.502 | 0.528 | 0 | 100% | 18 |
+| Lee | S15 | 1357.5 | +0.8 | 0.368 | 0.365 | 0 | 75% | 17 |
+| Lee | S16 | 1344.5 | -13.0 | 0.438 | 0.488 | 0 | 75% | 15 |
+| Lee | S17 | 1362.1 | +17.6 | 0.497 | 0.447 | 0 | 100% | 14 |
+| Lee | S18a | 1427.3 | +65.2 | 0.615 | 0.442 | 4.9 | 100% | 18 |
+| Lee | S18b | 1489.1 | +61.8 | 0.644 | 0.489 | 7.4 | 100% | 15 |
+| Lee | S19 | 1460.3 | -28.9 | 0.354 | 0.436 | 0 | 100% | 18 |
+| Lee | S20 | 1447.3 | -12.9 | 0.381 | 0.435 | 0 | 69% | 17 |
+| Lee | S21 | 1422.7 | -24.6 | 0.416 | 0.510 | 0 | 75% | 10 |
+| Lee | S22 | 1453.7 | +31.0 | 0.342 | 0.263 | 3.5 | 100% | 27 |
+| Lee | S23 | 1454.4 | +0.7 | 0.410 | 0.408 | 0 | 100% | 14 |
+| Lee | S24a | 1459.4 | +5.0 | 0.632 | 0.613 | 0 | 75% | 17 |
+| Lee | S24b | 1436.2 | -23.2 | 0.332 | 0.399 | 0 | 100% | 20 |
+| Lee | S25 | 1504.7 | +68.5 | 0.555 | 0.359 | 0 | 100% | 13 |
+| Lee | S26a | 1524.9 | +20.1 | 0.331 | 0.274 | 0 | 100% | 27 |
 | Lucian | S16 | 993.6 | -6.4 | 0.230 | 0.253 | 0.2 | 50% | 15 |
-| Luke | S4 | 978.8 | -21.2 | 0.226 | 0.302 | 0 | 50% | 16 |
-| Luke | S5 | 925.1 | -53.7 | 0.194 | 0.329 | 0 | 100% | 13 |
-| Martin | S4 | 979.0 | -21.0 | 0.227 | 0.301 | 0 | 50% | 16 |
+| Luke | S4 | 978.7 | -21.3 | 0.225 | 0.301 | 0 | 50% | 16 |
+| Luke | S5 | 925.1 | -53.6 | 0.194 | 0.329 | 0 | 100% | 13 |
+| Martin | S4 | 979.0 | -21.0 | 0.226 | 0.301 | 0 | 50% | 16 |
 | Martin | S6 | 940.2 | -38.8 | 0.199 | 0.297 | 0 | 100% | 15 |
 | Michael G | S18a | 997.8 | -2.2 | 0.206 | 0.214 | 0 | 50% | 18 |
-| Michael G | S18b | 984.3 | -13.5 | 0.190 | 0.258 | 0 | 50% | 15 |
-| Michael G | S19 | 968.4 | -15.9 | 0.162 | 0.222 | 0 | 75% | 18 |
-| Michael G | S20 | 959.9 | -8.5 | 0.179 | 0.217 | 0.8 | 69% | 17 |
+| Michael G | S18b | 984.3 | -13.5 | 0.189 | 0.258 | 0 | 50% | 15 |
+| Michael G | S19 | 968.4 | -15.9 | 0.161 | 0.222 | 0 | 75% | 18 |
+| Michael G | S20 | 960.0 | -8.5 | 0.179 | 0.217 | 0.8 | 69% | 17 |
 | Michael G | S22 | 953.4 | -6.6 | 0.155 | 0.202 | 1.6 | 50% | 27 |
 | Mike | S8 | 939.3 | -60.7 | 0.167 | 0.275 | 0 | 100% | 21 |
-| Mike | S10 | 914.4 | -24.8 | 0.190 | 0.273 | 0 | 75% | 16 |
-| Mike | S11 | 901.5 | -13.0 | 0.197 | 0.242 | 2.6 | 100% | 14 |
-| Mike | S12 | 884.6 | -16.8 | 0.218 | 0.266 | 0 | 100% | 10 |
-| Mike | S13 | 880.3 | -4.3 | 0.213 | 0.242 | 5.7 | 100% | 15 |
-| Mike | S14 | 860.8 | -19.5 | 0.234 | 0.336 | 16.0 | 100% | 18 |
-| Mike | S15 | 892.9 | +32.2 | 0.290 | 0.224 | 8.8 | 100% | 17 |
-| Mike | S16 | 927.0 | +34.1 | 0.332 | 0.235 | 0 | 100% | 15 |
-| Mike | S17 | 926.6 | -0.5 | 0.233 | 0.242 | 1.1 | 50% | 14 |
-| Mike | S18a | 925.9 | -0.6 | 0.186 | 0.208 | 5.1 | 75% | 18 |
-| Mike | S18b | 919.9 | -6.0 | 0.202 | 0.249 | 2.1 | 50% | 15 |
-| Mike | S19 | 923.4 | +3.5 | 0.206 | 0.211 | 5.5 | 100% | 18 |
-| Mike | S20 | 950.2 | +26.8 | 0.255 | 0.207 | 12.3 | 88% | 17 |
-| Mike | S21 | 936.2 | -14.0 | 0.269 | 0.349 | 0 | 50% | 10 |
-| Mike | S22 | 922.5 | -13.6 | 0.155 | 0.201 | 0.6 | 88% | 27 |
-| Mike | S24a | 897.9 | -24.6 | 0.196 | 0.308 | 0 | 63% | 17 |
-| Mike | S24b | 878.9 | -19.1 | 0.140 | 0.194 | 0 | 100% | 20 |
-| Mike | S25 | 879.5 | +0.7 | 0.234 | 0.237 | 1.4 | 50% | 13 |
-| Nick | S8 | 1098.7 | +98.7 | 0.398 | 0.260 | 21.4 | 100% | 21 |
-| Nick | S10 | 1077.7 | -21.0 | 0.210 | 0.316 | 0 | 50% | 16 |
-| Nick | S14 | 1073.8 | -3.9 | 0.332 | 0.354 | 0 | 50% | 18 |
-| Ryan | S11 | 965.6 | -34.4 | 0.186 | 0.268 | 0 | 75% | 14 |
+| Mike | S10 | 914.6 | -24.8 | 0.190 | 0.273 | 0 | 75% | 16 |
+| Mike | S11 | 901.6 | -13.0 | 0.197 | 0.241 | 2.6 | 100% | 14 |
+| Mike | S12 | 884.8 | -16.8 | 0.218 | 0.266 | 0 | 100% | 10 |
+| Mike | S13 | 880.5 | -4.3 | 0.213 | 0.241 | 5.7 | 100% | 15 |
+| Mike | S14 | 861.0 | -19.5 | 0.234 | 0.336 | 16.0 | 100% | 18 |
+| Mike | S15 | 893.2 | +32.2 | 0.290 | 0.223 | 8.8 | 100% | 17 |
+| Mike | S16 | 927.4 | +34.2 | 0.332 | 0.235 | 0 | 100% | 15 |
+| Mike | S17 | 926.9 | -0.5 | 0.233 | 0.242 | 1.1 | 50% | 14 |
+| Mike | S18a | 926.2 | -0.6 | 0.186 | 0.207 | 5.1 | 75% | 18 |
+| Mike | S18b | 920.2 | -6.0 | 0.202 | 0.249 | 2.1 | 50% | 15 |
+| Mike | S19 | 923.7 | +3.5 | 0.205 | 0.211 | 5.5 | 100% | 18 |
+| Mike | S20 | 950.5 | +26.8 | 0.255 | 0.207 | 12.2 | 88% | 17 |
+| Mike | S21 | 936.5 | -14.0 | 0.269 | 0.349 | 0 | 50% | 10 |
+| Mike | S22 | 922.8 | -13.6 | 0.155 | 0.201 | 0.5 | 88% | 27 |
+| Mike | S24a | 898.3 | -24.6 | 0.196 | 0.308 | 0 | 63% | 17 |
+| Mike | S24b | 879.2 | -19.1 | 0.140 | 0.194 | 0 | 100% | 20 |
+| Mike | S25 | 879.8 | +0.6 | 0.233 | 0.237 | 1.4 | 50% | 13 |
+| Nick | S8 | 1098.8 | +98.8 | 0.398 | 0.260 | 21.4 | 100% | 21 |
+| Nick | S10 | 1077.7 | -21.1 | 0.209 | 0.316 | 0 | 50% | 16 |
+| Nick | S14 | 1073.8 | -3.9 | 0.331 | 0.354 | 0 | 50% | 18 |
+| Ryan | S11 | 965.6 | -34.4 | 0.185 | 0.267 | 0 | 75% | 14 |
 | Samson | S14 | 987.3 | -12.7 | 0.291 | 0.336 | 0 | 50% | 18 |
-| Samson | S15 | 984.5 | -2.8 | 0.219 | 0.237 | 0.7 | 50% | 17 |
+| Samson | S15 | 984.5 | -2.8 | 0.219 | 0.236 | 0.7 | 50% | 17 |
 | Samson | S18a | 979.4 | -5.1 | 0.182 | 0.214 | 0.5 | 50% | 18 |
 | Samson | S20 | 972.5 | -6.9 | 0.177 | 0.218 | 0.3 | 50% | 17 |
-| Samson | S22 | 976.3 | +3.8 | 0.212 | 0.200 | 1.8 | 50% | 27 |
-| Steven | S3 | 979.8 | -20.2 | 0.272 | 0.344 | 0 | 50% | 13 |
-| Steven | S4 | 965.6 | -14.1 | 0.226 | 0.297 | 0 | 50% | 16 |
-| Steven | S8 | 956.2 | -9.4 | 0.212 | 0.266 | 0 | 50% | 21 |
+| Samson | S22 | 976.3 | +3.8 | 0.211 | 0.200 | 1.8 | 50% | 27 |
+| Steven | S3 | 979.7 | -20.3 | 0.271 | 0.344 | 0 | 50% | 13 |
+| Steven | S4 | 965.5 | -14.2 | 0.225 | 0.297 | 0 | 50% | 16 |
+| Steven | S8 | 956.1 | -9.4 | 0.212 | 0.266 | 0 | 50% | 21 |
 | Sunny | S14 | 976.5 | -23.5 | 0.255 | 0.339 | 0 | 50% | 18 |
 | Tawm | S1 | 983.3 | -16.7 | 0.447 | 0.492 | 0 | 67% | 8 |
 | Tawm | S2 | 1025.3 | +42.0 | 0.450 | 0.323 | 4.1 | 75% | 14 |
 | Tawm | S3 | 1075.2 | +49.9 | 0.499 | 0.331 | 5.9 | 75% | 13 |
-| Tawm | S4 | 1063.3 | -11.9 | 0.253 | 0.321 | 0 | 50% | 16 |
-| Tawm | S5 | 1038.6 | -24.7 | 0.249 | 0.343 | 0 | 75% | 13 |
-| Tawm | S6 | 1039.2 | +0.6 | 0.300 | 0.297 | 0 | 50% | 15 |
+| Tawm | S4 | 1063.3 | -11.9 | 0.252 | 0.321 | 0 | 50% | 16 |
+| Tawm | S5 | 1038.7 | -24.7 | 0.249 | 0.343 | 0 | 75% | 13 |
+| Tawm | S6 | 1039.2 | +0.5 | 0.299 | 0.296 | 0 | 50% | 15 |
 | Tawm | S7 | 1038.5 | -0.7 | 0.358 | 0.372 | 3.1 | 75% | 11 |
-| Tawm | S8 | 1062.7 | +24.2 | 0.331 | 0.273 | 9.2 | 75% | 21 |
+| Tawm | S8 | 1062.7 | +24.2 | 0.330 | 0.273 | 9.2 | 75% | 21 |
 | Tawm | S9 | 1052.8 | -9.9 | 0.333 | 0.390 | 0 | 50% | 10 |
-| Tawm | S11 | 1048.3 | -4.4 | 0.251 | 0.280 | 0.7 | 50% | 14 |
-| Tawm | S12 | 1064.8 | +16.5 | 0.340 | 0.290 | 3.4 | 75% | 10 |
-| Tawm | S13 | 1061.9 | -2.9 | 0.252 | 0.268 | 0 | 50% | 15 |
-| Tawm | S14 | 1073.4 | +11.4 | 0.381 | 0.345 | 1.8 | 75% | 18 |
-| Tawm | S15 | 1086.9 | +13.6 | 0.316 | 0.239 | 0.1 | 50% | 17 |
-| Tawm | S17 | 1084.3 | -2.6 | 0.254 | 0.267 | 0 | 56% | 14 |
-| Tawm | S18b | 1075.2 | -9.1 | 0.217 | 0.270 | 0 | 50% | 15 |
-| Tawm | S21 | 1064.1 | -11.1 | 0.315 | 0.379 | 0 | 50% | 10 |
-| Techno | S24b | 999.7 | -0.3 | 0.197 | 0.202 | 1.2 | 50% | 20 |
+| Tawm | S11 | 1048.4 | -4.4 | 0.250 | 0.280 | 0.7 | 50% | 14 |
+| Tawm | S12 | 1064.9 | +16.5 | 0.340 | 0.290 | 3.5 | 75% | 10 |
+| Tawm | S13 | 1062.0 | -2.9 | 0.251 | 0.268 | 0 | 50% | 15 |
+| Tawm | S14 | 1073.4 | +11.5 | 0.381 | 0.345 | 1.8 | 75% | 18 |
+| Tawm | S15 | 1087.0 | +13.6 | 0.315 | 0.238 | 0.1 | 50% | 17 |
+| Tawm | S17 | 1084.4 | -2.6 | 0.254 | 0.267 | 0 | 56% | 14 |
+| Tawm | S18b | 1075.3 | -9.2 | 0.217 | 0.270 | 0 | 50% | 15 |
+| Tawm | S21 | 1064.2 | -11.1 | 0.315 | 0.378 | 0 | 50% | 10 |
+| Techno | S24b | 999.6 | -0.4 | 0.196 | 0.202 | 1.2 | 50% | 20 |
 | Tim H | S24b | 991.2 | -8.8 | 0.170 | 0.204 | 0.6 | 50% | 20 |
-| Timmy | S18b | 979.0 | -21.0 | 0.206 | 0.256 | 0 | 75% | 15 |
-| Timmy | S19 | 958.0 | -21.0 | 0.161 | 0.222 | 0.0 | 88% | 18 |
-| Timmy | S20 | 957.3 | -0.7 | 0.206 | 0.214 | 2.2 | 100% | 17 |
-| Timmy | S22 | 947.5 | -9.8 | 0.148 | 0.203 | 2.1 | 63% | 27 |
-| Timmy | S23 | 943.7 | -3.8 | 0.230 | 0.256 | 0.8 | 50% | 14 |
-| Timmy | S24a | 925.6 | -18.1 | 0.234 | 0.307 | 1.3 | 75% | 17 |
-| Timmy | S24b | 927.2 | +1.6 | 0.183 | 0.193 | 3.4 | 50% | 20 |
-| Timmy | S26a | 935.7 | +8.5 | 0.176 | 0.181 | 10.4 | 100% | 22 |
-| Toby | S6 | 995.1 | -4.9 | 0.276 | 0.293 | 0 | 50% | 15 |
-| Toby | S8 | 982.1 | -13.1 | 0.206 | 0.272 | 0 | 50% | 21 |
-| Toby | S9 | 1034.5 | +52.4 | 0.469 | 0.356 | 13.1 | 100% | 10 |
-| Toby | S10 | 1109.7 | +75.2 | 0.450 | 0.272 | 13.0 | 100% | 16 |
-| Toby | S11 | 1212.3 | +102.7 | 0.536 | 0.288 | 15.9 | 100% | 14 |
-| Toby | S13 | 1231.3 | +19.0 | 0.373 | 0.319 | 0 | 100% | 15 |
-| Toby | S14 | 1466.1 | +234.8 | 0.977 | 0.427 | 42.4 | 100% | 18 |
-| Toby | S15 | 1463.7 | -2.4 | 0.383 | 0.392 | 0 | 75% | 17 |
-| Toby | S16 | 1515.9 | +52.2 | 0.653 | 0.507 | 1.1 | 100% | 15 |
-| Toby | S17 | 1525.4 | +9.5 | 0.580 | 0.552 | 0 | 100% | 14 |
-| Toby | S18a | 1508.3 | -17.1 | 0.496 | 0.545 | 0 | 100% | 18 |
-| Toby | S18b | 1526.3 | +18.0 | 0.557 | 0.512 | 2.5 | 100% | 15 |
-| Toby | S19 | 1514.4 | -11.9 | 0.398 | 0.433 | 0 | 100% | 18 |
-| Toby | S20 | 1540.5 | +26.1 | 0.493 | 0.427 | 3.1 | 100% | 17 |
-| Toby | S22 | 1477.9 | -62.6 | 0.176 | 0.355 | 0 | 100% | 27 |
-| Toby | S25 | 1443.9 | -34.0 | 0.281 | 0.475 | 0 | 50% | 13 |
-| Toby | S26a | 1419.3 | -24.6 | 0.193 | 0.263 | 0 | 100% | 22 |
+| Timmy | S18b | 979.1 | -20.9 | 0.206 | 0.256 | 0 | 75% | 15 |
+| Timmy | S19 | 958.1 | -21.0 | 0.161 | 0.221 | 0.0 | 88% | 18 |
+| Timmy | S20 | 957.4 | -0.7 | 0.206 | 0.214 | 2.2 | 100% | 17 |
+| Timmy | S22 | 947.6 | -9.8 | 0.148 | 0.202 | 2.1 | 63% | 27 |
+| Timmy | S23 | 943.8 | -3.9 | 0.229 | 0.256 | 0.8 | 50% | 14 |
+| Timmy | S24a | 925.7 | -18.0 | 0.234 | 0.307 | 1.3 | 75% | 17 |
+| Timmy | S24b | 927.3 | +1.6 | 0.183 | 0.193 | 3.4 | 50% | 20 |
+| Timmy | S26a | 933.3 | +6.0 | 0.139 | 0.159 | 13.1 | 100% | 27 |
+| Toby | S6 | 995.1 | -4.9 | 0.275 | 0.293 | 0 | 50% | 15 |
+| Toby | S8 | 982.0 | -13.1 | 0.205 | 0.272 | 0 | 50% | 21 |
+| Toby | S9 | 1034.5 | +52.5 | 0.469 | 0.356 | 13.1 | 100% | 10 |
+| Toby | S10 | 1109.8 | +75.3 | 0.450 | 0.272 | 13.0 | 100% | 16 |
+| Toby | S11 | 1212.5 | +102.7 | 0.536 | 0.287 | 15.9 | 100% | 14 |
+| Toby | S13 | 1231.5 | +19.0 | 0.373 | 0.319 | 0 | 100% | 15 |
+| Toby | S14 | 1466.3 | +234.8 | 0.977 | 0.427 | 42.4 | 100% | 18 |
+| Toby | S15 | 1463.9 | -2.4 | 0.383 | 0.392 | 0 | 75% | 17 |
+| Toby | S16 | 1516.1 | +52.2 | 0.653 | 0.507 | 1.1 | 100% | 15 |
+| Toby | S17 | 1525.6 | +9.5 | 0.580 | 0.552 | 0 | 100% | 14 |
+| Toby | S18a | 1508.5 | -17.1 | 0.496 | 0.545 | 0 | 100% | 18 |
+| Toby | S18b | 1526.5 | +18.0 | 0.557 | 0.512 | 2.5 | 100% | 15 |
+| Toby | S19 | 1514.6 | -11.9 | 0.398 | 0.432 | 0 | 100% | 18 |
+| Toby | S20 | 1540.6 | +26.1 | 0.492 | 0.427 | 3.1 | 100% | 17 |
+| Toby | S22 | 1478.1 | -62.6 | 0.176 | 0.355 | 0 | 100% | 27 |
+| Toby | S25 | 1444.1 | -34.0 | 0.281 | 0.475 | 0 | 50% | 13 |
+| Toby | S26a | 1414.4 | -29.7 | 0.192 | 0.277 | 0 | 100% | 27 |
 | Vincent | S22 | 989.4 | -10.6 | 0.166 | 0.204 | 0.1 | 50% | 27 |
 | Vincent | S24b | 1006.2 | +16.8 | 0.237 | 0.197 | 6.9 | 63% | 20 |
 | Viphu | S2 | 935.6 | -64.4 | 0.195 | 0.348 | 0 | 75% | 14 |
-| Viphu | S8 | 916.5 | -19.1 | 0.168 | 0.264 | 0 | 50% | 21 |
-| Viphu | S15 | 910.5 | -6.0 | 0.201 | 0.236 | 0 | 50% | 17 |
-| Walnut | S13 | 1053.8 | +53.8 | 0.329 | 0.243 | 6.1 | 100% | 15 |
-| Walnut | S14 | 1079.2 | +25.4 | 0.458 | 0.337 | 1.6 | 50% | 18 |
-| Walnut | S15 | 1095.2 | +16.0 | 0.301 | 0.241 | 0 | 75% | 17 |
-| Walnut | S17 | 1108.3 | +13.1 | 0.336 | 0.261 | 0 | 50% | 14 |
-| Walnut | S18a | 1146.7 | +38.4 | 0.344 | 0.234 | 0 | 100% | 18 |
-| Walnut | S18b | 1181.9 | +35.1 | 0.374 | 0.274 | 0 | 100% | 15 |
-| Walnut | S19 | 1179.7 | -2.1 | 0.252 | 0.264 | 0 | 50% | 18 |
-| Walnut | S20 | 1180.6 | +0.9 | 0.252 | 0.250 | 0 | 100% | 17 |
-| Walnut | S21 | 1263.9 | +83.3 | 0.572 | 0.357 | 8.0 | 100% | 10 |
-| Walnut | S22 | 1332.0 | +68.1 | 0.396 | 0.239 | 13.1 | 100% | 27 |
-| Walnut | S23 | 1337.6 | +5.6 | 0.360 | 0.344 | 0 | 100% | 14 |
-| Walnut | S24a | 1415.9 | +78.3 | 0.707 | 0.494 | 3.5 | 100% | 17 |
-| Walnut | S24b | 1423.1 | +7.2 | 0.341 | 0.324 | 1.3 | 100% | 20 |
-| Walnut | S25 | 1420.0 | -3.1 | 0.362 | 0.379 | 1.2 | 75% | 13 |
-| Walnut | S26a | 1412.7 | -7.3 | 0.225 | 0.248 | 0.7 | 100% | 22 |
+| Viphu | S8 | 916.5 | -19.1 | 0.167 | 0.264 | 0 | 50% | 21 |
+| Viphu | S15 | 910.4 | -6.1 | 0.201 | 0.235 | 0 | 50% | 17 |
+| Walnut | S13 | 1053.9 | +53.9 | 0.329 | 0.243 | 6.1 | 100% | 15 |
+| Walnut | S14 | 1079.3 | +25.4 | 0.458 | 0.337 | 1.6 | 50% | 18 |
+| Walnut | S15 | 1095.3 | +16.0 | 0.301 | 0.240 | 0 | 75% | 17 |
+| Walnut | S17 | 1108.4 | +13.1 | 0.336 | 0.261 | 0 | 50% | 14 |
+| Walnut | S18a | 1146.9 | +38.5 | 0.344 | 0.234 | 0 | 100% | 18 |
+| Walnut | S18b | 1182.1 | +35.2 | 0.374 | 0.274 | 0 | 100% | 15 |
+| Walnut | S19 | 1179.9 | -2.1 | 0.252 | 0.264 | 0 | 50% | 18 |
+| Walnut | S20 | 1180.8 | +0.9 | 0.252 | 0.250 | 0 | 100% | 17 |
+| Walnut | S21 | 1264.2 | +83.3 | 0.572 | 0.357 | 8.0 | 100% | 10 |
+| Walnut | S22 | 1332.3 | +68.1 | 0.396 | 0.238 | 13.1 | 100% | 27 |
+| Walnut | S23 | 1337.8 | +5.6 | 0.360 | 0.344 | 0 | 100% | 14 |
+| Walnut | S24a | 1416.1 | +78.3 | 0.707 | 0.494 | 3.5 | 100% | 17 |
+| Walnut | S24b | 1423.3 | +7.2 | 0.341 | 0.324 | 1.3 | 100% | 20 |
+| Walnut | S25 | 1420.2 | -3.1 | 0.362 | 0.379 | 1.2 | 75% | 13 |
+| Walnut | S26a | 1419.1 | -1.1 | 0.250 | 0.256 | 0.7 | 100% | 27 |
 | Wild Card | S11 | 989.1 | -10.9 | 0.224 | 0.263 | 0 | 50% | 14 |
 | Winston | S22 | 987.5 | -12.5 | 0.159 | 0.204 | 0.1 | 50% | 27 |
 
 ## Driver Rating Summaries
 
-### Josie — Rating: 2922.0
-Josie has competed in 28 seasons (396 races). Current rating: 2922.0. Peak rating: 2922.0 (through S26a). Championships: 19 WDC, 14 WCC.
+### Josie — Rating: 2931.1
+Josie has competed in 28 seasons (400 races). Current rating: 2931.1. Peak rating: 2931.1 (through S26a). Championships: 19 WDC, 14 WCC.
 
-### James — Rating: 2068.1
-James has competed in 28 seasons (380 races). Current rating: 2068.1. Peak rating: 2068.1 (through S26a). Championships: 5 WDC, 6 WCC.
+### James — Rating: 2071.3
+James has competed in 28 seasons (384 races). Current rating: 2071.3. Peak rating: 2071.3 (through S26a). Championships: 5 WDC, 6 WCC.
 
-### Lee — Rating: 1556.2
-Lee has competed in 25 seasons (338 races). Current rating: 1556.2. Peak rating: 1556.2 (through S26a). Championships: 1 WDC, 6 WCC.
+### Lee — Rating: 1524.9
+Lee has competed in 25 seasons (342 races). Current rating: 1524.9. Peak rating: 1524.9 (through S26a). Championships: 1 WDC, 6 WCC.
 
-### Toby — Rating: 1419.3
-Toby has competed in 17 seasons (221 races). Current rating: 1419.3. Peak rating: 1540.5 (through S20). Championships: 2 WDC, 10 WCC.
+### Walnut — Rating: 1419.1
+Walnut has competed in 15 seasons (198 races). Current rating: 1419.1. Peak rating: 1423.3 (through S24b). Championships: 1 WDC, 2 WCC.
 
-### Walnut — Rating: 1412.7
-Walnut has competed in 15 seasons (194 races). Current rating: 1412.7. Peak rating: 1423.1 (through S24b). Championships: 1 WDC, 2 WCC.
+### Toby — Rating: 1414.4
+Toby has competed in 17 seasons (225 races). Current rating: 1414.4. Peak rating: 1540.6 (through S20). Championships: 2 WDC, 10 WCC.
 
-### Chris — Rating: 1299.3
-Chris has competed in 5 seasons (56 races). Current rating: 1299.3. Peak rating: 1299.3 (through S26a). Championships: 0 WDC, 1 WCC.
+### Chris — Rating: 1337.2
+Chris has competed in 5 seasons (60 races). Current rating: 1337.2. Peak rating: 1337.2 (through S26a). Championships: 0 WDC, 1 WCC.
 
-### Dom — Rating: 1296.0
-Dom has competed in 7 seasons (60 races). Current rating: 1296.0. Peak rating: 1298.3 (through S20). Championships: 0 WDC, 1 WCC.
+### Dom — Rating: 1296.1
+Dom has competed in 7 seasons (60 races). Current rating: 1296.1. Peak rating: 1298.4 (through S20). Championships: 0 WDC, 1 WCC.
 
-### Brie — Rating: 1217.3
-Brie has competed in 21 seasons (241 races). Current rating: 1217.3. Peak rating: 1282.4 (through S15). Championships: 0 WDC, 1 WCC.
+### DK — Rating: 1221.4
+DK has competed in 6 seasons (55 races). Current rating: 1221.4. Peak rating: 1221.4 (through S26a). Championships: 0 WDC, 1 WCC.
 
-### Allan — Rating: 1184.7
-Allan has competed in 10 seasons (127 races). Current rating: 1184.7. Peak rating: 1205.3 (through S24a). Championships: 0 WDC, 3 WCC.
+### Brie — Rating: 1217.4
+Brie has competed in 21 seasons (241 races). Current rating: 1217.4. Peak rating: 1282.5 (through S15). Championships: 0 WDC, 1 WCC.
 
-### DK — Rating: 1174.3
-DK has competed in 6 seasons (51 races). Current rating: 1174.3. Peak rating: 1174.3 (through S26a). Championships: 0 WDC, 1 WCC.
-
-### Arren — Rating: 1085.6
-Arren has competed in 8 seasons (80 races). Current rating: 1085.6. Peak rating: 1085.6 (through S26a). Championships: 0 WDC, 0 WCC.
+### Allan — Rating: 1175.3
+Allan has competed in 10 seasons (131 races). Current rating: 1175.3. Peak rating: 1205.5 (through S24a). Championships: 0 WDC, 3 WCC.
 
 ### Nick — Rating: 1073.8
-Nick has competed in 3 seasons (20 races). Current rating: 1073.8. Peak rating: 1098.7 (through S8). Championships: 0 WDC, 0 WCC.
+Nick has competed in 3 seasons (20 races). Current rating: 1073.8. Peak rating: 1098.8 (through S8). Championships: 0 WDC, 0 WCC.
 
-### Jerry — Rating: 1071.8
-Jerry has competed in 6 seasons (54 races). Current rating: 1071.8. Peak rating: 1080.6 (through S19). Championships: 0 WDC, 0 WCC.
+### Arren — Rating: 1072.1
+Arren has competed in 8 seasons (84 races). Current rating: 1072.1. Peak rating: 1072.1 (through S26a). Championships: 0 WDC, 0 WCC.
 
-### Green Kyle — Rating: 1071.2
-Green Kyle has competed in 19 seasons (184 races). Current rating: 1071.2. Peak rating: 1213.0 (through S9). Championships: 1 WDC, 3 WCC.
+### Jerry — Rating: 1071.9
+Jerry has competed in 6 seasons (54 races). Current rating: 1071.9. Peak rating: 1080.7 (through S19). Championships: 0 WDC, 0 WCC.
 
-### Tawm — Rating: 1064.1
-Tawm has competed in 17 seasons (129 races). Current rating: 1064.1. Peak rating: 1086.9 (through S15). Championships: 0 WDC, 1 WCC.
+### Donald — Rating: 1068.4
+Donald has competed in 6 seasons (39 races). Current rating: 1068.4. Peak rating: 1068.4 (through S26a). Championships: 0 WDC, 0 WCC.
 
-### Donald — Rating: 1056.9
-Donald has competed in 5 seasons (35 races). Current rating: 1056.9. Peak rating: 1063.2 (through S24a). Championships: 0 WDC, 0 WCC.
+### Tawm — Rating: 1064.2
+Tawm has competed in 17 seasons (129 races). Current rating: 1064.2. Peak rating: 1087.0 (through S15). Championships: 0 WDC, 1 WCC.
+
+### Green Kyle — Rating: 1060.1
+Green Kyle has competed in 19 seasons (188 races). Current rating: 1060.1. Peak rating: 1213.2 (through S9). Championships: 1 WDC, 3 WCC.
 
 ### Vincent — Rating: 1006.2
 Vincent has competed in 2 seasons (14 races). Current rating: 1006.2. Peak rating: 1006.2 (through S24b). Championships: 0 WDC, 0 WCC.
 
-### Heyzeus — Rating: 1004.4
-Heyzeus has competed in 2 seasons (20 races). Current rating: 1004.4. Peak rating: 1004.4 (through S26a). Championships: 0 WDC, 1 WCC.
+### Heyzeus — Rating: 1005.0
+Heyzeus has competed in 2 seasons (24 races). Current rating: 1005.0. Peak rating: 1005.0 (through S26a). Championships: 0 WDC, 1 WCC.
 
-### Kevin H — Rating: 1002.5
-Kevin H has competed in 2 seasons (20 races). Current rating: 1002.5. Peak rating: 1002.5 (through S26a). Championships: 0 WDC, 1 WCC.
+### Techno — Rating: 999.6
+Techno has competed in 1 seasons (4 races). Current rating: 999.6. Peak rating: 999.6 (through S24b). Championships: 0 WDC, 0 WCC.
 
-### Techno — Rating: 999.7
-Techno has competed in 1 seasons (4 races). Current rating: 999.7. Peak rating: 999.7 (through S24b). Championships: 0 WDC, 0 WCC.
+### Aditya — Rating: 999.4
+Aditya has competed in 2 seasons (5 races). Current rating: 999.4. Peak rating: 999.4 (through S26a). Championships: 0 WDC, 0 WCC.
 
-### Francis — Rating: 999.1
-Francis has competed in 1 seasons (2 races). Current rating: 999.1. Peak rating: 999.1 (through S23). Championships: 0 WDC, 0 WCC.
+### Francis — Rating: 999.0
+Francis has competed in 1 seasons (2 races). Current rating: 999.0. Peak rating: 999.0 (through S23). Championships: 0 WDC, 0 WCC.
 
-### JingTang — Rating: 997.1
-JingTang has competed in 4 seasons (30 races). Current rating: 997.1. Peak rating: 1020.1 (through S8). Championships: 0 WDC, 0 WCC.
-
-### Aditya — Rating: 997.0
-Aditya has competed in 1 seasons (2 races). Current rating: 997.0. Peak rating: 997.0 (through S22). Championships: 0 WDC, 0 WCC.
+### Chris Jin — Rating: 996.1
+Chris Jin has competed in 1 seasons (4 races). Current rating: 996.1. Peak rating: 996.1 (through S26a). Championships: 0 WDC, 0 WCC.
 
 ### Alan — Rating: 995.8
 Alan has competed in 1 seasons (3 races). Current rating: 995.8. Peak rating: 995.8 (through S16). Championships: 0 WDC, 0 WCC.
+
+### Kevin H — Rating: 995.4
+Kevin H has competed in 2 seasons (24 races). Current rating: 995.4. Peak rating: 1002.6 (through S24b). Championships: 0 WDC, 1 WCC.
+
+### JingTang — Rating: 994.8
+JingTang has competed in 4 seasons (32 races). Current rating: 994.8. Peak rating: 1020.1 (through S8). Championships: 0 WDC, 0 WCC.
 
 ### Lucian — Rating: 993.6
 Lucian has competed in 1 seasons (4 races). Current rating: 993.6. Peak rating: 993.6 (through S16). Championships: 0 WDC, 1 WCC.
@@ -1716,8 +1735,8 @@ Lucian has competed in 1 seasons (4 races). Current rating: 993.6. Peak rating: 
 ### Cheese — Rating: 993.6
 Cheese has competed in 2 seasons (12 races). Current rating: 993.6. Peak rating: 1001.7 (through S22). Championships: 0 WDC, 0 WCC.
 
-### Ivan — Rating: 992.5
-Ivan has competed in 2 seasons (11 races). Current rating: 992.5. Peak rating: 997.5 (through S17). Championships: 0 WDC, 0 WCC.
+### Ivan — Rating: 992.4
+Ivan has competed in 2 seasons (11 races). Current rating: 992.4. Peak rating: 997.5 (through S17). Championships: 0 WDC, 0 WCC.
 
 ### Tim H — Rating: 991.2
 Tim H has competed in 1 seasons (8 races). Current rating: 991.2. Peak rating: 991.2 (through S24b). Championships: 0 WDC, 0 WCC.
@@ -1728,29 +1747,26 @@ Hana has competed in 2 seasons (9 races). Current rating: 990.0. Peak rating: 99
 ### Wild Card — Rating: 989.1
 Wild Card has competed in 1 seasons (4 races). Current rating: 989.1. Peak rating: 989.1 (through S11). Championships: 0 WDC, 0 WCC.
 
-### Gunz71 — Rating: 989.1
-Gunz71 has competed in 1 seasons (4 races). Current rating: 989.1. Peak rating: 989.1 (through S26a). Championships: 0 WDC, 0 WCC.
-
-### Lea — Rating: 988.7
-Lea has competed in 1 seasons (4 races). Current rating: 988.7. Peak rating: 988.7 (through S11). Championships: 0 WDC, 0 WCC.
-
-### Bill — Rating: 987.8
-Bill has competed in 1 seasons (4 races). Current rating: 987.8. Peak rating: 987.8 (through S26a). Championships: 0 WDC, 0 WCC.
+### Lea — Rating: 988.6
+Lea has competed in 1 seasons (4 races). Current rating: 988.6. Peak rating: 988.6 (through S11). Championships: 0 WDC, 0 WCC.
 
 ### Winston — Rating: 987.5
 Winston has competed in 1 seasons (4 races). Current rating: 987.5. Peak rating: 987.5 (through S22). Championships: 0 WDC, 0 WCC.
 
-### Jacob — Rating: 987.3
-Jacob has competed in 1 seasons (4 races). Current rating: 987.3. Peak rating: 987.3 (through S26a). Championships: 0 WDC, 0 WCC.
+### Isaac — Rating: 986.2
+Isaac has competed in 20 seasons (184 races). Current rating: 986.2. Peak rating: 1141.7 (through S4). Championships: 0 WDC, 2 WCC.
 
-### Isaac — Rating: 986.1
-Isaac has competed in 20 seasons (184 races). Current rating: 986.1. Peak rating: 1141.5 (through S4). Championships: 0 WDC, 2 WCC.
+### Anlac — Rating: 981.7
+Anlac has competed in 1 seasons (3 races). Current rating: 981.7. Peak rating: 981.7 (through S6). Championships: 0 WDC, 0 WCC.
 
-### Anlac — Rating: 981.8
-Anlac has competed in 1 seasons (3 races). Current rating: 981.8. Peak rating: 981.8 (through S6). Championships: 0 WDC, 0 WCC.
+### Gunz71 — Rating: 981.4
+Gunz71 has competed in 1 seasons (8 races). Current rating: 981.4. Peak rating: 981.4 (through S26a). Championships: 0 WDC, 0 WCC.
 
-### Henly — Rating: 978.2
-Henly has competed in 2 seasons (2 races). Current rating: 978.2. Peak rating: 984.2 (through S2). Championships: 0 WDC, 0 WCC.
+### Clive — Rating: 978.8
+Clive has competed in 4 seasons (22 races). Current rating: 978.8. Peak rating: 1000.8 (through S16). Championships: 0 WDC, 0 WCC.
+
+### Henly — Rating: 978.1
+Henly has competed in 2 seasons (2 races). Current rating: 978.1. Peak rating: 984.1 (through S2). Championships: 0 WDC, 0 WCC.
 
 ### Sunny — Rating: 976.5
 Sunny has competed in 1 seasons (4 races). Current rating: 976.5. Peak rating: 976.5 (through S14). Championships: 0 WDC, 0 WCC.
@@ -1758,38 +1774,41 @@ Sunny has competed in 1 seasons (4 races). Current rating: 976.5. Peak rating: 9
 ### Samson — Rating: 976.3
 Samson has competed in 5 seasons (33 races). Current rating: 976.3. Peak rating: 987.3 (through S14). Championships: 0 WDC, 0 WCC.
 
-### Clive — Rating: 972.2
-Clive has competed in 4 seasons (22 races). Current rating: 972.2. Peak rating: 1000.9 (through S16). Championships: 0 WDC, 0 WCC.
+### Bill — Rating: 969.5
+Bill has competed in 1 seasons (8 races). Current rating: 969.5. Peak rating: 969.5 (through S26a). Championships: 0 WDC, 0 WCC.
 
-### Ben — Rating: 969.7
-Ben has competed in 4 seasons (40 races). Current rating: 969.7. Peak rating: 969.7 (through S26a). Championships: 0 WDC, 1 WCC.
+### Allen Q — Rating: 969.1
+Allen Q has competed in 4 seasons (21 races). Current rating: 969.1. Peak rating: 989.8 (through S22). Championships: 0 WDC, 0 WCC.
 
 ### James H — Rating: 968.4
 James H has competed in 1 seasons (4 races). Current rating: 968.4. Peak rating: 968.4 (through S24a). Championships: 0 WDC, 0 WCC.
 
+### Jacob — Rating: 967.9
+Jacob has competed in 1 seasons (8 races). Current rating: 967.9. Peak rating: 967.9 (through S26a). Championships: 0 WDC, 0 WCC.
+
+### Ben — Rating: 966.2
+Ben has competed in 4 seasons (44 races). Current rating: 966.2. Peak rating: 966.2 (through S26a). Championships: 0 WDC, 1 WCC.
+
 ### Ryan — Rating: 965.6
 Ryan has competed in 1 seasons (12 races). Current rating: 965.6. Peak rating: 965.6 (through S11). Championships: 0 WDC, 0 WCC.
 
-### Allen Q — Rating: 963.5
-Allen Q has competed in 3 seasons (17 races). Current rating: 963.5. Peak rating: 989.8 (through S22). Championships: 0 WDC, 0 WCC.
+### Big Mike — Rating: 958.3
+Big Mike has competed in 3 seasons (6 races). Current rating: 958.3. Peak rating: 971.1 (through S2). Championships: 0 WDC, 0 WCC.
 
-### Big Mike — Rating: 958.5
-Big Mike has competed in 3 seasons (6 races). Current rating: 958.5. Peak rating: 971.1 (through S2). Championships: 0 WDC, 0 WCC.
+### Steven — Rating: 956.1
+Steven has competed in 3 seasons (7 races). Current rating: 956.1. Peak rating: 979.7 (through S3). Championships: 0 WDC, 0 WCC.
 
-### Steven — Rating: 956.2
-Steven has competed in 3 seasons (7 races). Current rating: 956.2. Peak rating: 979.8 (through S3). Championships: 0 WDC, 0 WCC.
+### Austin — Rating: 954.9
+Austin has competed in 8 seasons (30 races). Current rating: 954.9. Peak rating: 982.4 (through S6). Championships: 0 WDC, 0 WCC.
 
 ### Michael G — Rating: 953.4
 Michael G has competed in 5 seasons (43 races). Current rating: 953.4. Peak rating: 997.8 (through S18a). Championships: 0 WDC, 0 WCC.
 
-### Austin — Rating: 950.2
-Austin has competed in 7 seasons (28 races). Current rating: 950.2. Peak rating: 982.4 (through S6). Championships: 0 WDC, 0 WCC.
+### Joyce — Rating: 951.3
+Joyce has competed in 12 seasons (101 races). Current rating: 951.3. Peak rating: 953.3 (through S14). Championships: 0 WDC, 2 WCC.
 
-### Joyce — Rating: 949.0
-Joyce has competed in 12 seasons (101 races). Current rating: 949.0. Peak rating: 953.1 (through S14). Championships: 0 WDC, 2 WCC.
-
-### Caleb — Rating: 942.8
-Caleb has competed in 8 seasons (36 races). Current rating: 942.8. Peak rating: 991.9 (through S2). Championships: 0 WDC, 1 WCC.
+### Caleb — Rating: 942.7
+Caleb has competed in 8 seasons (36 races). Current rating: 942.7. Peak rating: 991.9 (through S2). Championships: 0 WDC, 1 WCC.
 
 ### Martin — Rating: 940.2
 Martin has competed in 2 seasons (15 races). Current rating: 940.2. Peak rating: 979.0 (through S4). Championships: 0 WDC, 1 WCC.
@@ -1797,35 +1816,35 @@ Martin has competed in 2 seasons (15 races). Current rating: 940.2. Peak rating:
 ### Kevin — Rating: 936.4
 Kevin has competed in 6 seasons (38 races). Current rating: 936.4. Peak rating: 976.9 (through S3). Championships: 0 WDC, 1 WCC.
 
-### Timmy — Rating: 935.7
-Timmy has competed in 8 seasons (80 races). Current rating: 935.7. Peak rating: 979.0 (through S18b). Championships: 0 WDC, 1 WCC.
+### Timmy — Rating: 933.3
+Timmy has competed in 8 seasons (84 races). Current rating: 933.3. Peak rating: 979.1 (through S18b). Championships: 0 WDC, 1 WCC.
 
 ### Luke — Rating: 925.1
-Luke has competed in 2 seasons (15 races). Current rating: 925.1. Peak rating: 978.8 (through S4). Championships: 0 WDC, 0 WCC.
+Luke has competed in 2 seasons (15 races). Current rating: 925.1. Peak rating: 978.7 (through S4). Championships: 0 WDC, 0 WCC.
 
-### Edwin — Rating: 917.4
-Edwin has competed in 6 seasons (17 races). Current rating: 917.4. Peak rating: 974.5 (through S3). Championships: 0 WDC, 0 WCC.
+### Edwin — Rating: 917.2
+Edwin has competed in 6 seasons (17 races). Current rating: 917.2. Peak rating: 974.4 (through S3). Championships: 0 WDC, 0 WCC.
 
-### Calvin — Rating: 915.1
-Calvin has competed in 5 seasons (21 races). Current rating: 915.1. Peak rating: 937.9 (through S1). Championships: 0 WDC, 0 WCC.
+### Calvin — Rating: 915.0
+Calvin has competed in 5 seasons (21 races). Current rating: 915.0. Peak rating: 937.9 (through S1). Championships: 0 WDC, 0 WCC.
 
-### Alfred — Rating: 913.4
-Alfred has competed in 13 seasons (108 races). Current rating: 913.4. Peak rating: 971.7 (through S13). Championships: 0 WDC, 4 WCC.
+### Colin — Rating: 910.6
+Colin has competed in 25 seasons (309 races). Current rating: 910.6. Peak rating: 996.7 (through S17). Championships: 0 WDC, 5 WCC.
 
-### Viphu — Rating: 910.5
-Viphu has competed in 3 seasons (18 races). Current rating: 910.5. Peak rating: 935.6 (through S2). Championships: 0 WDC, 0 WCC.
+### Viphu — Rating: 910.4
+Viphu has competed in 3 seasons (18 races). Current rating: 910.4. Peak rating: 935.6 (through S2). Championships: 0 WDC, 0 WCC.
 
-### Colin — Rating: 908.0
-Colin has competed in 25 seasons (305 races). Current rating: 908.0. Peak rating: 996.4 (through S17). Championships: 0 WDC, 5 WCC.
+### Alfred — Rating: 905.9
+Alfred has competed in 13 seasons (112 races). Current rating: 905.9. Peak rating: 971.8 (through S13). Championships: 0 WDC, 4 WCC.
 
-### Abu — Rating: 897.3
-Abu has competed in 4 seasons (13 races). Current rating: 897.3. Peak rating: 928.9 (through S1). Championships: 0 WDC, 0 WCC.
+### Abu — Rating: 897.2
+Abu has competed in 4 seasons (13 races). Current rating: 897.2. Peak rating: 928.9 (through S1). Championships: 0 WDC, 0 WCC.
 
-### Mike — Rating: 879.5
-Mike has competed in 18 seasons (226 races). Current rating: 879.5. Peak rating: 950.2 (through S20). Championships: 0 WDC, 1 WCC.
+### Mike — Rating: 879.8
+Mike has competed in 18 seasons (226 races). Current rating: 879.8. Peak rating: 950.5 (through S20). Championships: 0 WDC, 1 WCC.
 
-### Ghin — Rating: 832.5
-Ghin has competed in 11 seasons (63 races). Current rating: 832.5. Peak rating: 926.1 (through S1). Championships: 0 WDC, 1 WCC.
+### Ghin — Rating: 832.4
+Ghin has competed in 11 seasons (63 races). Current rating: 832.4. Peak rating: 926.0 (through S1). Championships: 0 WDC, 1 WCC.
 
 
 ---
@@ -6044,56 +6063,166 @@ Pole Position: 1 bonus point, Fastest Lap: 1 bonus point
 | Aditya | S2000 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
 | Allen Q | EVO | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
 | Austin | EVO | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Chris Jin | ND MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
 | Donald | NB MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
 | Isaac | NB MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
 | Mike | NB MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
 | Nic | GR86 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
 | Tawm | Mini Cooper | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
 
+#### Venue 2: Pitt Race
+
+| Driver | Car | R1 Pos | R1 Pts | R2 Pos | R2 Pts | R3 Pos | R3 Pts | R4 Pos | R4 Pts | Day Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Josie | S2000 | 1 (FL) | 31 | 4 | 20 | 1 (FL) | 31 | 4 | 20 | 102 |
+| Chris | S2000 | 4 | 20 | 2 | 25 | 2 | 25 | 2 (FL) | 26 | 96 |
+| DK | 350Z | 3 | 22 | 3 | 22 | 9 (P) | 13 | 1 (P) | 31 | 88 |
+| Donald | NB MX-5 | 5 | 18 | 5 | 18 | 5 | 18 | 6 | 16 | 70 |
+| James | GTI | 23 | 0 | 1 | 30 | 6 | 16 | 3 | 22 | 68 |
+| Walnut | S2000 | 6 | 16 | 15 | 6 | 3 | 22 | 5 | 18 | 62 |
+| Toby | Celica | 11 | 10 | 8 | 13 | 4 | 20 | 9 | 12 | 55 |
+| Allen Q | EVO | 9 | 12 | 12 | 9 | 8 | 13 | 7 | 14 | 48 |
+| Ben | EVO | 7 | 14 | 6 | 16 | 12 | 9 | 12 | 9 | 48 |
+| Lee | Celica | 2 (P) | 26 | 7 (P,FL) | 16 | 17 | 4 | 21 | 0 | 46 |
+| Arren | M2 | 13 | 8 | 16 | 5 | 7 | 14 | 8 | 13 | 40 |
+| Heyzeus | FL5 | 8 | 13 | 13 | 8 | 11 | 10 | 13 | 8 | 39 |
+| Allan | ND MX-5 | 10 | 11 | 10 | 11 | 15 | 6 | 11 | 10 | 38 |
+| Colin | Mini Cooper | 12 | 9 | 11 | 10 | 18 | 3 | 10 | 11 | 33 |
+| Timmy | GR86 | 15 | 6 | 14 | 7 | 16 | 5 | 14 | 7 | 25 |
+| Gunz71 | STI | 16 | 5 | 9 | 12 | 19 | 2 | 16 | 5 | 24 |
+| Alfred | E46 | 20 | 1 | 19 | 2 | 10 | 11 | 15 | 6 | 20 |
+| Kevin H | GT500 Kit | 17 | 4 | 18 | 3 | 14 | 7 | 18 | 3 | 17 |
+| Aditya | S2000 | 14 | 7 | 22 | 0 | 13 | 8 | DNS | 0 | 15 |
+| Green Kyle | S2000 | 19 | 2 | 17 | 4 | 20 | 1 | 22 | 0 | 7 |
+| Bill | 996 GT3 | 18 | 3 | 23 | 0 | 21 | 0 | 19 | 2 | 5 |
+| Chris Jin | ND MX-5 | 21 | 0 | 20 | 1 | 22 | 0 | 17 | 4 | 5 |
+| Jacob | RX-7 | 22 | 0 | 21 | 0 | 23 | 0 | 20 | 1 | 1 |
+| Austin | EVO | 24 | 0 | 25 | 0 | DNS | 0 | DNS | 0 | 0 |
+| Clive | GR86 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Isaac | NB MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| JingTang | STI | DNS | 0 | 24 | 0 | 24 | 0 | DNS | 0 | 0 |
+| Joyce | ND MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Mike | NB MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Nic | GR86 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Tawm | Mini Cooper | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+
+#### Venue 3: Nordschleife VLN
+
+| Driver | Car | R1 Pos | R1 Pts | R2 Pos | R2 Pts | R3 Pos | R3 Pts | R4 Pos | R4 Pts | Day Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aditya | S2000 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Alfred | E46 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Allan | ND MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Allen Q | EVO | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Arren | M2 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Austin | EVO | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Ben | EVO | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Bill | 996 GT3 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Chris | S2000 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Chris Jin | ND MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Clive | GR86 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Colin | Mini Cooper | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| DK | 350Z | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Donald | NB MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Green Kyle | S2000 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Gunz71 | STI | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Heyzeus | FL5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Isaac | NB MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Jacob | RX-7 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| James | GTI | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| JingTang | STI | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Josie | S2000 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Joyce | ND MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Kevin H | GT500 Kit | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Lee | Celica | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Mike | NB MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Nic | GR86 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Tawm | Mini Cooper | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Timmy | GR86 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Toby | Celica | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Walnut | S2000 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+
+#### Venue 4: Kalinago National A
+
+| Driver | Car | R1 Pos | R1 Pts | R2 Pos | R2 Pts | R3 Pos | R3 Pts | R4 Pos | R4 Pts | Day Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aditya | S2000 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Alfred | E46 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Allan | ND MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Allen Q | EVO | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Arren | M2 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Austin | EVO | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Ben | EVO | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Bill | 996 GT3 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Chris | S2000 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Chris Jin | ND MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Clive | GR86 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Colin | Mini Cooper | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| DK | 350Z | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Donald | NB MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Green Kyle | S2000 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Gunz71 | STI | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Heyzeus | FL5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Isaac | NB MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Jacob | RX-7 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| James | GTI | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| JingTang | STI | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Josie | S2000 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Joyce | ND MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Kevin H | GT500 Kit | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Lee | Celica | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Mike | NB MX-5 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Nic | GR86 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Tawm | Mini Cooper | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Timmy | GR86 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Toby | Celica | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+| Walnut | S2000 | DNS | 0 | DNS | 0 | DNS | 0 | DNS | 0 | 0 |
+
 ### Season Standings
 
 | Pos | Driver | Points | Wins | Podiums | Poles | FLs | Races | Part. | Pts Rate | Top 5 Rate |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Josie | 115 | 3 | 3 | 4 | 3 | 4 | 25.0% | 22.5% | 25.0% |
-| 2 | James | 92 | 0 | 4 | 0 | 0 | 4 | 25.0% | 18.0% | 25.0% |
-| 3 | Lee | 88 | 1 | 3 | 0 | 1 | 4 | 25.0% | 17.2% | 18.8% |
-| 4 | Arren | 64 | 0 | 0 | 0 | 0 | 4 | 25.0% | 12.5% | 6.3% |
-| 5 | Chris | 62 | 0 | 1 | 0 | 0 | 4 | 25.0% | 12.1% | 18.8% |
-| 5 | Walnut | 62 | 0 | 0 | 0 | 0 | 4 | 25.0% | 12.1% | 18.8% |
-| 7 | DK | 61 | 0 | 1 | 0 | 0 | 4 | 25.0% | 11.9% | 12.5% |
-| 8 | Toby | 49 | 0 | 0 | 0 | 0 | 4 | 25.0% | 9.6% | 0% |
-| 9 | Ben | 46 | 0 | 0 | 0 | 0 | 4 | 25.0% | 9.0% | 0% |
-| 10 | Allan | 43 | 0 | 0 | 0 | 0 | 4 | 25.0% | 8.4% | 0% |
-| 10 | Heyzeus | 43 | 0 | 0 | 0 | 0 | 4 | 25.0% | 8.4% | 0% |
-| 12 | Green Kyle | 36 | 0 | 0 | 0 | 0 | 4 | 25.0% | 7.0% | 0% |
-| 12 | Kevin H | 36 | 0 | 0 | 0 | 0 | 4 | 25.0% | 7.0% | 0% |
-| 14 | Colin | 31 | 0 | 0 | 0 | 0 | 4 | 25.0% | 6.1% | 0% |
-| 15 | Timmy | 26 | 0 | 0 | 0 | 0 | 4 | 25.0% | 5.1% | 0% |
-| 16 | JingTang | 23 | 0 | 0 | 0 | 0 | 4 | 25.0% | 4.5% | 0% |
-| 17 | Alfred | 18 | 0 | 0 | 0 | 0 | 4 | 25.0% | 3.5% | 0% |
-| 18 | Gunz71 | 11 | 0 | 0 | 0 | 0 | 4 | 25.0% | 2.1% | 0% |
-| 19 | Bill | 8 | 0 | 0 | 0 | 0 | 4 | 25.0% | 1.6% | 0% |
-| 20 | Jacob | 7 | 0 | 0 | 0 | 0 | 4 | 25.0% | 1.4% | 0% |
-| 21 | Clive | 2 | 0 | 0 | 0 | 0 | 4 | 25.0% | 0.4% | 0% |
-| 21 | Joyce | 2 | 0 | 0 | 0 | 0 | 2 | 12.5% | 0.4% | 0% |
-| 23 | Aditya | 0 | 0 | 0 | 0 | 0 | 0 | 0% | 0% | 0% |
-| 23 | Allen Q | 0 | 0 | 0 | 0 | 0 | 0 | 0% | 0% | 0% |
-| 23 | Austin | 0 | 0 | 0 | 0 | 0 | 0 | 0% | 0% | 0% |
-| 23 | Donald | 0 | 0 | 0 | 0 | 0 | 0 | 0% | 0% | 0% |
-| 23 | Isaac | 0 | 0 | 0 | 0 | 0 | 0 | 0% | 0% | 0% |
-| 23 | Mike | 0 | 0 | 0 | 0 | 0 | 0 | 0% | 0% | 0% |
-| 23 | Nic | 0 | 0 | 0 | 0 | 0 | 0 | 0% | 0% | 0% |
-| 23 | Tawm | 0 | 0 | 0 | 0 | 0 | 0 | 0% | 0% | 0% |
+| 1 | Josie | 217 | 5 | 5 | 4 | 5 | 8 | 50.0% | 42.4% | 50.0% |
+| 2 | James | 160 | 1 | 6 | 0 | 0 | 8 | 50.0% | 31.3% | 37.5% |
+| 3 | Chris | 158 | 0 | 4 | 0 | 1 | 8 | 50.0% | 30.9% | 43.8% |
+| 4 | DK | 149 | 1 | 4 | 2 | 0 | 8 | 50.0% | 29.1% | 31.3% |
+| 5 | Lee | 134 | 1 | 4 | 2 | 2 | 8 | 50.0% | 26.2% | 25.0% |
+| 6 | Walnut | 124 | 0 | 1 | 0 | 0 | 8 | 50.0% | 24.2% | 31.3% |
+| 7 | Arren | 104 | 0 | 0 | 0 | 0 | 8 | 50.0% | 20.3% | 6.3% |
+| 7 | Toby | 104 | 0 | 0 | 0 | 0 | 8 | 50.0% | 20.3% | 6.3% |
+| 9 | Ben | 94 | 0 | 0 | 0 | 0 | 8 | 50.0% | 18.4% | 0% |
+| 10 | Heyzeus | 82 | 0 | 0 | 0 | 0 | 8 | 50.0% | 16.0% | 0% |
+| 11 | Allan | 81 | 0 | 0 | 0 | 0 | 8 | 50.0% | 15.8% | 0% |
+| 12 | Donald | 70 | 0 | 0 | 0 | 0 | 4 | 25.0% | 13.7% | 18.8% |
+| 13 | Colin | 64 | 0 | 0 | 0 | 0 | 8 | 50.0% | 12.5% | 0% |
+| 14 | Kevin H | 53 | 0 | 0 | 0 | 0 | 8 | 50.0% | 10.4% | 0% |
+| 15 | Timmy | 51 | 0 | 0 | 0 | 0 | 8 | 50.0% | 10.0% | 0% |
+| 16 | Allen Q | 48 | 0 | 0 | 0 | 0 | 4 | 25.0% | 9.4% | 0% |
+| 17 | Green Kyle | 43 | 0 | 0 | 0 | 0 | 8 | 50.0% | 8.4% | 0% |
+| 18 | Alfred | 38 | 0 | 0 | 0 | 0 | 8 | 50.0% | 7.4% | 0% |
+| 19 | Gunz71 | 35 | 0 | 0 | 0 | 0 | 8 | 50.0% | 6.8% | 0% |
+| 20 | JingTang | 23 | 0 | 0 | 0 | 0 | 6 | 37.5% | 4.5% | 0% |
+| 21 | Aditya | 15 | 0 | 0 | 0 | 0 | 3 | 18.8% | 2.9% | 0% |
+| 22 | Bill | 13 | 0 | 0 | 0 | 0 | 8 | 50.0% | 2.5% | 0% |
+| 23 | Jacob | 8 | 0 | 0 | 0 | 0 | 8 | 50.0% | 1.6% | 0% |
+| 24 | Chris Jin | 5 | 0 | 0 | 0 | 0 | 4 | 25.0% | 1.0% | 0% |
+| 25 | Clive | 2 | 0 | 0 | 0 | 0 | 4 | 25.0% | 0.4% | 0% |
+| 25 | Joyce | 2 | 0 | 0 | 0 | 0 | 2 | 12.5% | 0.4% | 0% |
+| 27 | Austin | 0 | 0 | 0 | 0 | 0 | 2 | 12.5% | 0% | 0% |
+| 27 | Isaac | 0 | 0 | 0 | 0 | 0 | 0 | 0% | 0% | 0% |
+| 27 | Mike | 0 | 0 | 0 | 0 | 0 | 0 | 0% | 0% | 0% |
+| 27 | Nic | 0 | 0 | 0 | 0 | 0 | 0 | 0% | 0% | 0% |
+| 27 | Tawm | 0 | 0 | 0 | 0 | 0 | 0 | 0% | 0% | 0% |
 
 ### Team Standings (WCC)
 
 | Team | Points |
 | --- | --- |
-| Josie + Lee + Toby + Clive | 254 |
-| James + Chris + DK + Colin | 246 |
-| Heyzeus + Kevin H + Walnut + Arren + JingTang | 228 |
-| Alfred + Jacob + Ben + Timmy + Allan + Bill | 148 |
-| Green Kyle + Tawm + Mike + Joyce + Austin | 38 |
-| Donald + Allen Q + Nic + Gunz71 + Aditya | 11 |
+| James + Chris + DK + Colin | 531 |
+| Josie + Lee + Toby + Clive | 457 |
+| Heyzeus + Kevin H + Walnut + Arren + JingTang | 386 |
+| Alfred + Jacob + Ben + Timmy + Allan + Bill | 285 |
+| Donald + Allen Q + Nic + Gunz71 + Aditya | 168 |
+| Green Kyle + Tawm + Mike + Joyce + Austin + Chris Jin | 50 |
 
 ---
