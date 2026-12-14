@@ -132,6 +132,7 @@ Cumulative career statistics for all drivers across all completed seasons.
 | Winston | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 4 | 0% | 0% | 4.8 | 0% | 0 | 0% |
 | Bill | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 8 | 0% | 0% | 1.5 | 0% | 0 | 0% |
 | Jacob | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 8 | 0% | 0% | 1.0 | 0% | 0 | 0% |
+| Chris Jin | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 4 | 0% | 0% | 0.3 | 0% | 0 | 0% |
 
 ## Driver Career Summaries
 
@@ -323,6 +324,9 @@ Bill has competed in 8 races across Cup Racing history. 12 career points (1.5 pt
 
 ### Jacob — Career Summary
 Jacob has competed in 8 races across Cup Racing history. 8 career points (1.0 pts/race). 0 top-5 finishes (0% top-5 rate).
+
+### Chris Jin — Career Summary
+Chris Jin has competed in 4 races across Cup Racing history. 1 career points (0.3 pts/race). 0 top-5 finishes (0% top-5 rate).
 
 
 # Cup Racing Career Performance Index (CPI)
